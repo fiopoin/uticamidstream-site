@@ -1,0 +1,644 @@
+{
+ "date": "2026-11-29",
+ "date_long": "November 29, 2026",
+ "edition": 12,
+ "prices": {
+  "asof": "Quotes from OilPrice.com, checked about 05:00 Central on Sunday, November 29, 2026. Futures are shut for the weekend, so every row is Friday's last quote; the page labels them two days old (the OPEC basket three days) and shows no clock time. WTI matches the $83.08 settlement and Brent the $95.44 settlement Reuters reported.",
+  "rows": [
+   {
+    "group": "Crude",
+    "name": "WTI (NYMEX)",
+    "value": "83.08",
+    "unit": "$/bbl",
+    "change": "-0.60",
+    "pct": "-0.72%",
+    "note": "Friday settlement; markets closed for the weekend",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "Brent (ICE)",
+    "value": "95.44",
+    "unit": "$/bbl",
+    "change": "-1.13",
+    "pct": "-1.17%",
+    "note": "Friday settlement, January contract",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "WTI Midland",
+    "value": "84.56",
+    "unit": "$/bbl",
+    "change": "-1.94",
+    "pct": "-2.24%",
+    "note": "Friday's last quote",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "Murban (Platts)",
+    "value": "89.93",
+    "unit": "$/bbl",
+    "change": "+1.25",
+    "pct": "+1.41%",
+    "note": "Physical, dated Nov 27",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "OPEC basket",
+    "value": "86.28",
+    "unit": "$/bbl",
+    "change": "+3.34",
+    "pct": "+4.03%",
+    "note": "Stale: three days old",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/"
+    }
+   },
+   {
+    "group": "Gas",
+    "name": "Henry Hub (NYMEX)",
+    "value": "3.491",
+    "unit": "$/MMBtu",
+    "change": "-0.167",
+    "pct": "-4.57%",
+    "note": "Friday's last quote",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/"
+    }
+   },
+   {
+    "group": "Products",
+    "name": "RBOB gasoline (NYMEX)",
+    "value": "2.444",
+    "unit": "$/gal",
+    "change": "+0.002",
+    "pct": "+0.07%",
+    "note": "Friday's last quote",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/"
+    }
+   },
+   {
+    "group": "Products",
+    "name": "ULSD heating oil (NYMEX)",
+    "value": "3.715",
+    "unit": "$/gal",
+    "change": "+0.012",
+    "pct": "+0.32%",
+    "note": "Friday's last quote",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/"
+    }
+   }
+  ],
+  "spreads": [
+   {
+    "name": "Brent over WTI",
+    "value": "$12.36/bbl",
+    "note": "Calculated from the two crude quotes above."
+   },
+   {
+    "name": "Diesel over gasoline",
+    "value": "$53.38/bbl",
+    "note": "ULSD less RBOB, times 42 gallons. Calculated."
+   },
+   {
+    "name": "NYMEX 3-2-1 crack",
+    "value": "$37.36/bbl",
+    "note": "Two barrels of gasoline plus one of diesel, less three of WTI, per barrel. Calculated from the quotes above."
+   }
+  ]
+ },
+ "markets": {
+  "asof": "Close, Friday, November 27, 2026, a shortened session after Thanksgiving.",
+  "indexes": [
+   {
+    "name": "S&P 500",
+    "value": "7,297.49",
+    "change": "+114.71",
+    "pct": "+1.6%"
+   },
+   {
+    "name": "Dow Jones Industrial Average",
+    "value": "50,774.94",
+    "change": "+591.99",
+    "pct": "+1.2%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "value": "24,129.50",
+    "change": "+543.70",
+    "pct": "+2.3%"
+   },
+   {
+    "name": "Russell 2000",
+    "value": "2,750.30",
+    "change": "+46.24",
+    "pct": "+1.7%"
+   }
+  ],
+  "index_source": {
+   "name": "AP via WRAL",
+   "url": "https://www.wral.com/news/ap/04dab-how-major-us-stock-indexes-fared-friday-11-27-2026/"
+  },
+  "read": "US markets are shut for the weekend, so these are Friday's closes from a shortened session in which the S&P 500 rose 1.6% and capped a 5.6% weekly gain, AP reported. Brent settled Friday at $95.44, up about 3% on the week, and WTI at $83.08, Reuters reported. The first market test of today's OPEC+ meeting comes when futures reopen Sunday evening US time.",
+  "read_source": {
+   "name": "Reuters via AsiaOne",
+   "url": "https://www.asiaone.com/money/oil-notches-first-weekly-gain-november-supply-fears"
+  },
+  "stocks": [
+   {
+    "ticker": "RKH",
+    "name": "Rockhopper Exploration",
+    "segment": "Upstream",
+    "note": "Holds 35% of Sea Lion off the Falklands, which a UN sea law tribunal declined to suspend on Nov 28 by 18 votes to 3.",
+    "source": {
+     "name": "International Business Times via Yahoo News",
+     "url": "https://www.yahoo.com/news/world/articles/argentina-loses-bid-stop-oil-185446057.html"
+    }
+   },
+   {
+    "ticker": "NVPT",
+    "name": "Navitas Petroleum",
+    "segment": "Upstream",
+    "note": "Operator with 65% of Sea Lion; drilling is planned for early 2027 with production the following year.",
+    "source": {
+     "name": "International Business Times via Yahoo News",
+     "url": "https://www.yahoo.com/news/world/articles/argentina-loses-bid-stop-oil-185446057.html"
+    }
+   },
+   {
+    "ticker": "KMGZ",
+    "name": "KazMunayGas",
+    "segment": "National oil company",
+    "note": "Could raise its Tengiz and Karachaganak stakes if it bought Lukoil's Kazakh assets, valued at about $6 billion, The Times of Central Asia reported.",
+    "source": {
+     "name": "The Times of Central Asia",
+     "url": "https://timesca.com/u-s-backed-lukoil-deal-could-reshape-kazakhstans-oil-sector"
+    }
+   },
+   {
+    "ticker": "LKOH",
+    "name": "Lukoil",
+    "segment": "Integrated",
+    "note": "An Eldridge led consortium agreed Nov 25 to buy Lukoil International; Reuters reported payment of about $10 billion in Russian securities.",
+    "source": {
+     "name": "The Times of Central Asia",
+     "url": "https://timesca.com/u-s-backed-lukoil-deal-could-reshape-kazakhstans-oil-sector"
+    }
+   }
+  ]
+ },
+ "lead": {
+  "kicker": "Upstream: OPEC+ meets",
+  "chain": [
+   "upstream",
+   "midstream",
+   "market"
+  ],
+  "headline": "OPEC+ meets today set to hold first quarter targets as Iraq and Kazakhstan fight capacity numbers",
+  "dek": "Reuters sources say an agreement in principle keeps Q1 2027 output unchanged. The harder question is the group's first capacity review, which Iraq and Kazakhstan say lowballs them.",
+  "body": [
+   "OPEC+ oil ministers hold a series of four meetings today, Sunday, November 29, and are set to leave output targets for the first three months of 2027 unchanged, people with knowledge of the talks told Reuters. The group reached an agreement in principle on a rollover by Friday, sources said. Rapidan Energy Group also expects no change, citing uncertainty over how long the Iran war will last and how it will affect exports.",
+   "The meeting was meant to use the group's first ever review of members' production capacity to set 2027 targets. US consultant DeGolyer and MacNaughton assessed every member except Russia, Iran and Venezuela, Reuters reported. Preliminary findings put Iraq at 4.9 million barrels a day, which Baghdad rejects, and Kazakhstan is also seeking a higher figure. Russian Deputy Prime Minister Alexander Novak said on Wednesday the review would be finished by the end of the year. Iraq has warned it may leave OPEC if its quota is not raised; the UAE already left months ago.",
+   "The backdrop is a market that expects more oil than it needs once Gulf flows recover. Rystad Energy forecasts a 2027 surplus of about 5 million b/d, roughly 5% of world demand, even with only a partial Gulf recovery, Reuters reported. Middle East OPEC+ members have pumped below quota for much of 2026 because of the war. Brent settled Friday at $95.44 and WTI at $83.08."
+  ],
+  "flow": {
+   "upstream": "A rollover keeps quotas where they are, but many Gulf members cannot reach them anyway while Hormuz is disrupted. The capacity numbers matter more for 2027 than today's decision.",
+   "midstream": "Higher capacity baselines for Iraq and Kazakhstan would point to more barrels through Basra and the CPC line once routes reopen.",
+   "downstream": "Refiners face a 3-2-1 crack of about $37 a barrel on Friday's quotes, with diesel about $53 a barrel over gasoline.",
+   "market": "Brent's premium to WTI is $12.36 on Friday's settlements. A forecast surplus of 5 million b/d leans against that premium once Gulf supply returns."
+  },
+  "use": [
+   {
+    "who": "Producers",
+    "text": "Plan 2027 budgets on a group that is holding quotas, not cutting. A capacity fight that ends in higher baselines adds supply risk later in the year."
+   },
+   {
+    "who": "Midstream",
+    "text": "Watch whether Kazakhstan wins a higher number. Most of its exports move on the CPC pipeline to the Black Sea."
+   },
+   {
+    "who": "Refiners",
+    "text": "A rollover changes little for crude supply this winter. Product cracks are set more by Gulf refinery attacks than by today's meeting."
+   },
+   {
+    "who": "Traders",
+    "text": "The rollover is largely priced in by the Reuters reports. Any surprise is more likely to sit in capacity language or Iraq's response."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Reuters via Business Recorder",
+    "url": "https://www.brecorder.com/news/40451250/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist"
+   },
+   {
+    "name": "Reuters via Business Recorder",
+    "url": "https://www.brecorder.com/news/40451105/opec-set-to-keep-oil-production-targets-steady?v=401YwuNFhGQ6mTaVt6-14Axt"
+   },
+   {
+    "name": "Reuters via Gulf Times",
+    "url": "https://www.gulf-times.com/article/738992/business/kazakhstan-also-seeks-higher-oil-output-capacity-estimate-ahead-of-2027-opec-quota-debate"
+   },
+   {
+    "name": "OilPrice.com",
+    "url": "https://oilprice.com/"
+   }
+  ]
+ },
+ "briefs": [
+  {
+   "id": "money",
+   "segment": "Downstream",
+   "setting": "Refining",
+   "region": "Lagos, Nigeria",
+   "headline": "Dangote refinery shares start trading in Lagos on Tuesday",
+   "text": "Shares of Dangote Petroleum Refinery and Petrochemicals will list on the Nigerian Exchange on Tuesday, December 1, with the opening gong at 8 a.m. at NGX Group House in Lagos, Business Post reported. The IPO was priced at N525 a share with a minimum subscription of N5,250. The refinery first planned to sell 4.1 billion shares, and one lead adviser said up to 5.33 billion may be allotted with the over allotment option, ThisDay reported. Aliko Dangote is expected to keep about 83.5% and state oil company NNPC about 6.5%. The plant in the Lekki Free Zone is rated at 650,000 barrels a day, with a target of 1.4 million b/d.",
+   "why": "It is one of Africa's largest share sales and puts a price on the continent's biggest refinery, which has cut Nigeria's reliance on imported gasoline and competes for West African product markets.",
+   "sources": [
+    {
+     "name": "Business Post Nigeria",
+     "url": "https://businesspost.ng/economy/ngx-confirms-listing-of-dangote-refinery-shares-december-1/"
+    },
+    {
+     "name": "ThisDay, with Reuters",
+     "url": "https://www.thisdaylive.com/2026/11/26/dangote-confirms-refinery-shares-to-begin-trading-on-ngx-december-1/"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "segment": "Upstream",
+   "setting": "Offshore",
+   "region": "Falkland Islands",
+   "headline": "Sea law tribunal refuses Argentina's bid to halt Falklands Sea Lion project",
+   "text": "The International Tribunal for the Law of the Sea in Hamburg voted 18 to 3 on Saturday, November 28 to reject Argentina's request to temporarily suspend the Sea Lion oil project, International Business Times reported. The field lies about 130 miles north of the Falklands and holds an estimated 1.7 billion barrels. Israel's Navitas Petroleum holds 65% and the UK's Rockhopper Exploration 35%. Drilling is planned for early 2027 with production the following year, and two floating production units could reach 180,000 b/d by 2030. President Javier Milei said the decision \"is not the final word.\"",
+   "why": "The ruling removes the most immediate legal challenge to the project, which reached a final investment decision in December 2025 with first oil targeted for 2028.",
+   "sources": [
+    {
+     "name": "International Business Times via Yahoo News",
+     "url": "https://www.yahoo.com/news/world/articles/argentina-loses-bid-stop-oil-185446057.html"
+    },
+    {
+     "name": "World Oil",
+     "url": "https://worldoil.com/news/2025/12/10/fid-secured-for-sea-lion-field-offshore-falklands-first-oil-targeted-2028/"
+    }
+   ]
+  },
+  {
+   "id": "kazakhstan",
+   "segment": "Regulation",
+   "setting": "Onshore",
+   "region": "Kazakhstan",
+   "headline": "Lukoil sale puts about $6 billion of Kazakh stakes in play",
+   "text": "The consortium led by Todd Boehly's Eldridge that agreed on November 25 to buy Lukoil International would also take Lukoil's Kazakh holdings, valued at about $6 billion, The Times of Central Asia reported on November 27. They include 5% of Tengizchevroil, 13.5% of Karachaganak, 12.5% of the CPC pipeline and half of the Kalamkas-Sea, Khazar and Auezov projects. The US Development Finance Corporation is among the buyers. If KazMunayGas bought the stakes instead, its Tengiz share would rise to 25% from 20% and Karachaganak to 23.5% from 10%. OFAC's authorization for talks runs to December 19.",
+   "why": "The CPC line carries about 80% of Kazakhstan's crude exports, so who owns this slice matters to Western majors at Tengiz and to Kazakhstan's push for a higher OPEC+ capacity number.",
+   "sources": [
+    {
+     "name": "The Times of Central Asia",
+     "url": "https://timesca.com/u-s-backed-lukoil-deal-could-reshape-kazakhstans-oil-sector"
+    }
+   ]
+  },
+  {
+   "id": "hormuz",
+   "segment": "Cross-industry",
+   "setting": "Shipping",
+   "region": "Strait of Hormuz",
+   "headline": "Iran's Guards claim more tankers hit mines near Khasab",
+   "text": "Iran's IRGC Navy said one tanker struck a naval mine at the mouth of Oman's Khasab port and another exploded and caught fire east of the Strait of Hormuz, ANI reported on November 28. The Guards said both had switched off their positioning systems to use what they called a fake route through the strait. Iran's regular navy said the strait will not open until Iran's demands are met. UKMTO separately reported three vessels hit by unidentified projectiles while sailing east through the strait, with all crew accounted for. None of the mine claims has been independently confirmed, Latin Times noted.",
+   "why": "Each new claim, confirmed or not, raises the cost of insuring and routing tankers through the strait, which keeps a floor under Brent ahead of the OPEC+ meeting.",
+   "sources": [
+    {
+     "name": "The Tribune, with ANI",
+     "url": "https://www.tribuneindia.com/news/iran/irgc-navy-claims-tanker-struck-by-naval-mine-at-khasab-port-another-explodes-near-strait-of-hormuz"
+    },
+    {
+     "name": "Latin Times",
+     "url": "https://www.latintimes.com/iran-tankers-hit-mines-strait-hormuz-601874"
+    }
+   ]
+  }
+ ],
+ "docket": [
+  {
+   "agency": "ITLOS",
+   "action": "Argentina's request to suspend the Sea Lion oil project off the Falklands",
+   "date": "Nov 28, 2026",
+   "status": "Rejected, 18 to 3",
+   "means": "Drilling can proceed toward early 2027; Argentina says it is not the final word.",
+   "source": {
+    "name": "International Business Times via Yahoo News",
+    "url": "https://www.yahoo.com/news/world/articles/argentina-loses-bid-stop-oil-185446057.html"
+   }
+  },
+  {
+   "agency": "FERC",
+   "action": "Approval of five gas projects including Sabine Pass Stage 5, MVP Boost and Targa's Forza Pipeline",
+   "date": "Reported Nov 24, 2026",
+   "status": "Approved, unanimous",
+   "means": "Adds three LNG trains in Louisiana and new takeaway from Lea County to Waha.",
+   "source": {
+    "name": "Oklahoma Energy Today",
+    "url": "https://okenergytoday.com/2026/11/gas-pipeline-projects-win-ferc-approval/"
+   }
+  },
+  {
+   "agency": "Canada Indigenous Loan Guarantee Corp.",
+   "action": "About C$168 million guarantee for First Nations' investment in Coastal GasLink",
+   "date": "Nov 26, 2026",
+   "status": "Closed",
+   "means": "Fifth deal for the federal program; second Indigenous stake in the line.",
+   "source": {
+    "name": "The Canadian Press via CP24",
+    "url": "https://www.cp24.com/news/canada/2026/11/26/168m-loan-guarantee-provided-for-first-nations-investment-in-lng-pipeline/"
+   }
+  },
+  {
+   "agency": "Railroad Commission of Texas",
+   "action": "Investigation of Atmos Energy's distribution integrity management program",
+   "date": "Reported Nov 25, 2026",
+   "status": "Under investigation; revised plans due Dec 2",
+   "means": "Seven alleged violations and possible fines up to $2 million.",
+   "source": {
+    "name": "Texas Tribune",
+    "url": "https://www.texastribune.org/2026/11/25/texas-railroad-commission-investigates-atmos-energy/"
+   }
+  },
+  {
+   "agency": "US Treasury",
+   "action": "Sale of Lukoil International to a consortium led by Eldridge",
+   "date": "Agreed Nov 25, 2026",
+   "status": "Agreement reached; needs OFAC approval",
+   "means": "Share swap; proceeds held in a restricted account for five years or until sanctions lift. OFAC's authorization for talks on the Kazakh assets runs to Dec 19; the sale deadline is Feb 28.",
+   "source": {
+    "name": "Rigzone",
+    "url": "https://www.rigzone.com/news/eldridge_consortium_pens_deal_to_acquire_lukoil_international-26-nov-2026-185176-article/"
+   }
+  },
+  {
+   "agency": "Nigeria SEC",
+   "action": "Share allotment plan for the Dangote refinery IPO",
+   "date": "Nov 23, 2026",
+   "status": "Approved",
+   "means": "Shares begin trading on the Nigerian Exchange on December 1, Business Post reported.",
+   "source": {
+    "name": "Business Post Nigeria",
+    "url": "https://businesspost.ng/economy/ngx-confirms-listing-of-dangote-refinery-shares-december-1/"
+   }
+  },
+  {
+   "agency": "FERC",
+   "action": "NextDecade affiliate request to introduce fuel gas at Rio Grande LNG",
+   "date": "Reported Nov 24, 2026",
+   "status": "Filed",
+   "means": "A commissioning step toward first LNG, targeted for the second quarter of 2027.",
+   "source": {
+    "name": "NGI",
+    "url": "https://naturalgasintel.com/news/rio-grande-lng-close-to-introducing-natural-gas-to-first-liquefaction-train/"
+   }
+  },
+  {
+   "agency": "Norway Ministry of Energy",
+   "action": "Approval of Vår Energi's purchase of ConocoPhillips Skandinavia and the Teesside operator",
+   "date": "Agreed Nov 23, 2026",
+   "status": "Pending approval",
+   "means": "Closing expected by the end of the first quarter of 2027.",
+   "source": {
+    "name": "ConocoPhillips release",
+    "url": "https://www.conocophillips.com/news-media/story/conocophillips-announces-agreement-to-sell-norway-business-and-teesside-asset-to-var-energi-2/"
+   }
+  },
+  {
+   "agency": "NUPRC (Nigeria)",
+   "action": "2026 licensing round, 40 blocks",
+   "date": "Registration until Jan 15, 2027",
+   "status": "Open",
+   "means": "Pre-bid conference in Lagos on December 16.",
+   "source": {
+    "name": "BusinessDay",
+    "url": "https://businessday.ng/energy/article/nuprc-opens-portal-for-2026-oil-bid-round-as-40-blocks-go-on-offer/"
+   }
+  },
+  {
+   "agency": "OPEC+",
+   "action": "Ministerial meeting to set the 2027 production framework",
+   "date": "Nov 29, 2026",
+   "status": "Meeting today",
+   "means": "Reuters sources expect Q1 2027 targets unchanged; capacity review disputes with Iraq and Kazakhstan remain open.",
+   "source": {
+    "name": "Reuters via Business Recorder",
+    "url": "https://www.brecorder.com/news/40451250/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist"
+   }
+  },
+  {
+   "agency": "BOEM",
+   "action": "Next Gulf of America lease sale required under the One Big Beautiful Bill Act",
+   "date": "By Mar 15, 2027",
+   "status": "Required by statute",
+   "means": "The law calls for at least two Gulf sales a year through 2039, by March 15 and August 15.",
+   "source": {
+    "name": "boem.gov",
+    "url": "https://www.boem.gov/oil-gas-energy/leasing/proposed-nos-bbg-3"
+   }
+  }
+ ],
+ "basins": [
+  {
+   "name": "Iraq",
+   "setting": "Onshore conventional",
+   "line": "Preliminary OPEC+ review puts capacity at 4.9 million b/d; Baghdad wants a higher figure.",
+   "source": {
+    "name": "Reuters via Gulf Times",
+    "url": "https://www.gulf-times.com/article/738992/business/kazakhstan-also-seeks-higher-oil-output-capacity-estimate-ahead-of-2027-opec-quota-debate"
+   }
+  },
+  {
+   "name": "Kazakhstan",
+   "setting": "Onshore and Caspian offshore",
+   "line": "Seeking a higher capacity estimate while Lukoil's Tengiz, Karachaganak and CPC stakes change hands.",
+   "source": {
+    "name": "The Times of Central Asia",
+    "url": "https://timesca.com/u-s-backed-lukoil-deal-could-reshape-kazakhstans-oil-sector"
+   }
+  },
+  {
+   "name": "North Falkland Basin",
+   "setting": "Offshore",
+   "line": "Sea Lion, an estimated 1.7 billion barrels, cleared an Argentine bid to halt it.",
+   "source": {
+    "name": "International Business Times via Yahoo News",
+    "url": "https://www.yahoo.com/news/world/articles/argentina-loses-bid-stop-oil-185446057.html"
+   }
+  },
+  {
+   "name": "Strait of Hormuz",
+   "setting": "Shipping",
+   "line": "IRGC claims more tankers hit mines near Khasab; claims unconfirmed.",
+   "source": {
+    "name": "The Tribune, with ANI",
+    "url": "https://www.tribuneindia.com/news/iran/irgc-navy-claims-tanker-struck-by-naval-mine-at-khasab-port-another-explodes-near-strait-of-hormuz"
+   }
+  },
+  {
+   "name": "Lekki, Lagos",
+   "setting": "Refining",
+   "line": "The 650,000 b/d Dangote refinery lists on the NGX on December 1.",
+   "source": {
+    "name": "ThisDay, with Reuters",
+    "url": "https://www.thisdaylive.com/2026/11/26/dangote-confirms-refinery-shares-to-begin-trading-on-ngx-december-1/"
+   }
+  },
+  {
+   "name": "Venezuela",
+   "setting": "Onshore heavy oil",
+   "line": "Output about 1.2 million b/d in September; PDVSA targets 1.5 million b/d by end of next year.",
+   "source": {
+    "name": "Reuters via BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/business/international/2026/11/27/us-pushed-venezuela-iraq-to-consider-leaving-opec-sources-say-reuters-exclusive/"
+   }
+  }
+ ],
+ "leader": {
+  "week_of": "Week of November 23, 2026",
+  "name": "Nick Walker",
+  "role": "Chief executive, Vår Energi",
+  "summary": "Walker's company agreed on November 23 to buy ConocoPhillips' Norway business and its Teesside terminal stake for an enterprise value of $4.425 billion, taking over operatorship of the Greater Ekofisk Area and the Norpipe export system. He has led Vår Energi, Norway's Eni controlled independent, since September 2023.",
+  "path": "Before Vår he was chief executive of Lundin Energy until its sale to Aker BP in mid 2022, and he earlier worked at BP, Talisman Energy, Africa Oil and Cairn Oil & Gas under Vedanta. Vår says he has more than 30 years in technical, commercial and executive roles. He studied mining engineering at Imperial College London and computer science at University College London, and holds an MBA from City University Business School.",
+  "why": "The deal, on top of the BlueNord combination, puts Vår among the largest independent offshore producers, with a target of more than 500,000 boe/d into the mid 2030s. How he runs the ageing Ekofisk hub and its UK link will shape a large share of Norway's southern North Sea output.",
+  "sources": [
+   {
+    "name": "Vår Energi executive committee",
+    "url": "https://varenergi.no/en/about-us/executive-committee/"
+   },
+   {
+    "name": "Offshore Engineer",
+    "url": "https://www.oedigital.com/news/507756-former-lundin-energy-head-takes-the-helm-as-ceo-of-v-r-energi"
+   },
+   {
+    "name": "ConocoPhillips release",
+    "url": "https://www.conocophillips.com/news-media/story/conocophillips-announces-agreement-to-sell-norway-business-and-teesside-asset-to-var-energi-2/"
+   },
+   {
+    "name": "Offshore Energy",
+    "url": "https://www.offshore-energy.biz/2026/11/23/dollar44-billion-play-for-conocophillips-norwegian-oil-and-gas-assets-and-uk-infrastructure-expands-var-energis-north-sea-footprint"
+   }
+  ]
+ },
+ "events": [
+  {
+   "when": "Nov 29, 2026",
+   "name": "OPEC+ ministerial meeting",
+   "where": "OPEC+ ministers",
+   "note": "Decision on the 2027 production framework",
+   "url": "https://gvwire.com/2026/11/01/opec-keeps-december-oil-output-targets-steady-ahead-of-tougher-call-for-2027/"
+  },
+  {
+   "when": "Feb 2 to 4, 2027",
+   "name": "SPE Hydraulic Fracturing Technology Conference",
+   "where": "The Woodlands, Texas",
+   "note": "Completions and frac technology",
+   "url": "https://www.spe-events.org/hydraulicfracturing/about-the-conference"
+  },
+  {
+   "when": "Feb 3 to 5, 2027",
+   "name": "NAPE Summit",
+   "where": "Houston",
+   "note": "The upstream deal floor",
+   "url": "https://napeexpo.com/summit/exhibit"
+  },
+  {
+   "when": "Feb 8 to 11, 2027",
+   "name": "Produced Water Society 37th Annual Conference",
+   "where": "Sugar Land, Texas",
+   "note": "Water handling, disposal, reuse and minerals",
+   "url": "https://producedwatersociety.com/"
+  },
+  {
+   "when": "Mar 8 to 12, 2027",
+   "name": "CERAWeek by S&P Global",
+   "where": "Houston",
+   "note": "Executive conference; dates as listed by the organizer",
+   "url": "https://baxtel.com/events/ceraweek-2027"
+  },
+  {
+   "when": "May 3 to 5, 2027",
+   "name": "OTC with URTeC",
+   "where": "NRG Park, Houston",
+   "note": "Offshore and unconventional technology, co-located",
+   "url": "https://otcnet.org/"
+  },
+  {
+   "when": "Aug 3 to 5, 2027",
+   "name": "PWS Permian Basin Conference",
+   "where": "Bush Convention Center, Midland",
+   "note": "Produced water in the Permian",
+   "url": "https://producedwatersociety.com/"
+  },
+  {
+   "when": "Sep 14 to 17, 2027",
+   "name": "Gastech",
+   "where": "George R. Brown Convention Center, Houston",
+   "note": "Gas, LNG and hydrogen",
+   "url": "https://chemxplore.com/events/2027-gastech"
+  }
+ ],
+ "social": {
+  "kicker": "Morning: the flow",
+  "headline": "OPEC+ set to hold Q1 2027 targets today",
+  "points": [
+   "Reuters: agreement in principle",
+   "Iraq disputes 4.9M b/d estimate",
+   "Rystad sees 5M b/d surplus in 2027"
+  ],
+  "watch": "Statement after four meetings today.",
+  "caption": "OPEC+ ministers meet today, and Reuters sources say first quarter 2027 output targets will stay where they are.\n\nThe real argument is over capacity. A first ever review put Iraq at 4.9 million barrels a day, and Baghdad and Kazakhstan both want more. For US producers, that number shapes how much Gulf oil can come back next year.\n\nSources and the full edition: uticamidstream.com\n\n#OPEC #OilPrices #Iraq #Kazakhstan #Shale"
+ },
+ "social_slots": {
+  "midday": {
+   "kicker": "Midday: the money",
+   "headline": "Dangote refinery shares start trading Dec 1",
+   "points": [
+    "IPO priced at N525 a share",
+    "Dangote to keep about 83.5%",
+    "Target: 1.4M b/d of capacity"
+   ],
+   "watch": "Opening gong at the NGX in Lagos, Dec 1.",
+   "stat": {
+    "value": "N525",
+    "label": "Dangote refinery IPO price per share"
+   },
+   "caption": "Dangote's refinery goes public on Tuesday. Its shares open on the Nigerian Exchange on December 1 after an IPO priced at N525 each, with Aliko Dangote keeping about 83.5%.\n\nThe Lekki plant is rated at 650,000 barrels a day and aims for 1.4 million.\n\nWatch the first day's trading for how investors value Africa's biggest refinery.\n\nuticamidstream.com\n\n#Dangote #Nigeria #Refining #IPO #Africa"
+  },
+  "evening": {
+   "kicker": "Evening: the world",
+   "headline": "Sea law court lets Falklands oil project go on",
+   "points": [
+    "Tribunal vote: 18 to 3",
+    "An estimated 1.7 billion barrels",
+    "Drilling planned for early 2027"
+   ],
+   "watch": "Argentina's next legal move.",
+   "caption": "Hamburg, Saturday. The UN backed sea law tribunal turned down Argentina's request to freeze Sea Lion, the Navitas and Rockhopper oil project north of the Falklands, by 18 votes to 3.\n\nMilei says it is not the final word, but the partners can keep working toward drilling next year.\n\nRead the edition: uticamidstream.com\n\n#Falklands #Offshore #Argentina #OilAndGas"
+  }
+ }
+}
