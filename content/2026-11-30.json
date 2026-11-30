@@ -1,0 +1,659 @@
+{
+ "date": "2026-11-30",
+ "date_long": "November 30, 2026",
+ "edition": 13,
+ "prices": {
+  "asof": "Quotes from OilPrice.com, checked about 05:20 Central on Monday, November 30, 2026. The page still showed Friday's last quotes, labeled two days old (the OPEC basket three days), with no clock time. Futures reopened Sunday evening: Stocktwits reported Brent at $96.18 and WTI at $84.03 in overnight trade after the OPEC+ meeting, but those are not shown on the quote page, so the table keeps Friday's rows.",
+  "rows": [
+   {
+    "group": "Crude",
+    "name": "WTI (NYMEX)",
+    "value": "83.08",
+    "unit": "$/bbl",
+    "change": "-0.60",
+    "pct": "-0.72%",
+    "note": "Friday settlement; Sunday night trade near $84.03 per Stocktwits",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "Brent (ICE)",
+    "value": "95.44",
+    "unit": "$/bbl",
+    "change": "-1.13",
+    "pct": "-1.17%",
+    "note": "Friday settlement; Sunday night trade near $96.18 per Stocktwits",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "WTI Midland",
+    "value": "84.56",
+    "unit": "$/bbl",
+    "change": "-1.94",
+    "pct": "-2.24%",
+    "note": "Friday's last quote; page not yet updated for Monday",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "Murban (Platts)",
+    "value": "89.93",
+    "unit": "$/bbl",
+    "change": "+1.25",
+    "pct": "+1.41%",
+    "note": "Physical, dated Nov 27",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "OPEC basket",
+    "value": "86.28",
+    "unit": "$/bbl",
+    "change": "+3.34",
+    "pct": "+4.03%",
+    "note": "Stale: three days old",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/"
+    }
+   },
+   {
+    "group": "Gas",
+    "name": "Henry Hub (NYMEX)",
+    "value": "3.491",
+    "unit": "$/MMBtu",
+    "change": "-0.167",
+    "pct": "-4.57%",
+    "note": "Friday's last quote; page not yet updated for Monday",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/"
+    }
+   },
+   {
+    "group": "Products",
+    "name": "RBOB gasoline (NYMEX)",
+    "value": "2.444",
+    "unit": "$/gal",
+    "change": "+0.002",
+    "pct": "+0.07%",
+    "note": "Friday's last quote; page not yet updated for Monday",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/"
+    }
+   },
+   {
+    "group": "Products",
+    "name": "ULSD heating oil (NYMEX)",
+    "value": "3.715",
+    "unit": "$/gal",
+    "change": "+0.012",
+    "pct": "+0.32%",
+    "note": "Friday's last quote; page not yet updated for Monday",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/"
+    }
+   }
+  ],
+  "spreads": [
+   {
+    "name": "Brent over WTI",
+    "value": "$12.36/bbl",
+    "note": "Calculated from Friday's two crude settlements above."
+   },
+   {
+    "name": "Diesel over gasoline",
+    "value": "$53.38/bbl",
+    "note": "ULSD less RBOB, times 42 gallons. Calculated."
+   },
+   {
+    "name": "NYMEX 3-2-1 crack",
+    "value": "$37.36/bbl",
+    "note": "Two barrels of gasoline plus one of diesel, less three of WTI, per barrel. Calculated from the quotes above."
+   }
+  ]
+ },
+ "markets": {
+  "asof": "Close, Friday, November 27, 2026, the last US session before this edition.",
+  "indexes": [
+   {
+    "name": "S&P 500",
+    "value": "7,297.49",
+    "change": "+114.71",
+    "pct": "+1.6%"
+   },
+   {
+    "name": "Dow Jones Industrial Average",
+    "value": "50,774.94",
+    "change": "+591.99",
+    "pct": "+1.2%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "value": "24,129.50",
+    "change": "+543.70",
+    "pct": "+2.3%"
+   },
+   {
+    "name": "Russell 2000",
+    "value": "2,750.30",
+    "change": "+46.24",
+    "pct": "+1.7%"
+   }
+  ],
+  "index_source": {
+   "name": "AP via WRAL",
+   "url": "https://www.wral.com/news/ap/04dab-how-major-us-stock-indexes-fared-friday-11-27-2026/"
+  },
+  "read": "These are Friday's closes from a shortened session in which the S&P 500 rose 1.6% and capped a 5.6% weekly gain, AP reported. Oil traded higher overnight after OPEC+ put off its 2027 output decision to June, with Brent at $96.18 and WTI at $84.03 in Sunday evening trade, Stocktwits reported. ING said crude is still on track for its first monthly decline since June.",
+  "read_source": {
+   "name": "Stocktwits via Yahoo Finance",
+   "url": "https://finance.yahoo.com/energy/articles/oil-prices-climb-overnight-opec-045340555.html"
+  },
+  "stocks": [
+   {
+    "ticker": "YPF",
+    "name": "YPF",
+    "segment": "Integrated",
+    "note": "Signs the final investment decision on the $50.75 billion Argentina LNG project today with Eni and XRG; YPF holds 36%.",
+    "source": {
+     "name": "elDiarioAR",
+     "url": "https://www.eldiarioar.com/economia/ypf-firma-inversion-final-us-50-750-millones-proyecto-argentina-lng-capitales-italianos-arabes_1_13704925.html"
+    }
+   },
+   {
+    "ticker": "E",
+    "name": "Eni",
+    "segment": "Integrated",
+    "note": "Takes 32% of Argentina LNG; chair Giuseppina Di Foggia and CEO Claudio Descalzi are listed among the signatories.",
+    "source": {
+     "name": "elDiarioAR",
+     "url": "https://www.eldiarioar.com/economia/ypf-firma-inversion-final-us-50-750-millones-proyecto-argentina-lng-capitales-italianos-arabes_1_13704925.html"
+    }
+   },
+   {
+    "ticker": "PTR",
+    "name": "PetroChina",
+    "segment": "Integrated",
+    "note": "Plans about $6.3 billion for two ethane and propane fed ethylene plants of 1 million tons a year each, due by 2030.",
+    "source": {
+     "name": "OilPrice.com, citing Reuters",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/PetroChina-Bets-63-Billion-on-Ethylene-Despite-Global-Supply-Glut.html"
+    }
+   },
+   {
+    "ticker": "PKN",
+    "name": "Orlen",
+    "segment": "Refining",
+    "note": "Became the first buyer to cancel a long-term Qatar LNG deal, for 1 million tons a year, OilPrice.com reported.",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Energy/Energy-General/Qatars-LNG-Recovery-Falls-Short-as-Winter-Gas-Demand-Rises.html"
+    }
+   }
+  ]
+ },
+ "lead": {
+  "kicker": "Upstream: OPEC+ waits",
+  "chain": [
+   "upstream",
+   "midstream",
+   "market"
+  ],
+  "headline": "OPEC+ puts off 2027 output decision to June as Iraq disputes its capacity number",
+  "dek": "Ministers endorsed the first capacity review as the reference for 2027 baselines but set no quotas. Some members want more work with the consultants, due by the end of March.",
+  "body": [
+   "OPEC+ ministers met by videoconference on Sunday, November 29 for the 42nd OPEC and non-OPEC Ministerial Meeting and did not set production levels for 2027. The group said it will decide at its 43rd meeting on June 6, 2027, or earlier if market conditions permit, Upstox reported. Delegates said members had agreed in principle on Friday to keep first quarter 2027 quotas unchanged, though the statement does not spell out that rollover, The Deep Dive reported.",
+   "The meeting endorsed the outcome of the Maximum Sustainable Production Capacity assessment as the reference for 2027 baselines. Some countries asked for further talks with the independent consultants, and that work is due to finish by the end of March 2027. Iraq rejects a finding that its sustainable output is below 5 million barrels a day; Oil Minister Basim Mohammed Khudair wrote to OPEC that Iraq can produce 5.2 million b/d, against a current limit of 4.431 million. Kazakhstan also says its estimate is too low. The Joint Ministerial Monitoring Committee will keep meeting every two months.",
+   "Separately, Saudi Arabia, Russia, Iraq, Kuwait, Kazakhstan, Algeria and Oman said in a joint statement that shipping and insurance costs have risen to more than a third of the value of the oil carried, and that restoring damaged energy assets is costly and slow. Brent traded at $96.18 and WTI at $84.03 on Sunday evening, up from Friday's settlements of $95.44 and $83.08, Stocktwits reported."
+  ],
+  "flow": {
+   "upstream": "No new quotas until June leaves current targets in place, and many Gulf members still cannot reach them while Hormuz traffic is depressed.",
+   "midstream": "A higher Iraqi or Kazakh baseline would mean more barrels through Basra and the CPC line once routes recover; that call now waits for March and June.",
+   "downstream": "Refiners face a 3-2-1 crack of about $37 a barrel on Friday's quotes, with diesel about $53 a barrel over gasoline.",
+   "market": "Brent's premium to WTI is $12.36 on Friday's settlements. ING says oil is heading for its first monthly fall since June as the war risk premium fades."
+  },
+  "use": [
+   {
+    "who": "Producers",
+    "text": "Budget the first half of 2027 on today's quotas. The baseline fight that could add supply is now a June question."
+   },
+   {
+    "who": "Midstream",
+    "text": "Watch the end of March consultant review. Kazakhstan's number matters for CPC flows, Iraq's for southern exports."
+   },
+   {
+    "who": "Refiners",
+    "text": "Freight and insurance costs, which seven producers put above a third of cargo value, are doing more to product cracks than quotas."
+   },
+   {
+    "who": "Traders",
+    "text": "The June 6 date and the phrase \"or earlier\" give the group room to move if Gulf flows return faster than expected."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Upstox",
+    "url": "https://upstox.com/news/business-news/latest-updates/opec-fails-to-agree-on-2027-output-levels-defers-decision-to-june/article-204138"
+   },
+   {
+    "name": "The Deep Dive",
+    "url": "https://thedeepdive.ca/opec-postpones-2027-production-decision-to-june-as-iraq-disputes-its-capacity-estimate/"
+   },
+   {
+    "name": "Stocktwits via Yahoo Finance",
+    "url": "https://finance.yahoo.com/energy/articles/oil-prices-climb-overnight-opec-045340555.html"
+   },
+   {
+    "name": "OPEC",
+    "url": "https://www.opec.org/pr-detail/2055623-29-november-2026.html"
+   },
+   {
+    "name": "ING via FXStreet and TMGM",
+    "url": "https://tmgm.com/en-in/analysis/market-news/article/oil-opec-delays-2027-quota-decision-as-risk-premium-fades-ing-202611300709"
+   }
+  ]
+ },
+ "briefs": [
+  {
+   "id": "money",
+   "segment": "Gas and LNG",
+   "setting": "Onshore and offshore LNG",
+   "region": "Neuquén and Río Negro, Argentina",
+   "headline": "YPF, Eni and XRG sign $50.75 billion Argentina LNG investment decision",
+   "text": "YPF, Italy's Eni and ADNOC's investment arm XRG are signing the final investment decision on Argentina LNG today, Monday, November 30, at the Palacio Libertad in Buenos Aires, elDiarioAR reported. YPF holds 36% and Eni and XRG 32% each. The plan uses two floating liquefaction units of 6 million tons a year each off Punta Colorada in Río Negro, fed by two pipelines of about 525 km each from Vaca Muerta, The Rio Times reported, with production due to start in 2030. Financing is about 70% international debt and 30% equity, including up to $6 billion from the US Export-Import Bank. The project entered Argentina's RIGI incentive regime on November 20.",
+   "why": "It would be Argentina's first large LNG export project and a new Atlantic basin competitor for US Gulf Coast cargoes from 2030, built on shale gas from Vaca Muerta.",
+   "sources": [
+    {
+     "name": "elDiarioAR",
+     "url": "https://www.eldiarioar.com/economia/ypf-firma-inversion-final-us-50-750-millones-proyecto-argentina-lng-capitales-italianos-arabes_1_13704925.html"
+    },
+    {
+     "name": "The Rio Times",
+     "url": "https://www.riotimesonline.com/argentina-lng-ypf-eni-xrg-sign-us50-75-billion-fid/"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "segment": "Gas and LNG",
+   "setting": "Global",
+   "region": "China and Qatar",
+   "headline": "China cuts LNG buying as Asian spot prices sit near $28",
+   "text": "China's November LNG imports are forecast at about 5.9 million tons, 15% below a year earlier, as spot Asian LNG trades near $28 per MMBtu, about double last year's level, OilPrice.com reported, citing Bloomberg and Kpler. Ample domestic gas and high stocks are curbing purchases, and Japan is expected to overtake China as the largest LNG importer this year. On the supply side, Qatar loaded an average of 1.4 cargoes a day in November, up 25% from October but about half its prewar rate, with QatarEnergy's force majeure from April still in place.",
+   "why": "Weaker Chinese demand frees cargoes for Europe, which faces low storage and a ban on Russian LNG from January 1, and supports demand for US supply, now about 30% of the world market.",
+   "sources": [
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Cuts-LNG-Imports-as-High-Global-Gas-Prices-Bite.html"
+    },
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Energy/Energy-General/Qatars-LNG-Recovery-Falls-Short-as-Winter-Gas-Demand-Rises.html"
+    }
+   ]
+  },
+  {
+   "id": "petrochina",
+   "segment": "Downstream",
+   "setting": "Petrochemicals",
+   "region": "China",
+   "headline": "PetroChina plans $6.3 billion for two ethylene plants despite a glut",
+   "text": "PetroChina plans to spend the equivalent of $6.3 billion on two ethylene plants of 1 million tons a year each, using ethane and propane as feedstock, with completion targeted by 2030, OilPrice.com reported on November 30, citing Reuters. The plants would lift its NGL based ethylene capacity by about 75%. China already has the world's largest ethylene capacity, at 62.7 million tons a year in 2025, and global overcapacity has closed crackers in Europe.",
+   "why": "More ethane and propane fed crackers in China add long-term demand for NGLs, which US Gulf Coast terminals export.",
+   "sources": [
+    {
+     "name": "OilPrice.com, citing Reuters",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/PetroChina-Bets-63-Billion-on-Ethylene-Despite-Global-Supply-Glut.html"
+    }
+   ]
+  },
+  {
+   "id": "egypt",
+   "segment": "Downstream",
+   "setting": "Refining",
+   "region": "Alexandria, Egypt",
+   "headline": "Egypt leans on expanded MIDOR refinery to cut fuel imports",
+   "text": "Egypt is relying on the Middle East Oil Refinery in Alexandria, which expanded capacity by 60% to 160,000 barrels a day, as it tries to cut its fuel import bill, The Middle East Observer reported on November 30. Prime Minister Mostafa Madbouly called on November 24 for closer coordination between the finance and petroleum ministries on strategic fuel reserves. The government said in September that national refinery utilization had risen to over 80% from 66%.",
+   "why": "Every barrel refined at home trims Egypt's fuel import bill and its demand for cargoes from Mediterranean product markets.",
+   "sources": [
+    {
+     "name": "The Middle East Observer",
+     "url": "https://meobserver.news/energy/2026/11/30/egypts-midor-refinery-anchors-drive-to-cut-fuel-imports/"
+    }
+   ]
+  }
+ ],
+ "docket": [
+  {
+   "agency": "OPEC+",
+   "action": "2027 production levels and capacity baselines",
+   "date": "Nov 29, 2026",
+   "status": "Deferred to June 6, 2027",
+   "means": "Capacity assessment endorsed as the reference; further consultant work due by end of March 2027.",
+   "source": {
+    "name": "Upstox",
+    "url": "https://upstox.com/news/business-news/latest-updates/opec-fails-to-agree-on-2027-output-levels-defers-decision-to-june/article-204138"
+   }
+  },
+  {
+   "agency": "Argentina government (RIGI)",
+   "action": "Final investment decision on the $50.75 billion Argentina LNG project",
+   "date": "Nov 30, 2026",
+   "status": "Signing today",
+   "means": "Admitted to the RIGI incentive regime on Nov 20; production targeted for 2030.",
+   "source": {
+    "name": "elDiarioAR",
+    "url": "https://www.eldiarioar.com/economia/ypf-firma-inversion-final-us-50-750-millones-proyecto-argentina-lng-capitales-italianos-arabes_1_13704925.html"
+   }
+  },
+  {
+   "agency": "FERC",
+   "action": "Approval of five gas projects including Sabine Pass Stage 5, MVP Boost and Targa's Forza Pipeline",
+   "date": "Reported Nov 24, 2026",
+   "status": "Approved, unanimous",
+   "means": "Adds three LNG trains in Louisiana and new takeaway from Lea County to Waha.",
+   "source": {
+    "name": "Oklahoma Energy Today",
+    "url": "https://okenergytoday.com/2026/11/gas-pipeline-projects-win-ferc-approval/"
+   }
+  },
+  {
+   "agency": "Canada Indigenous Loan Guarantee Corp.",
+   "action": "About C$168 million guarantee for First Nations' investment in Coastal GasLink",
+   "date": "Nov 26, 2026",
+   "status": "Closed",
+   "means": "Fifth deal for the federal program; second Indigenous stake in the line.",
+   "source": {
+    "name": "The Canadian Press via CP24",
+    "url": "https://www.cp24.com/news/canada/2026/11/26/168m-loan-guarantee-provided-for-first-nations-investment-in-lng-pipeline/"
+   }
+  },
+  {
+   "agency": "Railroad Commission of Texas",
+   "action": "Investigation of Atmos Energy's distribution integrity management program",
+   "date": "Reported Nov 25, 2026",
+   "status": "Under investigation; revised plans due Dec 2",
+   "means": "Seven alleged violations and possible fines up to $2 million.",
+   "source": {
+    "name": "Texas Tribune",
+    "url": "https://www.texastribune.org/2026/11/25/texas-railroad-commission-investigates-atmos-energy/"
+   }
+  },
+  {
+   "agency": "US Treasury",
+   "action": "Sale of Lukoil International to a consortium led by Eldridge",
+   "date": "Agreed Nov 25, 2026",
+   "status": "Agreement reached; needs OFAC approval",
+   "means": "Share swap; proceeds held in a restricted account for five years or until sanctions lift. OFAC's authorization for talks on the Kazakh assets runs to Dec 19; the sale deadline is Feb 28.",
+   "source": {
+    "name": "Rigzone",
+    "url": "https://www.rigzone.com/news/eldridge_consortium_pens_deal_to_acquire_lukoil_international-26-nov-2026-185176-article/"
+   }
+  },
+  {
+   "agency": "Nigeria SEC",
+   "action": "Share allotment plan for the Dangote refinery IPO",
+   "date": "Nov 23, 2026",
+   "status": "Approved",
+   "means": "Shares begin trading on the Nigerian Exchange tomorrow, December 1, Business Post reported.",
+   "source": {
+    "name": "Business Post Nigeria",
+    "url": "https://businesspost.ng/economy/ngx-confirms-listing-of-dangote-refinery-shares-december-1/"
+   }
+  },
+  {
+   "agency": "FERC",
+   "action": "NextDecade affiliate request to introduce fuel gas at Rio Grande LNG",
+   "date": "Reported Nov 24, 2026",
+   "status": "Filed",
+   "means": "A commissioning step toward first LNG, targeted for the second quarter of 2027.",
+   "source": {
+    "name": "NGI",
+    "url": "https://naturalgasintel.com/news/rio-grande-lng-close-to-introducing-natural-gas-to-first-liquefaction-train/"
+   }
+  },
+  {
+   "agency": "Norway Ministry of Energy",
+   "action": "Approval of Vår Energi's purchase of ConocoPhillips Skandinavia and the Teesside operator",
+   "date": "Agreed Nov 23, 2026",
+   "status": "Pending approval",
+   "means": "Closing expected by the end of the first quarter of 2027.",
+   "source": {
+    "name": "ConocoPhillips release",
+    "url": "https://www.conocophillips.com/news-media/story/conocophillips-announces-agreement-to-sell-norway-business-and-teesside-asset-to-var-energi-2/"
+   }
+  },
+  {
+   "agency": "NUPRC (Nigeria)",
+   "action": "2026 licensing round, 40 blocks",
+   "date": "Registration until Jan 15, 2027",
+   "status": "Open",
+   "means": "Pre-bid conference in Lagos on December 16.",
+   "source": {
+    "name": "BusinessDay",
+    "url": "https://businessday.ng/energy/article/nuprc-opens-portal-for-2026-oil-bid-round-as-40-blocks-go-on-offer/"
+   }
+  },
+  {
+   "agency": "BOEM",
+   "action": "Next Gulf of America lease sale required under the One Big Beautiful Bill Act",
+   "date": "By Mar 15, 2027",
+   "status": "Required by statute",
+   "means": "The law calls for at least two Gulf sales a year through 2039, by March 15 and August 15.",
+   "source": {
+    "name": "boem.gov",
+    "url": "https://www.boem.gov/oil-gas-energy/leasing/proposed-nos-bbg-3"
+   }
+  },
+  {
+   "agency": "ITLOS",
+   "action": "Argentina's request to suspend the Sea Lion oil project off the Falklands",
+   "date": "Nov 28, 2026",
+   "status": "Rejected, 18 to 3",
+   "means": "Drilling can proceed toward early 2027; Argentina says it is not the final word.",
+   "source": {
+    "name": "International Business Times via Yahoo News",
+    "url": "https://www.yahoo.com/news/world/articles/argentina-loses-bid-stop-oil-185446057.html"
+   }
+  }
+ ],
+ "basins": [
+  {
+   "name": "Vaca Muerta",
+   "setting": "Onshore unconventional",
+   "line": "Gas for Argentina LNG will move about 525 km by two pipelines to Punta Colorada.",
+   "source": {
+    "name": "The Rio Times",
+    "url": "https://www.riotimesonline.com/argentina-lng-ypf-eni-xrg-sign-us50-75-billion-fid/"
+   }
+  },
+  {
+   "name": "Iraq",
+   "setting": "Onshore conventional",
+   "line": "Says it can produce 5.2 million b/d against a 4.431 million limit; OPEC+ decision now due in June.",
+   "source": {
+    "name": "The Deep Dive",
+    "url": "https://thedeepdive.ca/opec-postpones-2027-production-decision-to-june-as-iraq-disputes-its-capacity-estimate/"
+   }
+  },
+  {
+   "name": "Kazakhstan",
+   "setting": "Onshore and Caspian offshore",
+   "line": "Still seeking a higher capacity estimate in the review due by end of March.",
+   "source": {
+    "name": "The Deep Dive",
+    "url": "https://thedeepdive.ca/opec-postpones-2027-production-decision-to-june-as-iraq-disputes-its-capacity-estimate/"
+   }
+  },
+  {
+   "name": "Ras Laffan, Qatar",
+   "setting": "LNG",
+   "line": "November loadings averaged 1.4 cargoes a day, about half the prewar rate.",
+   "source": {
+    "name": "OilPrice.com",
+    "url": "https://oilprice.com/Energy/Energy-General/Qatars-LNG-Recovery-Falls-Short-as-Winter-Gas-Demand-Rises.html"
+   }
+  },
+  {
+   "name": "Alexandria, Egypt",
+   "setting": "Refining",
+   "line": "MIDOR now runs at 160,000 b/d after a 60% expansion.",
+   "source": {
+    "name": "The Middle East Observer",
+    "url": "https://meobserver.news/energy/2026/11/30/egypts-midor-refinery-anchors-drive-to-cut-fuel-imports/"
+   }
+  },
+  {
+   "name": "North Falkland Basin",
+   "setting": "Offshore",
+   "line": "Sea Lion cleared an Argentine bid to halt it; drilling planned for early 2027.",
+   "source": {
+    "name": "International Business Times via Yahoo News",
+    "url": "https://www.yahoo.com/news/world/articles/argentina-loses-bid-stop-oil-185446057.html"
+   }
+  }
+ ],
+ "leader": {
+  "week_of": "Week of November 30, 2026",
+  "name": "Horacio Marín",
+  "role": "Chairman and chief executive, YPF",
+  "summary": "Marín signs the final investment decision today on Argentina LNG, a $50.75 billion export project YPF owns 36% of with Eni and XRG. YPF says the project is three times the size of its 2013 shale alliance with Chevron. He also leads the company's 4x4 Plan.",
+  "path": "A chemical engineer from the National University of La Plata, he earned a master's in petroleum engineering at the University of Texas at Austin in 1994 and attended Stanford's executive program in 2009. He spent about 35 years at Techint's Tecpetrol, working in reservoir engineering in Venezuela and rising to president of exploration and production in 2022, and led development of the Fortín de Piedra gas field in Vaca Muerta. President-elect Javier Milei named him to run YPF in November 2023.",
+  "why": "If Argentina LNG is built on schedule, Vaca Muerta gas reaches world markets from 2030, and YPF becomes an LNG seller competing for the same buyers as US Gulf Coast plants.",
+  "sources": [
+   {
+    "name": "YPF",
+    "url": "https://english.ypf.com/thecompany/horacio-daniel-marin.html"
+   },
+   {
+    "name": "S&P Global Commodity Insights",
+    "url": "https://spglobal.com/commodity-insights/en/news-research/latest-news/crude-oil/112423-argentina-president-elect-picks-horacio-marn-to-run-ypf-in-run-up-to-selling-state-shares"
+   },
+   {
+    "name": "Chequeado",
+    "url": "https://chequeado.com/personajes/quien-es-horacio-marin/"
+   },
+   {
+    "name": "UT Austin Petroleum and Geosystems Engineering",
+    "url": "https://www.pge.utexas.edu/?p=4301"
+   },
+   {
+    "name": "elDiarioAR",
+    "url": "https://www.eldiarioar.com/economia/ypf-firma-inversion-final-us-50-750-millones-proyecto-argentina-lng-capitales-italianos-arabes_1_13704925.html"
+   }
+  ]
+ },
+ "events": [
+  {
+   "when": "Feb 2 to 4, 2027",
+   "name": "SPE Hydraulic Fracturing Technology Conference",
+   "where": "The Woodlands, Texas",
+   "note": "Completions and frac technology",
+   "url": "https://www.spe-events.org/hydraulicfracturing/about-the-conference"
+  },
+  {
+   "when": "Feb 3 to 5, 2027",
+   "name": "NAPE Summit",
+   "where": "Houston",
+   "note": "The upstream deal floor",
+   "url": "https://napeexpo.com/summit/exhibit"
+  },
+  {
+   "when": "Feb 8 to 11, 2027",
+   "name": "Produced Water Society 37th Annual Conference",
+   "where": "Sugar Land, Texas",
+   "note": "Water handling, disposal, reuse and minerals",
+   "url": "https://producedwatersociety.com/"
+  },
+  {
+   "when": "Mar 8 to 12, 2027",
+   "name": "CERAWeek by S&P Global",
+   "where": "Houston",
+   "note": "Executive conference; dates as listed by the organizer",
+   "url": "https://baxtel.com/events/ceraweek-2027"
+  },
+  {
+   "when": "May 3 to 5, 2027",
+   "name": "OTC with URTeC",
+   "where": "NRG Park, Houston",
+   "note": "Offshore and unconventional technology, co-located",
+   "url": "https://otcnet.org/"
+  },
+  {
+   "when": "Jun 6, 2027",
+   "name": "43rd OPEC and non-OPEC Ministerial Meeting",
+   "where": "OPEC+ ministers",
+   "note": "Decision on 2027 production levels, or earlier",
+   "url": "https://upstox.com/news/business-news/latest-updates/opec-fails-to-agree-on-2027-output-levels-defers-decision-to-june/article-204138"
+  },
+  {
+   "when": "Aug 3 to 5, 2027",
+   "name": "PWS Permian Basin Conference",
+   "where": "Bush Convention Center, Midland",
+   "note": "Produced water in the Permian",
+   "url": "https://producedwatersociety.com/"
+  },
+  {
+   "when": "Sep 14 to 17, 2027",
+   "name": "Gastech",
+   "where": "George R. Brown Convention Center, Houston",
+   "note": "Gas, LNG and hydrogen",
+   "url": "https://chemxplore.com/events/2027-gastech"
+  }
+ ],
+ "social": {
+  "kicker": "Morning: the flow",
+  "headline": "OPEC+ punts 2027 quotas to June 6",
+  "points": [
+   "No 2027 output levels set",
+   "Capacity review runs to March",
+   "Iraq claims 5.2M b/d capacity"
+  ],
+  "watch": "Consultant review due by end of March.",
+  "caption": "Will OPEC+ add barrels in 2027? Not decided. Ministers on Sunday pushed next year's output levels to a June 6 meeting, after members questioned the first capacity review that is meant to set new baselines.\n\nIraq says it can pump 5.2 million barrels a day. For US shale budgets, the supply question now runs to midyear.\n\nDetails and sources: uticamidstream.com\n\n#OPEC #OilPrices #Shale #Iraq #Energy"
+ },
+ "social_slots": {
+  "midday": {
+   "kicker": "Midday: the money",
+   "headline": "Vaca Muerta gas gets its LNG export go",
+   "points": [
+    "YPF 36%, Eni and XRG 32% each",
+    "Two 6 Mtpa floating units",
+    "Start of production in 2030"
+   ],
+   "watch": "Debt close and buyer contracts next.",
+   "stat": {
+    "value": "$50.75B",
+    "label": "Argentina LNG final investment decision"
+   },
+   "caption": "YPF, Eni and ADNOC's XRG sign today in Buenos Aires to build Argentina LNG, a $50.75 billion plan to ship Vaca Muerta gas from two floating plants in Río Negro starting in 2030.\n\nAbout 70% is debt, including up to $6 billion from the US Export-Import Bank.\n\nFull edition at uticamidstream.com\n\n#LNG #Argentina #VacaMuerta #YPF #Eni"
+  },
+  "evening": {
+   "kicker": "Evening: the world",
+   "headline": "China's LNG imports fall as spot nears $28",
+   "points": [
+    "November seen at 5.9M tons",
+    "Down 15% from a year ago",
+    "Qatar loads half its prewar rate"
+   ],
+   "watch": "Europe's Russian LNG ban starts Jan 1.",
+   "caption": "Asian LNG near $28 is too rich for China. Its November imports are seen at about 5.9 million tons, 15% lower than a year ago, and Japan may pass it as the top buyer this year.\n\nThose cargoes can head to Europe instead, where storage is low and Qatar is still loading only about half its prewar volume.\n\n#LNG #China #Qatar #NaturalGas"
+  }
+ }
+}
