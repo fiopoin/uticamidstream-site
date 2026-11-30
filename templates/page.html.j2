@@ -48,6 +48,7 @@
     <p class="dek">{{ d.lead.dek }}</p>
     {% for p in d.lead.body %}<p>{{ p }}</p>{% endfor %}
     <p class="src">Sources: {% for s in d.lead.sources %}<a href="{{ s.url }}" rel="noopener">{{ s.name }}</a>{% if not loop.last %}; {% endif %}{% endfor %}</p>
+    {% if d.lead.permalink %}<p class="pl-line"><a class="pl" href="{{ root }}{{ d.lead.permalink }}">Read and share this story</a></p>{% endif %}
    </article>
    <aside class="flowline" aria-label="How this story moves along the value chain">
     <h2>Along the chain</h2>
@@ -111,7 +112,7 @@
   <article class="brief" id="{{ b.id }}">
    <div class="tags"><p class="seg seg-{{ b.segment|lower|replace(' ','-')|replace('-and-','-') }}">{{ b.segment }}</p><p class="set"><span>{{ b.setting }}</span><span>{{ b.region }}</span></p></div>
    <div>
-    <h3>{{ b.headline }}</h3>
+    <h3>{% if b.permalink %}<a class="pl" href="{{ root }}{{ b.permalink }}">{{ b.headline }}</a>{% else %}{{ b.headline }}{% endif %}</h3>
     <div class="brief-body"><p>{{ b.text }}</p><p class="why"><b>Why it matters.</b> {{ b.why }}</p></div>
     <p class="src">Sources: {% for s in b.sources %}<a href="{{ s.url }}" rel="noopener">{{ s.name }}</a>{% if not loop.last %}; {% endif %}{% endfor %}</p>
    </div>

@@ -68,3 +68,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://uticamidstream.com/sitemap.xml
+Sitemap: https://uticamidstream.com/news-sitemap.xml

@@ -47,3 +47,8 @@ Commit as user "fiopoin" (noreply@fiopoin.com) and push to main. Verify the live
 
 
 - Never name the owner or FIOPO LLC anywhere on the site.
+
+## Story permalinks and news sitemap (Raj, Nov 29, 2026)
+- build.py calls tools/permalinks.py, which writes one page per story at news/<date>/<slug>.html (the lead and every brief; on fiopoin the four stories), with NewsArticle and BreadcrumbList schema, a news desk byline, sources, links to the rest of the edition and contextual links to the sister publications. Headlines on the edition pages link to these pages. Never hand edit news/; never rename a published slug (slugs come from the date and headline, so do not edit a headline after the edition is published).
+- The build also writes news-sitemap.xml (Google News format, last two days) and adds every story URL to sitemap.xml; robots.txt lists both sitemaps.
+- IndexNow after each verified publish: besides the homepage and archive URL, WebFetch https://api.indexnow.org/indexnow?url=<story URL>&key=85451c8b7550b63f7aad1cfd0189034c for each of today's news/<date>/*.html pages on https://uticamidstream.com/.

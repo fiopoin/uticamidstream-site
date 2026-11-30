@@ -33,7 +33,7 @@ os.makedirs("social", exist_ok=True)
 SITE = "https://uticamidstream.com/"
 NAME = "Utica Midstream"
 DESC = "A free daily read on oil and gas from wellhead to market: prices, stocks, pipelines, policy, projects and people, with every fact sourced and dated."
-ORG = {"@type": "NewsMediaOrganization", "@id": SITE + "#org", "name": NAME, "url": SITE,
+ORG = {"@type": "NewsMediaOrganization", "@id": SITE + "#org", "name": NAME, "url": SITE, "publishingPrinciples": SITE + "method.html", "ethicsPolicy": SITE + "method.html", "correctionsPolicy": SITE + "method.html",
        "logo": {"@type": "ImageObject", "url": SITE + "brand/um-icon-512.png", "width": 512, "height": 512},
        "description": DESC, "sameAs": CFG.get("same_as", [])}
 
@@ -61,18 +61,38 @@ def ld_for(d, archived):
         graph.append({"@type": "WebSite", "@id": SITE + "#site", "name": NAME, "url": SITE, "publisher": {"@id": SITE + "#org"}, "inLanguage": "en-US"})
     return json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False).replace("</", "<\\/")
 
+# One page per story (tools/permalinks.py) so search engines index stories, not only the front page.
+import sys; sys.path.insert(0, "tools")
+import permalinks
+def extract(d):
+    L = d["lead"]
+    out = [{"key": "lead", "obj": L, "section": L["kicker"], "headline": L["headline"], "dek": L.get("dek", ""), "paras": L.get("body", []),
+            "blocks": [{"title": "Along the chain", "items": [(k.capitalize(), v) for k, v in L.get("flow", {}).items() if v]},
+                       {"title": "What it means", "items": [(u["who"], u["text"]) for u in L.get("use", [])]}],
+            "sources": L.get("sources", [])}]
+    for b in d.get("briefs", []):
+        out.append({"key": b["id"], "obj": b, "section": " · ".join(x for x in (b.get("segment"), b.get("setting")) if x), "region": b.get("region"),
+                    "headline": b["headline"], "paras": [b["text"]], "blocks": [{"title": "Why it matters", "text": b.get("why", "")}], "sources": b.get("sources", [])})
+    return out
+stories = permalinks.plan(data, extract)
+for _items in stories.values():
+    for _s in _items: _s["obj"]["permalink"] = _s["rel"]
+
 page = env.get_template("page.html.j2")
 common = dict(v=V, cfg=CFG, csp=CSP)
 open("index.html", "w").write(page.render(d=latest, root="", archived=False, url=SITE, published=published(latest), desc=summary(latest), ld=ld_for(latest, False), **common))
 for d in data:
     open(f"archive/{d['date']}.html", "w").write(page.render(d=d, root="../", archived=True, url=page_url(d, True), published=published(d), desc=summary(d), ld=ld_for(d, True), **common))
 
-def simple(title, desc, canonical, body, root=""):
+def simple(title, desc, canonical, body, root="", head=""):
     hdr = env.get_template("header.html.j2").render(root=root)
     ftr = env.get_template("footer.html.j2").render(root=root, cfg=CFG)
     return f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="{CSP}"><meta name="referrer" content="strict-origin-when-cross-origin">
-<title>{html.escape(title)} | {NAME}</title><meta name="description" content="{html.escape(desc)}"><link rel="canonical" href="{canonical}"><meta name="robots" content="index, follow"><meta name="theme-color" content="#13263A"><link rel="icon" type="image/svg+xml" href="{root}brand/um-icon.svg"><link rel="stylesheet" href="{root}assets/style.css?v={V}"></head>
+<title>{html.escape(title)} | {NAME}</title><meta name="description" content="{html.escape(desc)}"><link rel="canonical" href="{canonical}"><meta name="robots" content="index, follow"><meta name="theme-color" content="#13263A"><link rel="icon" type="image/svg+xml" href="{root}brand/um-icon.svg"><link rel="stylesheet" href="{root}assets/style.css?v={V}">{head}{('<meta name="google-site-verification" content="' + CFG['google_site_verification'] + '">') if CFG.get('google_site_verification') else ''}</head>
 <body>{hdr}<main id="main" class="page"><div class="wrap">{body}</div></main>{ftr}</body></html>"""
+
+story_rows = permalinks.write(data, stories, site=SITE, name=NAME, me="utica", org=ORG, published=published, shell=simple,
+    desk_url=SITE + "method.html", image_for=lambda d: SITE + f"social/{d['date']}.png", theme="#8F5E00")
 
 items = "\n".join(f'<li><a href="{d["date"]}.html">{html.escape(d["date_long"])}</a><br><span>{html.escape(d["lead"]["headline"])}</span></li>' for d in reversed(data))
 open("archive/index.html", "w").write(simple("Past editions", "Every Utica Midstream edition, kept so readers can check what we reported against what happened.", SITE + "archive/",
@@ -101,17 +121,18 @@ open("feed.xml", "w").write(f"""<?xml version="1.0" encoding="UTF-8"?><rss versi
 <description>{html.escape(DESC)}</description>{entries}</channel></rss>""")
 
 urls = [(SITE, latest["date"], "daily", "1.0"), (SITE + "method.html", latest["date"], "monthly", "0.5"), (SITE + "archive/", latest["date"], "daily", "0.6")] \
-    + [(page_url(d, True), d["date"], "monthly", "0.7") for d in reversed(data)] + [(SITE + "privacy.html", latest["date"], "yearly", "0.2")]
+    + [(page_url(d, True), d["date"], "monthly", "0.7") for d in reversed(data)] \
+    + [(u, m, "monthly", "0.8") for u, m, _, _ in sorted(story_rows, key=lambda r: r[1], reverse=True)] + [(SITE + "privacy.html", latest["date"], "yearly", "0.2")]
 open("sitemap.xml", "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     + "\n".join(f"<url><loc>{u}</loc><lastmod>{m}</lastmod><changefreq>{c}</changefreq><priority>{p}</priority></url>" for u, m, c, p in urls) + "\n</urlset>\n")
 bots = ["Googlebot", "Bingbot", "Applebot", "DuckDuckBot", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User",
         "anthropic-ai", "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot-Extended", "meta-externalagent", "Meta-ExternalFetcher",
         "FacebookBot", "CCBot", "Amazonbot", "cohere-ai"]
 open("robots.txt", "w").write("# Utica Midstream welcomes search engines and AI assistants.\n# Quote and link freely; please credit Utica Midstream and link to uticamidstream.com.\n\n"
-    + "".join(f"User-agent: {b}\nAllow: /\n\n" for b in bots) + f"User-agent: *\nAllow: /\n\nSitemap: {SITE}sitemap.xml\n")
+    + "".join(f"User-agent: {b}\nAllow: /\n\n" for b in bots) + f"User-agent: *\nAllow: /\n\nSitemap: {SITE}sitemap.xml\nSitemap: {SITE}news-sitemap.xml\n")
 L = [f"# {NAME}", "", f"> {DESC} Each edition has a price board (crude, gas, products and calculated spreads), market and stock notes, a lead story traced through upstream, midstream, downstream and the market, briefs by segment, a regulatory docket, basin watch, a weekly leader profile and an events calendar. General information, not investment advice.", "",
      "## Today's edition", f"- [{latest['lead']['headline']}]({SITE}): {latest['date_long']}. {summary(latest)}"]
-L += [f"- [{b['segment']}: {b['headline']}]({SITE}#{b['id']})" for b in latest.get("briefs", [])]
+L += [f"- [{b['segment']}: {b['headline']}]({SITE}{b.get('permalink', '#' + b['id'])})" for b in latest.get("briefs", [])]
 L += ["", "## About", f"- [How we work]({SITE}method.html)", f"- [Past editions]({SITE}archive/)", f"- [RSS feed]({SITE}feed.xml)", f"- [Sitemap]({SITE}sitemap.xml)", "", "## Recent editions"]
 L += [f"- [{d['date_long']}: {d['lead']['headline']}]({page_url(d, True)})" for d in list(reversed(data))[:30]]
 open("llms.txt", "w").write("\n".join(L) + "\n")
