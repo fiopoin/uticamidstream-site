@@ -1,0 +1,672 @@
+{
+ "date": "2026-12-01",
+ "date_long": "December 1, 2026",
+ "edition": 14,
+ "prices": {
+  "asof": "Quotes from Trading Economics, dated Tuesday, December 1, 2026, checked about 05:30 Central. The page shows the date but no clock time, and Trading Economics says its prices are OTC and CFD based rather than official exchange settlements. OilPrice.com could not be reached for this edition, so WTI Midland, Murban and the OPEC basket are left out today. Monday's settlements, per Reuters: WTI $82.40, February Brent $90.44.",
+  "rows": [
+   {
+    "group": "Crude",
+    "name": "WTI (NYMEX)",
+    "value": "83.48",
+    "unit": "$/bbl",
+    "change": "+1.08",
+    "pct": "+1.31%",
+    "note": "Tuesday morning; Monday settlement $82.40 per Reuters",
+    "source": {
+     "name": "Trading Economics",
+     "url": "https://tradingeconomics.com/commodity/crude-oil"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "Brent (ICE)",
+    "value": "91.71",
+    "unit": "$/bbl",
+    "change": "+1.27",
+    "pct": "+1.40%",
+    "note": "February contract, Tuesday morning; settled $90.44 Monday per Reuters",
+    "source": {
+     "name": "Trading Economics",
+     "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+    }
+   },
+   {
+    "group": "Gas",
+    "name": "Henry Hub (NYMEX)",
+    "value": "3.439",
+    "unit": "$/MMBtu",
+    "change": "+0.06",
+    "pct": "+1.65%",
+    "note": "Tuesday morning",
+    "source": {
+     "name": "Trading Economics",
+     "url": "https://tradingeconomics.com/commodity/crude-oil"
+    }
+   },
+   {
+    "group": "Products",
+    "name": "RBOB gasoline (NYMEX)",
+    "value": "2.471",
+    "unit": "$/gal",
+    "change": "+0.05",
+    "pct": "+2.22%",
+    "note": "Tuesday morning",
+    "source": {
+     "name": "Trading Economics",
+     "url": "https://tradingeconomics.com/commodity/crude-oil"
+    }
+   },
+   {
+    "group": "Products",
+    "name": "ULSD heating oil (NYMEX)",
+    "value": "3.630",
+    "unit": "$/gal",
+    "change": "+0.04",
+    "pct": "+1.09%",
+    "note": "Tuesday morning",
+    "source": {
+     "name": "Trading Economics",
+     "url": "https://tradingeconomics.com/commodity/crude-oil"
+    }
+   }
+  ],
+  "spreads": [
+   {
+    "name": "Brent over WTI",
+    "value": "$8.23/bbl",
+    "note": "Calculated from the two crude quotes above."
+   },
+   {
+    "name": "Diesel over gasoline",
+    "value": "$48.68/bbl",
+    "note": "ULSD less RBOB, times 42 gallons. Calculated."
+   },
+   {
+    "name": "NYMEX 3-2-1 crack",
+    "value": "$36.53/bbl",
+    "note": "Two barrels of gasoline plus one of diesel, less three of WTI, per barrel. Calculated from the quotes above."
+   }
+  ]
+ },
+ "markets": {
+  "asof": "Close, Monday, November 30, 2026, the last US session before this edition.",
+  "indexes": [
+   {
+    "name": "S&P 500",
+    "value": "7,344.73",
+    "change": "+47.24",
+    "pct": "+0.6%"
+   },
+   {
+    "name": "Dow Jones Industrial Average",
+    "value": "50,823.73",
+    "change": "+48.79",
+    "pct": "+0.1%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "value": "24,479.21",
+    "change": "+349.71",
+    "pct": "+1.4%"
+   },
+   {
+    "name": "Russell 2000",
+    "value": "2,751.26",
+    "change": "+0.96",
+    "pct": "less than 0.1%"
+   }
+  ],
+  "index_source": {
+   "name": "AP via WRAL",
+   "url": "https://www.wral.com/news/ap/01d37-how-major-us-stock-indexes-fared-monday-11-30-2026/"
+  },
+  "read": "Stocks rose on Monday, with the Nasdaq up 1.4% and the S&P 500 on its first two day winning streak in three weeks, AP reported. Oil ended November with its steepest monthly losses in years: WTI settled at $82.40, down just shy of 21% for the month, and Brent fell just under 19%, as Gulf producers kept exporting despite attacks on tankers, Reuters reported. US strategic reserve stocks fell to 270.5 million barrels, the lowest since August 1982.",
+  "read_source": {
+   "name": "Reuters via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html"
+  },
+  "stocks": [
+   {
+    "ticker": "TRGP",
+    "name": "Targa Resources",
+    "segment": "Midstream",
+    "note": "Agreed to buy Kinetik for about $13.3 billion including about $4.1 billion of net debt; close expected in the first quarter of 2027.",
+    "source": {
+     "name": "Investing.com",
+     "url": "https://www.investing.com/news/company-news/targa-resources-to-acquire-kinetik-in-133b-cashstock-deal-93CH-5055353"
+    }
+   },
+   {
+    "ticker": "KNTK",
+    "name": "Kinetik",
+    "segment": "Midstream",
+    "note": "Holders get $26.25 cash plus 0.1042 Targa shares, valued at $56.00 a share on Targa's Nov 25 close. Shares were 6.7% lower before Monday's open, Stocktwits reported.",
+    "source": {
+     "name": "Stocktwits via Yahoo Finance",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/targa-strikes-13-3b-deal-124616882.html"
+    }
+   },
+   {
+    "ticker": "CQP",
+    "name": "Cheniere Energy Partners",
+    "segment": "LNG",
+    "note": "Took the final investment decision on Phase 1 of the Sabine Pass expansion, backed by a $3.25 billion term loan.",
+    "source": {
+     "name": "BIC Magazine",
+     "url": "https://www.bicmagazine.com/industry/natgas-lng/cheniere-partners-announce-positive-final-investment-decisio/"
+    }
+   },
+   {
+    "ticker": "LNG",
+    "name": "Cheniere Energy",
+    "segment": "LNG",
+    "note": "Gave Bechtel full notice to proceed on Sabine Pass Train 7; the wider plan targets about 20 mtpa.",
+    "source": {
+     "name": "Construction Review",
+     "url": "https://constructionreviewonline.com/cheniere-approves-first-phase-of-sabine-pass-lng-expansion-awards-bechtel-full-construction-notice/"
+    }
+   }
+  ]
+ },
+ "lead": {
+  "kicker": "Midstream: Permian consolidation",
+  "chain": [
+   "upstream",
+   "midstream",
+   "market"
+  ],
+  "headline": "Targa agrees to buy Kinetik for $13.3 billion, adding 2.8 Bcf/d of Delaware Basin processing",
+  "dek": "The cash and stock deal values Kinetik at $56 a share and lifts Targa's Permian processing by about a quarter, to roughly 14 Bcf/d. Closing is expected in the first quarter of 2027.",
+  "body": [
+   "Targa Resources said on Monday, November 30 that it will acquire Kinetik in a transaction valued at about $13.3 billion, including about $4.1 billion of Kinetik's net debt, Investing.com and Offshore Technology reported. Kinetik holders will receive $26.25 in cash plus 0.1042 Targa shares for each share or unit, worth $56.00 based on Targa's November 25 close, and Targa expects to issue about 17.3 million new shares.",
+   "Kinetik runs about 4,000 miles of gas gathering pipe and about 2.8 Bcf/d of processing capacity in the Delaware Basin, and owns 55.5% of the Permian Highway gas pipeline and 33% of the Shin Oak NGL line, both non-operated. Targa says the deal raises its Permian processing by about 25% to about 14 Bcf/d and adds mid single digit accretion to adjusted cash flow from operations per share. It expects leverage of about 4.0 times at closing and has fully committed financing for the cash portion.",
+   "Both boards approved the deal unanimously, and holders of more than half of Kinetik's voting power have signed support agreements. It still needs a Kinetik shareholder vote, the end of the Hart-Scott-Rodino waiting period and an effective Targa registration statement. Targa chief executive Matt Meloy called Kinetik a \"highly complementary asset base\". Kinetik shares were 6.7% lower before Monday's open, Stocktwits reported."
+  ],
+  "flow": {
+   "upstream": "Delaware Basin producers on Kinetik's system would deal with Targa for gathering and processing.",
+   "midstream": "Targa gains a majority stake in Permian Highway, a main route for Waha gas to the Gulf Coast, plus a share of Shin Oak for NGLs.",
+   "downstream": "More Permian NGLs moving through one company's plants and pipes feeds Gulf Coast fractionation and export docks.",
+   "market": "WTI settled at $82.40 on Monday after a November drop of nearly 21%, Reuters reported. The deal is priced off gas and NGL volumes rather than crude."
+  },
+  "use": [
+   {
+    "who": "Producers",
+    "text": "Check gathering and processing contracts for assignment and change of control terms before the first quarter close."
+   },
+   {
+    "who": "Midstream",
+    "text": "Fewer independent Delaware processors are left after this deal, which changes who competes for new acreage dedications."
+   },
+   {
+    "who": "Investors",
+    "text": "Kinetik's vote and the antitrust waiting period are the two steps that set the timetable."
+   },
+   {
+    "who": "Gas buyers",
+    "text": "Permian Highway's majority owner changes hands, so watch for shifts in how Waha gas is marketed to the coast."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/company-news/targa-resources-to-acquire-kinetik-in-133b-cashstock-deal-93CH-5055353"
+   },
+   {
+    "name": "Offshore Technology",
+    "url": "https://www.offshore-technology.com/news/targa-kinetik-13-3bn-acquisition/"
+   },
+   {
+    "name": "Stocktwits via Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/targa-strikes-13-3b-deal-124616882.html"
+   },
+   {
+    "name": "Reuters via Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/commodities/articles/oil-heads-first-monthly-loss-041909534.html"
+   }
+  ]
+ },
+ "briefs": [
+  {
+   "id": "money",
+   "segment": "Gas and LNG",
+   "setting": "Onshore LNG",
+   "region": "Cameron Parish, Louisiana",
+   "headline": "Cheniere takes investment decision on Sabine Pass Train 7",
+   "text": "Cheniere Energy Partners took a final investment decision on Phase 1 of its Sabine Pass Liquefaction expansion on November 30, BIC Magazine reported. Phase 1 is one liquefaction train, Train 7, plus a boil off gas reliquefaction unit and tie ins, for about 6.5 to 7 million tons a year including expected debottlenecking. Bechtel received full notice to proceed under a lump sum, turnkey contract. A $3.25 billion senior secured term loan closed on November 24 to fund about half the cost, with the rest expected from Cheniere Partners' cash flow. The full plan calls for up to three trains and about 20 million tons a year; FERC's November 19 order covers Trains 7 to 9.",
+   "why": "It adds a sizable new US LNG supply source and more feed gas demand on the Gulf Coast, at a time when Qatar is loading about half its prewar volume.",
+   "sources": [
+    {
+     "name": "BIC Magazine",
+     "url": "https://www.bicmagazine.com/industry/natgas-lng/cheniere-partners-announce-positive-final-investment-decisio/"
+    },
+    {
+     "name": "Construction Review",
+     "url": "https://constructionreviewonline.com/cheniere-approves-first-phase-of-sabine-pass-lng-expansion-awards-bechtel-full-construction-notice/"
+    },
+    {
+     "name": "Downstream Calendar",
+     "url": "https://downstreamcalendar.com/cheniere-takes-fid-on-sabine-pass-train-7-issues-bechtel-full-notice-to-proceed"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "segment": "Cross-industry",
+   "setting": "Global shipping",
+   "region": "Strait of Hormuz and Saudi Arabia",
+   "headline": "Iran's Guards say two more tankers hit mines as oil rebounds",
+   "text": "Iran's Revolutionary Guards navy said on Tuesday that two tankers exploded after hitting mines off Oman's Musandam Peninsula and north of Khasab, DNE Africa reported; no maritime authority had confirmed it by midday. The Joint Maritime Information Centre keeps its threat level at severe. The Houthis also claimed strikes on Jeddah port and Eastern Province gas facilities. Brent rose $1.52 to $91.96 and WTI $1.40 to $83.80 early Tuesday, Reuters reported, after both fell in November. A Reuters survey expects Saudi Arabia to cut its January Arab Light price to Asia for a third month, and Iraq denied reports that it considered suspending its OPEC membership.",
+   "why": "Freight, insurance and route risk around Hormuz keep a premium in Middle East barrels even as Gulf export volumes recover, which matters for Asian and European buyers weighing Atlantic basin crude.",
+   "sources": [
+    {
+     "name": "DNE Africa",
+     "url": "https://africa.dailynewsegypt.com/iran-tankers-hormuz-mines-musandam/"
+    },
+    {
+     "name": "Reuters via Arab News",
+     "url": "https://www.arabnews.com/energy/oil-gains-over-1-as-mideast-disruptions-counter-supply-glut-concern-3014703"
+    }
+   ]
+  },
+  {
+   "id": "dangote",
+   "segment": "Downstream",
+   "setting": "Refining",
+   "region": "Lagos, Nigeria",
+   "headline": "Dangote refinery shares start trading on the Nigerian Exchange",
+   "text": "Dangote Petroleum Refinery and Petrochemicals began trading on the Nigerian Exchange's main board on Tuesday, December 1, with 125.46 billion shares listed, ThisDay reported. The IPO, priced at N525 a share, raised about N2.8 trillion, about $2 billion, after allotment was raised to about 5.33 billion shares from 4.1 billion. The listing values the 700,000 barrel a day refinery at about N65.2 trillion. NGX Regulation suspended the 10% daily price limit for the first trading day, so the price will be set by the market after an opening auction, Premium Times reported.",
+   "why": "Africa's largest refinery is now priced daily by public investors, a test of how markets value a plant that has cut Nigeria's fuel imports and reshaped Atlantic gasoline trade.",
+   "sources": [
+    {
+     "name": "ThisDay",
+     "url": "https://www.thisdaylive.com/2026/12/01/dangote-refinery-begins-trading-on-ngx-today-raises-2bn-from-ipo/"
+    },
+    {
+     "name": "Premium Times",
+     "url": "https://www.premiumtimesng.com/business/business-news/929219-ngx-suspends-first-day-ipo-price-movement-limit-as-dangote-refinery-lists-shares.html"
+    }
+   ]
+  },
+  {
+   "id": "lngrules",
+   "segment": "Regulation",
+   "setting": "LNG",
+   "region": "United States",
+   "headline": "FERC and PHMSA LNG rule proposals near comment deadlines",
+   "text": "Two US rulemakings on LNG plants are open for comment, the law firm Beatty & Wozniak wrote. FERC proposed on October 15 a three tier blanket authorization program for LNG plants, modeled on the pipeline blanket certificate, with 60 day prior notice for capacity increases inside a plant's footprint and 90 days for new trains, tanks or berths on up to 25 more acres; comments are due December 21. PHMSA proposed on October 28 a full revision of its Part 193 LNG safety rules, adopting the 2026 edition of NFPA 59A, with estimated savings of nearly $100 million a year; comments are due January 4.",
+   "why": "Faster paths for brownfield trains and berths would cut the time and cost of expansions like Sabine Pass, but the firm notes the two agencies' drafts are not yet coordinated.",
+   "sources": [
+    {
+     "name": "Beatty & Wozniak",
+     "url": "https://www.bwenergylaw.com/blog/2026/11/cos-face-uncertainty-over-parallel-updates-to-lng-rules/"
+    }
+   ]
+  },
+  {
+   "id": "india",
+   "segment": "Upstream",
+   "setting": "Offshore",
+   "region": "India",
+   "headline": "India sweetens terms for 18 deepwater blocks ahead of December 17 bids",
+   "text": "India's Directorate General of Hydrocarbons issued revised bidding terms on November 26 for 18 deepwater and ultra deepwater blocks covering about 162,000 square kilometers, Business Today reported on November 30. For seven blocks in producing basins, the government takes no revenue share in the first five years of output unless annual revenue tops $2.5 billion. The state will cover up to 50% of eligible drilling costs, capped at 675 crore rupees a well, and bids are now due December 17. The Petroleum Ministry puts a deepwater well at $125 million to $150 million.",
+   "why": "Lower entry costs are aimed at drawing international partners for ONGC and Oil India into frontier offshore acreage.",
+   "sources": [
+    {
+     "name": "Business Today",
+     "url": "https://businesstoday.in/latest/corporate/story/eight-deadline-extensions-150-million-per-well-why-india-is-sweetening-offshore-oil-exploration-deals-570150-2026-11-30"
+    }
+   ]
+  }
+ ],
+ "docket": [
+  {
+   "agency": "FTC/DOJ (HSR) and Kinetik shareholders",
+   "action": "Targa Resources' $13.3 billion acquisition of Kinetik",
+   "date": "Announced Nov 30, 2026",
+   "status": "Pending",
+   "means": "Needs the HSR waiting period to end and a Kinetik vote; close expected in Q1 2027.",
+   "source": {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/company-news/targa-resources-to-acquire-kinetik-in-133b-cashstock-deal-93CH-5055353"
+   }
+  },
+  {
+   "agency": "NGX Regulation",
+   "action": "First day price limit suspended for the Dangote refinery listing",
+   "date": "Nov 30, 2026",
+   "status": "Effective; trading began Dec 1",
+   "means": "The 10% daily limit applies again from the second trading day.",
+   "source": {
+    "name": "Premium Times",
+    "url": "https://www.premiumtimesng.com/business/business-news/929219-ngx-suspends-first-day-ipo-price-movement-limit-as-dangote-refinery-lists-shares.html"
+   }
+  },
+  {
+   "agency": "OPEC+",
+   "action": "2027 production levels and capacity baselines",
+   "date": "Nov 29, 2026",
+   "status": "Deferred to June 6, 2027",
+   "means": "Capacity assessment endorsed as the reference; further consultant work due by end of March 2027.",
+   "source": {
+    "name": "Upstox",
+    "url": "https://upstox.com/news/business-news/latest-updates/opec-fails-to-agree-on-2027-output-levels-defers-decision-to-june/article-204138"
+   }
+  },
+  {
+   "agency": "Argentina government (RIGI)",
+   "action": "Final investment decision on the $50.75 billion Argentina LNG project",
+   "date": "Nov 30, 2026",
+   "status": "FID taken Nov 30",
+   "means": "Production targeted for 2030; YPF 36%, Eni and XRG 32% each.",
+   "source": {
+    "name": "elDiarioAR",
+    "url": "https://www.eldiarioar.com/economia/ypf-firma-inversion-final-us-50-750-millones-proyecto-argentina-lng-capitales-italianos-arabes_1_13704925.html"
+   }
+  },
+  {
+   "agency": "Canada Indigenous Loan Guarantee Corp.",
+   "action": "About C$168 million guarantee for First Nations' investment in Coastal GasLink",
+   "date": "Nov 26, 2026",
+   "status": "Closed",
+   "means": "Fifth deal for the federal program; second Indigenous stake in the line.",
+   "source": {
+    "name": "The Canadian Press via CP24",
+    "url": "https://www.cp24.com/news/canada/2026/11/26/168m-loan-guarantee-provided-for-first-nations-investment-in-lng-pipeline/"
+   }
+  },
+  {
+   "agency": "Railroad Commission of Texas",
+   "action": "Investigation of Atmos Energy's distribution integrity management program",
+   "date": "Reported Nov 25, 2026",
+   "status": "Under investigation; revised plans due Dec 2",
+   "means": "Seven alleged violations and possible fines up to $2 million.",
+   "source": {
+    "name": "Texas Tribune",
+    "url": "https://www.texastribune.org/2026/11/25/texas-railroad-commission-investigates-atmos-energy/"
+   }
+  },
+  {
+   "agency": "US Treasury",
+   "action": "Sale of Lukoil International to a consortium led by Eldridge",
+   "date": "Agreed Nov 25, 2026",
+   "status": "Agreement reached; needs OFAC approval",
+   "means": "Share swap; proceeds held in a restricted account for five years or until sanctions lift. OFAC's authorization for talks on the Kazakh assets runs to Dec 19; the sale deadline is Feb 28.",
+   "source": {
+    "name": "Rigzone",
+    "url": "https://www.rigzone.com/news/eldridge_consortium_pens_deal_to_acquire_lukoil_international-26-nov-2026-185176-article/"
+   }
+  },
+  {
+   "agency": "FERC",
+   "action": "NextDecade affiliate request to introduce fuel gas at Rio Grande LNG",
+   "date": "Reported Nov 24, 2026",
+   "status": "Filed",
+   "means": "A commissioning step toward first LNG, targeted for the second quarter of 2027.",
+   "source": {
+    "name": "NGI",
+    "url": "https://naturalgasintel.com/news/rio-grande-lng-close-to-introducing-natural-gas-to-first-liquefaction-train/"
+   }
+  },
+  {
+   "agency": "Norway Ministry of Energy",
+   "action": "Approval of Vår Energi's purchase of ConocoPhillips Skandinavia and the Teesside operator",
+   "date": "Agreed Nov 23, 2026",
+   "status": "Pending approval",
+   "means": "Closing expected by the end of the first quarter of 2027.",
+   "source": {
+    "name": "ConocoPhillips release",
+    "url": "https://www.conocophillips.com/news-media/story/conocophillips-announces-agreement-to-sell-norway-business-and-teesside-asset-to-var-energi-2/"
+   }
+  },
+  {
+   "agency": "NUPRC (Nigeria)",
+   "action": "2026 licensing round, 40 blocks",
+   "date": "Registration until Jan 15, 2027",
+   "status": "Open",
+   "means": "Pre-bid conference in Lagos on December 16.",
+   "source": {
+    "name": "BusinessDay",
+    "url": "https://businessday.ng/energy/article/nuprc-opens-portal-for-2026-oil-bid-round-as-40-blocks-go-on-offer/"
+   }
+  },
+  {
+   "agency": "BOEM",
+   "action": "Next Gulf of America lease sale required under the One Big Beautiful Bill Act",
+   "date": "By Mar 15, 2027",
+   "status": "Required by statute",
+   "means": "The law calls for at least two Gulf sales a year through 2039, by March 15 and August 15.",
+   "source": {
+    "name": "boem.gov",
+    "url": "https://www.boem.gov/oil-gas-energy/leasing/proposed-nos-bbg-3"
+   }
+  },
+  {
+   "agency": "ITLOS",
+   "action": "Argentina's request to suspend the Sea Lion oil project off the Falklands",
+   "date": "Nov 28, 2026",
+   "status": "Rejected, 18 to 3",
+   "means": "Drilling can proceed toward early 2027; Argentina says it is not the final word.",
+   "source": {
+    "name": "International Business Times via Yahoo News",
+    "url": "https://www.yahoo.com/news/world/articles/argentina-loses-bid-stop-oil-185446057.html"
+   }
+  },
+  {
+   "agency": "FERC",
+   "action": "Blanket authorization program for LNG plants (RM26-2-001)",
+   "date": "Proposed Oct 15, 2026",
+   "status": "Comments due Dec 21",
+   "means": "60 or 90 day prior notice for in footprint growth and new trains, tanks or berths.",
+   "source": {
+    "name": "Beatty & Wozniak",
+    "url": "https://www.bwenergylaw.com/blog/2026/11/cos-face-uncertainty-over-parallel-updates-to-lng-rules/"
+   }
+  },
+  {
+   "agency": "PHMSA",
+   "action": "Revision of LNG safety rules, 49 CFR Part 193 (PHMSA-2019-0091)",
+   "date": "Proposed Oct 28, 2026",
+   "status": "Comments due Jan 4, 2027",
+   "means": "Adopts NFPA 59A (2026); siting provisions apply five years after publication.",
+   "source": {
+    "name": "Beatty & Wozniak",
+    "url": "https://www.bwenergylaw.com/blog/2026/11/cos-face-uncertainty-over-parallel-updates-to-lng-rules/"
+   }
+  },
+  {
+   "agency": "India DGH",
+   "action": "Revised terms for 18 deepwater and ultra deepwater blocks",
+   "date": "Issued Nov 26, 2026",
+   "status": "Bids due Dec 17",
+   "means": "Revenue share holiday in seven blocks and up to 50% drilling cost support.",
+   "source": {
+    "name": "Business Today",
+    "url": "https://businesstoday.in/latest/corporate/story/eight-deadline-extensions-150-million-per-well-why-india-is-sweetening-offshore-oil-exploration-deals-570150-2026-11-30"
+   }
+  }
+ ],
+ "basins": [
+  {
+   "name": "Delaware Basin",
+   "setting": "Onshore unconventional",
+   "line": "Kinetik's 4,000 miles of gathering and 2.8 Bcf/d of processing go to Targa.",
+   "source": {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/company-news/targa-resources-to-acquire-kinetik-in-133b-cashstock-deal-93CH-5055353"
+   }
+  },
+  {
+   "name": "Sabine Pass, Louisiana",
+   "setting": "LNG",
+   "line": "Train 7 approved; Phase 1 adds about 6.5 to 7 mtpa.",
+   "source": {
+    "name": "BIC Magazine",
+    "url": "https://www.bicmagazine.com/industry/natgas-lng/cheniere-partners-announce-positive-final-investment-decisio/"
+   }
+  },
+  {
+   "name": "Strait of Hormuz",
+   "setting": "Offshore shipping",
+   "line": "Iran's Guards claim two mine strikes off Musandam; not yet confirmed.",
+   "source": {
+    "name": "DNE Africa",
+    "url": "https://africa.dailynewsegypt.com/iran-tankers-hormuz-mines-musandam/"
+   }
+  },
+  {
+   "name": "Lekki, Nigeria",
+   "setting": "Refining",
+   "line": "The 700,000 b/d Dangote refinery is now listed on the NGX.",
+   "source": {
+    "name": "ThisDay",
+    "url": "https://www.thisdaylive.com/2026/12/01/dangote-refinery-begins-trading-on-ngx-today-raises-2bn-from-ipo/"
+   }
+  },
+  {
+   "name": "Indian deepwater",
+   "setting": "Offshore frontier",
+   "line": "18 blocks on offer; a deepwater well costs $125 million to $150 million.",
+   "source": {
+    "name": "Business Today",
+    "url": "https://businesstoday.in/latest/corporate/story/eight-deadline-extensions-150-million-per-well-why-india-is-sweetening-offshore-oil-exploration-deals-570150-2026-11-30"
+   }
+  },
+  {
+   "name": "Ras Laffan, Qatar",
+   "setting": "LNG",
+   "line": "November loadings averaged 1.4 cargoes a day, about half the prewar rate.",
+   "source": {
+    "name": "OilPrice.com",
+    "url": "https://oilprice.com/Energy/Energy-General/Qatars-LNG-Recovery-Falls-Short-as-Winter-Gas-Demand-Rises.html"
+   }
+  }
+ ],
+ "leader": {
+  "week_of": "Week of November 30, 2026",
+  "name": "Horacio Marín",
+  "role": "Chairman and chief executive, YPF",
+  "summary": "Marín signed the final investment decision on November 30 on Argentina LNG, a $50.75 billion export project YPF owns 36% of with Eni and XRG. YPF says the project is three times the size of its 2013 shale alliance with Chevron. He also leads the company's 4x4 Plan.",
+  "path": "A chemical engineer from the National University of La Plata, he earned a master's in petroleum engineering at the University of Texas at Austin in 1994 and attended Stanford's executive program in 2009. He spent about 35 years at Techint's Tecpetrol, working in reservoir engineering in Venezuela and rising to president of exploration and production in 2022, and led development of the Fortín de Piedra gas field in Vaca Muerta. President-elect Javier Milei named him to run YPF in November 2023.",
+  "why": "If Argentina LNG is built on schedule, Vaca Muerta gas reaches world markets from 2030, and YPF becomes an LNG seller competing for the same buyers as US Gulf Coast plants.",
+  "sources": [
+   {
+    "name": "YPF",
+    "url": "https://english.ypf.com/thecompany/horacio-daniel-marin.html"
+   },
+   {
+    "name": "S&P Global Commodity Insights",
+    "url": "https://spglobal.com/commodity-insights/en/news-research/latest-news/crude-oil/112423-argentina-president-elect-picks-horacio-marn-to-run-ypf-in-run-up-to-selling-state-shares"
+   },
+   {
+    "name": "Chequeado",
+    "url": "https://chequeado.com/personajes/quien-es-horacio-marin/"
+   },
+   {
+    "name": "UT Austin Petroleum and Geosystems Engineering",
+    "url": "https://www.pge.utexas.edu/?p=4301"
+   },
+   {
+    "name": "elDiarioAR",
+    "url": "https://www.eldiarioar.com/economia/ypf-firma-inversion-final-us-50-750-millones-proyecto-argentina-lng-capitales-italianos-arabes_1_13704925.html"
+   }
+  ]
+ },
+ "events": [
+  {
+   "when": "Feb 2 to 4, 2027",
+   "name": "SPE Hydraulic Fracturing Technology Conference",
+   "where": "The Woodlands, Texas",
+   "note": "Completions and frac technology",
+   "url": "https://www.spe-events.org/hydraulicfracturing/about-the-conference"
+  },
+  {
+   "when": "Feb 3 to 5, 2027",
+   "name": "NAPE Summit",
+   "where": "Houston",
+   "note": "The upstream deal floor",
+   "url": "https://napeexpo.com/summit/exhibit"
+  },
+  {
+   "when": "Feb 8 to 11, 2027",
+   "name": "Produced Water Society 37th Annual Conference",
+   "where": "Sugar Land, Texas",
+   "note": "Water handling, disposal, reuse and minerals",
+   "url": "https://producedwatersociety.com/"
+  },
+  {
+   "when": "Mar 8 to 12, 2027",
+   "name": "CERAWeek by S&P Global",
+   "where": "Houston",
+   "note": "Executive conference; dates as listed by the organizer",
+   "url": "https://baxtel.com/events/ceraweek-2027"
+  },
+  {
+   "when": "May 3 to 5, 2027",
+   "name": "OTC with URTeC",
+   "where": "NRG Park, Houston",
+   "note": "Offshore and unconventional technology, co-located",
+   "url": "https://otcnet.org/"
+  },
+  {
+   "when": "Jun 6, 2027",
+   "name": "43rd OPEC and non-OPEC Ministerial Meeting",
+   "where": "OPEC+ ministers",
+   "note": "Decision on 2027 production levels, or earlier",
+   "url": "https://upstox.com/news/business-news/latest-updates/opec-fails-to-agree-on-2027-output-levels-defers-decision-to-june/article-204138"
+  },
+  {
+   "when": "Aug 3 to 5, 2027",
+   "name": "PWS Permian Basin Conference",
+   "where": "Bush Convention Center, Midland",
+   "note": "Produced water in the Permian",
+   "url": "https://producedwatersociety.com/"
+  },
+  {
+   "when": "Sep 14 to 17, 2027",
+   "name": "Gastech",
+   "where": "George R. Brown Convention Center, Houston",
+   "note": "Gas, LNG and hydrogen",
+   "url": "https://chemxplore.com/events/2027-gastech"
+  }
+ ],
+ "social": {
+  "kicker": "Morning: the flow",
+  "headline": "Targa buys Kinetik for $13.3 billion",
+  "points": [
+   "2.8 Bcf/d of Delaware processing",
+   "Targa Permian near 14 Bcf/d",
+   "Close expected in Q1 2027"
+  ],
+  "watch": "Kinetik vote and HSR review next.",
+  "caption": "$56 a share. That is what Targa Resources is paying for Kinetik in cash and stock, a $13.3 billion deal with debt that folds a big Delaware Basin gas processor and a majority of Permian Highway into Targa.\n\nFor West Texas producers, one fewer independent buyer for their gas. The deal still needs a Kinetik vote and antitrust clearance.\n\nThe full edition is at uticamidstream.com\n\n#Midstream #Permian #NaturalGas #Targa #Pipelines"
+ },
+ "social_slots": {
+  "midday": {
+   "kicker": "Midday: the money",
+   "headline": "Cheniere greenlights Sabine Pass Train 7",
+   "points": [
+    "Up to 7 mtpa in Phase 1",
+    "Bechtel gets full go ahead",
+    "Full plan near 20 mtpa"
+   ],
+   "watch": "Corpus Christi's next phase still pending.",
+   "stat": {
+    "value": "$3.25B",
+    "label": "Term loan covering about half of Phase 1"
+   },
+   "caption": "Cameron Parish, Louisiana. Cheniere has approved the first new train of its Sabine Pass expansion, with Bechtel cleared to build and a $3.25 billion loan paying for about half.\n\nuticamidstream.com\n\n#LNG #Cheniere #Louisiana #NaturalGas"
+  },
+  "evening": {
+   "kicker": "Evening: the world",
+   "headline": "Mine claims keep Hormuz on edge",
+   "points": [
+    "Guards claim two tankers hit",
+    "Threat level stays severe",
+    "Brent back near $92"
+   ],
+   "watch": "Saudi January prices for Asia.",
+   "caption": "Why is oil rising after its worst month in years? Iran's Revolutionary Guards say two tankers hit mines off Oman's Musandam coast on Tuesday, a claim no maritime authority had confirmed by midday. Brent climbed to about $92 early in the day.\n\nGulf exports keep flowing, but every route around Hormuz now carries a risk cost that buyers in Asia and Europe pay.\n\nRead more at uticamidstream.com\n\n#OilPrices #Hormuz #Shipping #Brent #Iran"
+  }
+ }
+}

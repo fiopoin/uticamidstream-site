@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://uticamidstream.com/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
-<url><loc>https://uticamidstream.com/method.html</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://uticamidstream.com/archive/</loc><lastmod>2026-11-30</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+<url><loc>https://uticamidstream.com/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>1.0</priority></url>
+<url><loc>https://uticamidstream.com/method.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://uticamidstream.com/archive/</loc><lastmod>2026-12-01</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
+<url><loc>https://uticamidstream.com/archive/2026-12-01.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://uticamidstream.com/archive/2026-11-30.html</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://uticamidstream.com/archive/2026-11-29.html</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://uticamidstream.com/archive/2026-11-28.html</loc><lastmod>2026-11-28</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -16,6 +17,12 @@
 <url><loc>https://uticamidstream.com/archive/2026-11-20.html</loc><lastmod>2026-11-20</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://uticamidstream.com/archive/2026-11-19.html</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 <url><loc>https://uticamidstream.com/archive/2026-11-18.html</loc><lastmod>2026-11-18</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://uticamidstream.com/news/2026-12-01/targa-agrees-to-buy-kinetik-for-13-3-billion-adding-2-8-bcf-d-of.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://uticamidstream.com/news/2026-12-01/cheniere-takes-investment-decision-on-sabine-pass-train-7.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://uticamidstream.com/news/2026-12-01/iran-s-guards-say-two-more-tankers-hit-mines-as-oil-rebounds.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://uticamidstream.com/news/2026-12-01/dangote-refinery-shares-start-trading-on-the-nigerian-exchange.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://uticamidstream.com/news/2026-12-01/ferc-and-phmsa-lng-rule-proposals-near-comment-deadlines.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://uticamidstream.com/news/2026-12-01/india-sweetens-terms-for-18-deepwater-blocks-ahead-of-december-17-bids.html</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://uticamidstream.com/news/2026-11-30/opec-puts-off-2027-output-decision-to-june-as-iraq-disputes-its.html</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://uticamidstream.com/news/2026-11-30/ypf-eni-and-xrg-sign-50-75-billion-argentina-lng-investment-decision.html</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://uticamidstream.com/news/2026-11-30/china-cuts-lng-buying-as-asian-spot-prices-sit-near-28.html</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -90,5 +97,5 @@
 <url><loc>https://uticamidstream.com/news/2026-11-18/european-gas-climbs-back-to-86-euros-with-storage-far-below-normal.html</loc><lastmod>2026-11-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://uticamidstream.com/news/2026-11-18/refiners-keep-printing-money-as-distillate-stays-scarce.html</loc><lastmod>2026-11-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 <url><loc>https://uticamidstream.com/news/2026-11-18/colorado-becomes-the-seventh-state-to-run-its-own-co2-storage-permits.html</loc><lastmod>2026-11-18</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-<url><loc>https://uticamidstream.com/privacy.html</loc><lastmod>2026-11-30</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>
+<url><loc>https://uticamidstream.com/privacy.html</loc><lastmod>2026-12-01</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>
 </urlset>

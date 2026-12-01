@@ -3,11 +3,12 @@
 > A free daily read on oil and gas from wellhead to market: prices, stocks, pipelines, policy, projects and people, with every fact sourced and dated. Each edition has a price board (crude, gas, products and calculated spreads), market and stock notes, a lead story traced through upstream, midstream, downstream and the market, briefs by segment, a regulatory docket, basin watch, a weekly leader profile and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [OPEC+ puts off 2027 output decision to June as Iraq disputes its capacity number](https://uticamidstream.com/): November 30, 2026. Will OPEC+ add barrels in 2027? Not decided. Ministers on Sunday pushed next year's output levels to a June 6 meeting, after members questioned the first capacity review that is meant to set new baselines.
-- [Gas and LNG: YPF, Eni and XRG sign $50.75 billion Argentina LNG investment decision](https://uticamidstream.com/news/2026-11-30/ypf-eni-and-xrg-sign-50-75-billion-argentina-lng-investment-decision.html)
-- [Gas and LNG: China cuts LNG buying as Asian spot prices sit near $28](https://uticamidstream.com/news/2026-11-30/china-cuts-lng-buying-as-asian-spot-prices-sit-near-28.html)
-- [Downstream: PetroChina plans $6.3 billion for two ethylene plants despite a glut](https://uticamidstream.com/news/2026-11-30/petrochina-plans-6-3-billion-for-two-ethylene-plants-despite-a-glut.html)
-- [Downstream: Egypt leans on expanded MIDOR refinery to cut fuel imports](https://uticamidstream.com/news/2026-11-30/egypt-leans-on-expanded-midor-refinery-to-cut-fuel-imports.html)
+- [Targa agrees to buy Kinetik for $13.3 billion, adding 2.8 Bcf/d of Delaware Basin processing](https://uticamidstream.com/): December 1, 2026. $56 a share. That is what Targa Resources is paying for Kinetik in cash and stock, a $13.3 billion deal with debt that folds a big Delaware Basin gas processor and a majority of Permian Highway into Targa.
+- [Gas and LNG: Cheniere takes investment decision on Sabine Pass Train 7](https://uticamidstream.com/news/2026-12-01/cheniere-takes-investment-decision-on-sabine-pass-train-7.html)
+- [Cross-industry: Iran's Guards say two more tankers hit mines as oil rebounds](https://uticamidstream.com/news/2026-12-01/iran-s-guards-say-two-more-tankers-hit-mines-as-oil-rebounds.html)
+- [Downstream: Dangote refinery shares start trading on the Nigerian Exchange](https://uticamidstream.com/news/2026-12-01/dangote-refinery-shares-start-trading-on-the-nigerian-exchange.html)
+- [Regulation: FERC and PHMSA LNG rule proposals near comment deadlines](https://uticamidstream.com/news/2026-12-01/ferc-and-phmsa-lng-rule-proposals-near-comment-deadlines.html)
+- [Upstream: India sweetens terms for 18 deepwater blocks ahead of December 17 bids](https://uticamidstream.com/news/2026-12-01/india-sweetens-terms-for-18-deepwater-blocks-ahead-of-december-17-bids.html)
 
 ## About
 - [How we work](https://uticamidstream.com/method.html)
@@ -16,6 +17,7 @@
 - [Sitemap](https://uticamidstream.com/sitemap.xml)
 
 ## Recent editions
+- [December 1, 2026: Targa agrees to buy Kinetik for $13.3 billion, adding 2.8 Bcf/d of Delaware Basin processing](https://uticamidstream.com/archive/2026-12-01.html)
 - [November 30, 2026: OPEC+ puts off 2027 output decision to June as Iraq disputes its capacity number](https://uticamidstream.com/archive/2026-11-30.html)
 - [November 29, 2026: OPEC+ meets today set to hold first quarter targets as Iraq and Kazakhstan fight capacity numbers](https://uticamidstream.com/archive/2026-11-29.html)
 - [November 28, 2026: US pushed Venezuela and Iraq to weigh leaving OPEC, Reuters reports, days before OPEC+ meets](https://uticamidstream.com/archive/2026-11-28.html)
