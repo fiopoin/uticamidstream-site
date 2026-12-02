@@ -3,12 +3,12 @@
 > A free daily read on oil and gas from wellhead to market: prices, stocks, pipelines, policy, projects and people, with every fact sourced and dated. Each edition has a price board (crude, gas, products and calculated spreads), market and stock notes, a lead story traced through upstream, midstream, downstream and the market, briefs by segment, a regulatory docket, basin watch, a weekly leader profile and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [Targa agrees to buy Kinetik for $13.3 billion, adding 2.8 Bcf/d of Delaware Basin processing](https://uticamidstream.com/): December 1, 2026. $56 a share. That is what Targa Resources is paying for Kinetik in cash and stock, a $13.3 billion deal with debt that folds a big Delaware Basin gas processor and a majority of Permian Highway into Targa.
-- [Gas and LNG: Cheniere takes investment decision on Sabine Pass Train 7](https://uticamidstream.com/news/2026-12-01/cheniere-takes-investment-decision-on-sabine-pass-train-7.html)
-- [Cross-industry: Iran's Guards say two more tankers hit mines as oil rebounds](https://uticamidstream.com/news/2026-12-01/iran-s-guards-say-two-more-tankers-hit-mines-as-oil-rebounds.html)
-- [Downstream: Dangote refinery shares start trading on the Nigerian Exchange](https://uticamidstream.com/news/2026-12-01/dangote-refinery-shares-start-trading-on-the-nigerian-exchange.html)
-- [Regulation: FERC and PHMSA LNG rule proposals near comment deadlines](https://uticamidstream.com/news/2026-12-01/ferc-and-phmsa-lng-rule-proposals-near-comment-deadlines.html)
-- [Upstream: India sweetens terms for 18 deepwater blocks ahead of December 17 bids](https://uticamidstream.com/news/2026-12-01/india-sweetens-terms-for-18-deepwater-blocks-ahead-of-december-17-bids.html)
+- [Exxon plans a 10% output rise in 2027 to about 5 million barrels a day, led by the Permian and Guyana](https://uticamidstream.com/): December 2, 2026. Exxon Mobil wants to pump about 5 million barrels of oil equivalent a day next year, up roughly 10% and its most in at least 50 years. The Permian supplies about 2 million of that and Guyana tops 1 million.
+- [Gas and LNG: EIG backed MidOcean buys a 13% economic stake in Santos for A$2.75 billion](https://uticamidstream.com/news/2026-12-02/eig-backed-midocean-buys-a-13-percent-economic-stake-in-santos-for-a2.html)
+- [Cross-industry: Oil jumps nearly 5% after Iran says three tankers hit mines near Hormuz](https://uticamidstream.com/news/2026-12-02/oil-jumps-nearly-5-percent-after-iran-says-three-tankers-hit-mines-near.html)
+- [Downstream: Quakes trip safety systems at Chevron's El Segundo refinery](https://uticamidstream.com/news/2026-12-02/quakes-trip-safety-systems-at-chevron-s-el-segundo-refinery.html)
+- [Regulation: EU spent an estimated €10.2 billion on Russian Yamal LNG before January ban](https://uticamidstream.com/news/2026-12-02/eu-spent-an-estimated-10-2-billion-on-russian-yamal-lng-before-january.html)
+- [Upstream: Chevron starts drilling Nabba-1X off Namibia](https://uticamidstream.com/news/2026-12-02/chevron-starts-drilling-nabba-1x-off-namibia.html)
 
 ## About
 - [How we work](https://uticamidstream.com/method.html)
@@ -17,6 +17,7 @@
 - [Sitemap](https://uticamidstream.com/sitemap.xml)
 
 ## Recent editions
+- [December 2, 2026: Exxon plans a 10% output rise in 2027 to about 5 million barrels a day, led by the Permian and Guyana](https://uticamidstream.com/archive/2026-12-02.html)
 - [December 1, 2026: Targa agrees to buy Kinetik for $13.3 billion, adding 2.8 Bcf/d of Delaware Basin processing](https://uticamidstream.com/archive/2026-12-01.html)
 - [November 30, 2026: OPEC+ puts off 2027 output decision to June as Iraq disputes its capacity number](https://uticamidstream.com/archive/2026-11-30.html)
 - [November 29, 2026: OPEC+ meets today set to hold first quarter targets as Iraq and Kazakhstan fight capacity numbers](https://uticamidstream.com/archive/2026-11-29.html)

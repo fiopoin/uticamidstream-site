@@ -1,0 +1,682 @@
+{
+ "date": "2026-12-02",
+ "date_long": "December 2, 2026",
+ "edition": 15,
+ "prices": {
+  "asof": "Quotes from Trading Economics, dated Wednesday, December 2, 2026, checked about 05:00 Central. The page shows the date but no clock time, and Trading Economics says its prices are OTC and CFD based rather than official exchange settlements. OilPrice.com could not be reached for this edition, so WTI Midland, Murban and the OPEC basket are left out today. Changes are from Tuesday's close, when oil rose nearly 5%.",
+  "rows": [
+   {
+    "group": "Crude",
+    "name": "WTI (NYMEX)",
+    "value": "87.49",
+    "unit": "$/bbl",
+    "change": "+1.08",
+    "pct": "+1.24%",
+    "note": "Wednesday morning",
+    "source": {
+     "name": "Trading Economics",
+     "url": "https://tradingeconomics.com/commodity/crude-oil"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "Brent (ICE)",
+    "value": "96.21",
+    "unit": "$/bbl",
+    "change": "+1.42",
+    "pct": "+1.50%",
+    "note": "February contract, Wednesday morning",
+    "source": {
+     "name": "Trading Economics",
+     "url": "https://tradingeconomics.com/commodity/brent-crude-oil"
+    }
+   },
+   {
+    "group": "Gas",
+    "name": "Henry Hub (NYMEX)",
+    "value": "3.52",
+    "unit": "$/MMBtu",
+    "change": "+0.04",
+    "pct": "+1.04%",
+    "note": "Wednesday morning",
+    "source": {
+     "name": "Trading Economics",
+     "url": "https://tradingeconomics.com/commodity/crude-oil"
+    }
+   },
+   {
+    "group": "Products",
+    "name": "RBOB gasoline (NYMEX)",
+    "value": "2.58",
+    "unit": "$/gal",
+    "change": "+0.05",
+    "pct": "+1.85%",
+    "note": "Wednesday morning; shown to two decimals",
+    "source": {
+     "name": "Trading Economics",
+     "url": "https://tradingeconomics.com/commodity/crude-oil"
+    }
+   },
+   {
+    "group": "Products",
+    "name": "ULSD heating oil (NYMEX)",
+    "value": "3.81",
+    "unit": "$/gal",
+    "change": "+0.06",
+    "pct": "+1.55%",
+    "note": "Wednesday morning; shown to two decimals",
+    "source": {
+     "name": "Trading Economics",
+     "url": "https://tradingeconomics.com/commodity/crude-oil"
+    }
+   }
+  ],
+  "spreads": [
+   {
+    "name": "Brent over WTI",
+    "value": "$8.72/bbl",
+    "note": "Calculated from the two crude quotes above."
+   },
+   {
+    "name": "Diesel over gasoline",
+    "value": "$51.66/bbl",
+    "note": "ULSD less RBOB, times 42 gallons. Calculated."
+   },
+   {
+    "name": "NYMEX 3-2-1 crack",
+    "value": "$38.09/bbl",
+    "note": "Two barrels of gasoline plus one of diesel, less three of WTI, per barrel. Calculated from the quotes above."
+   }
+  ]
+ },
+ "markets": {
+  "asof": "Close, Tuesday, December 1, 2026, the last US session before this edition.",
+  "indexes": [
+   {
+    "name": "S&P 500",
+    "value": "7,404.20",
+    "change": "+59.47",
+    "pct": "+0.8%"
+   },
+   {
+    "name": "Dow Jones Industrial Average",
+    "value": "50,935.33",
+    "change": "+111.60",
+    "pct": "+0.2%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "value": "24,800.05",
+    "change": "+320.84",
+    "pct": "+1.3%"
+   },
+   {
+    "name": "Russell 2000",
+    "value": "2,766.06",
+    "change": "+14.80",
+    "pct": "+0.5%"
+   }
+  ],
+  "index_source": {
+   "name": "AP via La Nacion",
+   "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-tuesday-1212026-nid01122026/"
+  },
+  "read": "Stocks rose for a third straight day on Tuesday as tech shares kept recovering, though AP said a jump in oil prices pushed bond yields up and capped the broader gains. Oil rose nearly 5% after Iran's Revolutionary Guards said three tankers hit mines near the Strait of Hormuz: Brent was at $94.67 and WTI at $86.45 late in the session, The National reported. Exxon Mobil published its 2027 plan after the close.",
+  "read_source": {
+   "name": "The National",
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/01/oil-up-nearly-5-on-supply-concerns-amid-rising-regional-tension/"
+  },
+  "stocks": [
+   {
+    "ticker": "XOM",
+    "name": "Exxon Mobil",
+    "segment": "Integrated",
+    "note": "Plans about 5 million boe/d in 2027, up about 10%, with $28 billion to $30 billion of capital spending and $20 billion of buybacks.",
+    "source": {
+     "name": "Reuters via BOE Report",
+     "url": "https://boereport.com/2026/12/01/exxonmobil-forecasts-higher-output-in-2027"
+    }
+   },
+   {
+    "ticker": "CVX",
+    "name": "Chevron",
+    "segment": "Integrated",
+    "note": "Began drilling the Nabba-1X exploration well in Namibia's Orange Basin with the Stena Forth drillship. Its El Segundo refinery is recovering from a quake triggered shutdown.",
+    "source": {
+     "name": "Zacks",
+     "url": "https://zacks.com/stock/news/3038068/chevron-starts-drilling-in-namibia-as-offshore-activity-surges"
+    }
+   },
+   {
+    "ticker": "STO (ASX)",
+    "name": "Santos",
+    "segment": "Gas and LNG",
+    "note": "MidOcean Energy bought A$2.75 billion of shares at A$10.50, about 17% above Tuesday's close, lifting its economic interest to 13.05%.",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Company-News/MidOcean-Buys-A275-Billion-Santos-Stake-in-Australian-LNG-Push.html"
+    }
+   },
+   {
+    "ticker": "TRGP",
+    "name": "Targa Resources",
+    "segment": "Midstream",
+    "note": "Its $13.3 billion Kinetik deal, announced Monday, still needs a Kinetik vote and the HSR waiting period to end.",
+    "source": {
+     "name": "Investing.com",
+     "url": "https://www.investing.com/news/company-news/targa-resources-to-acquire-kinetik-in-133b-cashstock-deal-93CH-5055353"
+    }
+   }
+  ]
+ },
+ "lead": {
+  "kicker": "Upstream: 2027 plans",
+  "chain": [
+   "upstream",
+   "midstream",
+   "market"
+  ],
+  "headline": "Exxon plans a 10% output rise in 2027 to about 5 million barrels a day, led by the Permian and Guyana",
+  "dek": "The plan calls for $28 billion to $30 billion of capital spending and $20 billion of buybacks, and it assumes the disruption around the Strait of Hormuz is resolved.",
+  "body": [
+   "Exxon Mobil said on Tuesday, December 1 that it expects upstream production of about 5 million barrels of oil equivalent a day in 2027, Reuters reported. Investing.com said that is a rise of about 10% and the company's highest output in at least 50 years, and that the forecast assumes a resolution of the disruptions in the Strait of Hormuz.",
+   "About 2 million boe/d would come from the Permian Basin, and Guyana is set to top 1 million gross barrels a day, with the Uaru project ramping up in the first quarter and Whiptail starting in the second half. Exxon says both the Permian and Guyana break even below $35 a barrel. Two more trains are due to start at Golden Pass LNG in Texas, work continues on projects in Papua New Guinea and Mozambique, and carbon capture and storage volumes are set to grow by 20%.",
+   "Cash capital spending is forecast at $28 billion to $30 billion, and Exxon plans $20 billion of share repurchases, subject to market conditions, the same pace as this year. It reaffirmed targets of $25 billion more earnings and $35 billion more cash flow by 2030 compared with 2024. Chief executive Darren Woods said the company has \"fundamentally improved how we operate\", and more detail is due with fourth quarter results."
+  ],
+  "flow": {
+   "upstream": "About 2 million boe/d from the Permian and more than 1 million gross b/d from Guyana anchor the growth.",
+   "midstream": "More Permian oil, gas and NGLs need gathering, processing and long haul capacity, and two new Golden Pass trains add Gulf Coast feed gas demand.",
+   "downstream": "More Permian crude and NGLs head toward Gulf Coast refiners, fractionators and export docks.",
+   "market": "The plan lands with Brent near $96 on Hormuz risk, but Exxon says its two main growth areas break even below $35."
+  },
+  "use": [
+   {
+    "who": "Producers",
+    "text": "A 2 million boe/d Permian operator sets the pace for service costs, rigs and frac crews in the basin next year."
+   },
+   {
+    "who": "Midstream",
+    "text": "Watch for new gathering, processing and takeaway commitments tied to Exxon's Permian growth and Golden Pass startups."
+   },
+   {
+    "who": "Gas buyers",
+    "text": "Two more Golden Pass trains in 2027 mean more Gulf Coast LNG feed gas demand and more US supply for Europe and Asia."
+   },
+   {
+    "who": "Investors",
+    "text": "The 5 million boe/d figure assumes Hormuz is resolved; fourth quarter results will give more detail."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/01/exxonmobil-forecasts-higher-output-in-2027"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://investing.com/news/stock-market-news/exxonmobil-plans-10-production-jump-in-2027-to-highest-in-at-least-50-years-5060591"
+   }
+  ]
+ },
+ "briefs": [
+  {
+   "id": "money",
+   "segment": "Gas and LNG",
+   "setting": "Offshore LNG",
+   "region": "Australia",
+   "headline": "EIG backed MidOcean buys a 13% economic stake in Santos for A$2.75 billion",
+   "text": "MidOcean Energy, an LNG investment platform backed by EIG, bought A$2.75 billion of Santos shares at A$10.50 each, about 17% above Santos' December 1 close, OilPrice.com reported. The offer was substantially oversubscribed: a filing showed 261.8 million shares bought, an 8.06% direct interest, which with 4.99% held through cash settled swaps takes MidOcean to 13.05%. MidOcean said it has no immediate plans for a takeover bid, agreed not to raise its economic interest for 180 days, and supports Santos' board and strategy. In 2024 it bought interests in Gorgon, Pluto and Queensland Curtis LNG from Tokyo Gas.",
+   "why": "An EIG backed LNG investor now holds a sizable block of a gas producer that has been a takeover target before; a consortium led by ADNOC's XRG walked away in September 2025.",
+   "sources": [
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Company-News/MidOcean-Buys-A275-Billion-Santos-Stake-in-Australian-LNG-Push.html"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "segment": "Cross-industry",
+   "setting": "Global shipping",
+   "region": "Strait of Hormuz",
+   "headline": "Oil jumps nearly 5% after Iran says three tankers hit mines near Hormuz",
+   "text": "Iran's Revolutionary Guards navy said on Tuesday that three oil tankers struck mines while trying to leave the Strait of Hormuz, the third catching fire north of Oman's Musandam peninsula on a route Iran calls unauthorized, Reuters reported. The Guards did not name the ships, their flags or any casualties, and the claims could not be independently verified. Brent was up 4.68% at $94.67 and WTI up 4.92% at $86.45 late in the session, The National reported. Iran's parliament speaker said Tehran would stop other Gulf exports if Iran is blocked from exporting, and Saudi Arabia keeps intercepting Houthi drones and missiles.",
+   "why": "Gulf exports are still reaching buyers, but each new incident widens the risk premium that Asian and European refiners pay for Middle East crude.",
+   "sources": [
+    {
+     "name": "Reuters via Insurance Journal",
+     "url": "https://www.insurancejournal.com/news/international/2026/12/01/894064.htm"
+    },
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/business/energy/2026/12/01/oil-up-nearly-5-on-supply-concerns-amid-rising-regional-tension/"
+    }
+   ]
+  },
+  {
+   "id": "elsegundo",
+   "segment": "Downstream",
+   "setting": "Refining",
+   "region": "Los Angeles, California",
+   "headline": "Quakes trip safety systems at Chevron's El Segundo refinery",
+   "text": "A magnitude 5.0 earthquake about three miles southwest of Manhattan Beach on November 28 set off automated safety systems at Chevron's El Segundo refinery, which processes more than 276,000 barrels a day, Rigzone reported on December 1. The shutdown led to intermittent flaring that Chevron says posed no community risk. GasBuddy's Patrick De Haan said a sudden power loss likely caused it and a full fix could take about a week. Chevron says it is monitoring operations as aftershocks continue and is still supplying customers. Separately, Morningstar DBRS said US distillate stocks are at their lowest since 2021 and expected to stay low into 2027, Oil & Gas Journal reported.",
+   "why": "California has lost refining capacity in recent years, so an outage at the West Coast's largest plant can move Los Angeles gasoline and jet fuel prices quickly.",
+   "sources": [
+    {
+     "name": "Rigzone",
+     "url": "https://www.rigzone.com/news/la_earthquakes_trigger_chevron_refinery_safety_system-01-dec-2026-185205-article/"
+    },
+    {
+     "name": "Oil & Gas Journal",
+     "url": "https://www.ogj.com/general-interest/economics-markets/news/55422138/north-american-refiners-benefit-from-strong-margins-as-distillate-markets-remain-tight"
+    }
+   ]
+  },
+  {
+   "id": "eulng",
+   "segment": "Regulation",
+   "setting": "LNG",
+   "region": "European Union",
+   "headline": "EU spent an estimated €10.2 billion on Russian Yamal LNG before January ban",
+   "text": "EU buyers spent about €10.2 billion on LNG from Russia's Yamal plant in the first 11 months of 2026, roughly €3 billion more than in all of 2025, according to Urgewald and Kpler data reported by Euronews on December 2. EU terminals were expected to receive 17 cargoes in November, up from 10 in October. The EU plans to ban Russian LNG under existing long term contracts from January 1, 2027. France is the largest EU buyer, followed by Belgium, Spain and the Netherlands. Novatek is seeking other buyers, with a contract to supply about 500,000 tons a year to southern Vietnam from 2027 and Turkish deliveries planned from January. EU gas storage was 65.1% full on December 1, 18.6 points below the five year average, according to figures compiled by Morgan Downey's Commodity News.",
+   "why": "Replacing Yamal cargoes with storage this low leans harder on US and Qatari LNG, which supports European prices and US Gulf Coast export demand.",
+   "sources": [
+    {
+     "name": "Euronews",
+     "url": "https://euronews.com/2026/12/02/eus-russian-lng-bill-hits-10bn-as-import-ban-looms"
+    },
+    {
+     "name": "Morgan Downey's Commodity News",
+     "url": "https://commoditynews.morgandowney.com/news/2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "namibia",
+   "segment": "Upstream",
+   "setting": "Offshore frontier",
+   "region": "Orange Basin, Namibia",
+   "headline": "Chevron starts drilling Nabba-1X off Namibia",
+   "text": "Chevron has started drilling the Nabba-1X exploration well on Petroleum Exploration License 90 in Namibia's Orange Basin with the Stena Forth drillship, Zacks reported on December 1, citing Bloomberg. A Chevron affiliate agreed in October to buy Trago Energy's 10% stake in the block for $11 million upfront plus milestone payments. Shell has also started drilling on PEL 39, and TotalEnergies is appraising its Mopane discovery and plans an investment decision on its Venus project, sized at about 160,000 barrels a day, by the end of 2026. Namibia aims to start crude production by 2030.",
+   "why": "Namibia is one of the few new deepwater provinces that could add meaningful non OPEC supply in the next decade.",
+   "sources": [
+    {
+     "name": "Zacks",
+     "url": "https://zacks.com/stock/news/3038068/chevron-starts-drilling-in-namibia-as-offshore-activity-surges"
+    }
+   ]
+  }
+ ],
+ "docket": [
+  {
+   "agency": "European Union",
+   "action": "Ban on Russian LNG under existing long term contracts",
+   "date": "From Jan 1, 2027",
+   "status": "Scheduled",
+   "means": "EU ports took about 81% of Yamal deliveries by volume this year; buyers must replace them.",
+   "source": {
+    "name": "Euronews",
+    "url": "https://euronews.com/2026/12/02/eus-russian-lng-bill-hits-10bn-as-import-ban-looms"
+   }
+  },
+  {
+   "agency": "Papua New Guinea government and partners",
+   "action": "Final investment decision on the $14.5 billion Papua LNG project",
+   "date": "Target Dec 15, 2026",
+   "status": "Fiscal Stability Agreement signed Nov 16; FID not yet announced",
+   "means": "Exxon Mobil is taking over as operator; TotalEnergies and Santos are partners.",
+   "source": {
+    "name": "Global Flow Control",
+    "url": "https://globalflowcontrol.com/newsroom/papua-lng-fiscal-agreement-december-2026-fid/"
+   }
+  },
+  {
+   "agency": "BLM California",
+   "action": "Oil and gas lease sale, 43 parcels on about 35,000 acres in Kern, Kings, San Luis Obispo and Fresno counties",
+   "date": "Dec 1, 2026",
+   "status": "Scheduled for Dec 1; results to be posted by BLM",
+   "means": "Parcels are in or near existing fields; protests are handled through the National NEPA Register.",
+   "source": {
+    "name": "blm.gov",
+    "url": "https://www.blm.gov/press-release/blm-announces-december-2026-sale-oil-and-gas-leases-california"
+   }
+  },
+  {
+   "agency": "FTC/DOJ (HSR) and Kinetik shareholders",
+   "action": "Targa Resources' $13.3 billion acquisition of Kinetik",
+   "date": "Announced Nov 30, 2026",
+   "status": "Pending",
+   "means": "Needs the HSR waiting period to end and a Kinetik vote; close expected in Q1 2027.",
+   "source": {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/company-news/targa-resources-to-acquire-kinetik-in-133b-cashstock-deal-93CH-5055353"
+   }
+  },
+  {
+   "agency": "NGX Regulation",
+   "action": "First day price limit suspended for the Dangote refinery listing",
+   "date": "Nov 30, 2026",
+   "status": "Effective; trading began Dec 1",
+   "means": "The 10% daily limit applies again from the second trading day.",
+   "source": {
+    "name": "Premium Times",
+    "url": "https://www.premiumtimesng.com/business/business-news/929219-ngx-suspends-first-day-ipo-price-movement-limit-as-dangote-refinery-lists-shares.html"
+   }
+  },
+  {
+   "agency": "OPEC+",
+   "action": "2027 production levels and capacity baselines",
+   "date": "Nov 29, 2026",
+   "status": "Deferred to June 6, 2027",
+   "means": "Capacity assessment endorsed as the reference; further consultant work due by end of March 2027.",
+   "source": {
+    "name": "Upstox",
+    "url": "https://upstox.com/news/business-news/latest-updates/opec-fails-to-agree-on-2027-output-levels-defers-decision-to-june/article-204138"
+   }
+  },
+  {
+   "agency": "Argentina government (RIGI)",
+   "action": "Final investment decision on the $50.75 billion Argentina LNG project",
+   "date": "Nov 30, 2026",
+   "status": "FID taken Nov 30",
+   "means": "Production targeted for 2030; YPF 36%, Eni and XRG 32% each.",
+   "source": {
+    "name": "elDiarioAR",
+    "url": "https://www.eldiarioar.com/economia/ypf-firma-inversion-final-us-50-750-millones-proyecto-argentina-lng-capitales-italianos-arabes_1_13704925.html"
+   }
+  },
+  {
+   "agency": "Canada Indigenous Loan Guarantee Corp.",
+   "action": "About C$168 million guarantee for First Nations' investment in Coastal GasLink",
+   "date": "Nov 26, 2026",
+   "status": "Closed",
+   "means": "Fifth deal for the federal program; second Indigenous stake in the line.",
+   "source": {
+    "name": "The Canadian Press via CP24",
+    "url": "https://www.cp24.com/news/canada/2026/11/26/168m-loan-guarantee-provided-for-first-nations-investment-in-lng-pipeline/"
+   }
+  },
+  {
+   "agency": "Railroad Commission of Texas",
+   "action": "Investigation of Atmos Energy's distribution integrity management program",
+   "date": "Reported Nov 25, 2026",
+   "status": "Under investigation; revised plans due Dec 2",
+   "means": "Seven alleged violations and possible fines up to $2 million.",
+   "source": {
+    "name": "Texas Tribune",
+    "url": "https://www.texastribune.org/2026/11/25/texas-railroad-commission-investigates-atmos-energy/"
+   }
+  },
+  {
+   "agency": "US Treasury",
+   "action": "Sale of Lukoil International to a consortium led by Eldridge",
+   "date": "Agreed Nov 25, 2026",
+   "status": "Agreement reached; needs OFAC approval",
+   "means": "Share swap; proceeds held in a restricted account for five years or until sanctions lift. OFAC's authorization for talks on the Kazakh assets runs to Dec 19; the sale deadline is Feb 28.",
+   "source": {
+    "name": "Rigzone",
+    "url": "https://www.rigzone.com/news/eldridge_consortium_pens_deal_to_acquire_lukoil_international-26-nov-2026-185176-article/"
+   }
+  },
+  {
+   "agency": "Norway Ministry of Energy",
+   "action": "Approval of Vår Energi's purchase of ConocoPhillips Skandinavia and the Teesside operator",
+   "date": "Agreed Nov 23, 2026",
+   "status": "Pending approval",
+   "means": "Closing expected by the end of the first quarter of 2027.",
+   "source": {
+    "name": "ConocoPhillips release",
+    "url": "https://www.conocophillips.com/news-media/story/conocophillips-announces-agreement-to-sell-norway-business-and-teesside-asset-to-var-energi-2/"
+   }
+  },
+  {
+   "agency": "NUPRC (Nigeria)",
+   "action": "2026 licensing round, 40 blocks",
+   "date": "Registration until Jan 15, 2027",
+   "status": "Open",
+   "means": "Pre-bid conference in Lagos on December 16.",
+   "source": {
+    "name": "BusinessDay",
+    "url": "https://businessday.ng/energy/article/nuprc-opens-portal-for-2026-oil-bid-round-as-40-blocks-go-on-offer/"
+   }
+  },
+  {
+   "agency": "BOEM",
+   "action": "Next Gulf of America lease sale required under the One Big Beautiful Bill Act",
+   "date": "By Mar 15, 2027",
+   "status": "Required by statute",
+   "means": "The law calls for at least two Gulf sales a year through 2039, by March 15 and August 15.",
+   "source": {
+    "name": "boem.gov",
+    "url": "https://www.boem.gov/oil-gas-energy/leasing/proposed-nos-bbg-3"
+   }
+  },
+  {
+   "agency": "ITLOS",
+   "action": "Argentina's request to suspend the Sea Lion oil project off the Falklands",
+   "date": "Nov 28, 2026",
+   "status": "Rejected, 18 to 3",
+   "means": "Drilling can proceed toward early 2027; Argentina says it is not the final word.",
+   "source": {
+    "name": "International Business Times via Yahoo News",
+    "url": "https://www.yahoo.com/news/world/articles/argentina-loses-bid-stop-oil-185446057.html"
+   }
+  },
+  {
+   "agency": "FERC",
+   "action": "Blanket authorization program for LNG plants (RM26-2-001)",
+   "date": "Proposed Oct 15, 2026",
+   "status": "Comments due Dec 21",
+   "means": "60 or 90 day prior notice for in footprint growth and new trains, tanks or berths.",
+   "source": {
+    "name": "Beatty & Wozniak",
+    "url": "https://www.bwenergylaw.com/blog/2026/11/cos-face-uncertainty-over-parallel-updates-to-lng-rules/"
+   }
+  },
+  {
+   "agency": "PHMSA",
+   "action": "Revision of LNG safety rules, 49 CFR Part 193 (PHMSA-2019-0091)",
+   "date": "Proposed Oct 28, 2026",
+   "status": "Comments due Jan 4, 2027",
+   "means": "Adopts NFPA 59A (2026); siting provisions apply five years after publication.",
+   "source": {
+    "name": "Beatty & Wozniak",
+    "url": "https://www.bwenergylaw.com/blog/2026/11/cos-face-uncertainty-over-parallel-updates-to-lng-rules/"
+   }
+  },
+  {
+   "agency": "India DGH",
+   "action": "Revised terms for 18 deepwater and ultra deepwater blocks",
+   "date": "Issued Nov 26, 2026",
+   "status": "Bids due Dec 17",
+   "means": "Revenue share holiday in seven blocks and up to 50% drilling cost support.",
+   "source": {
+    "name": "Business Today",
+    "url": "https://businesstoday.in/latest/corporate/story/eight-deadline-extensions-150-million-per-well-why-india-is-sweetening-offshore-oil-exploration-deals-570150-2026-11-30"
+   }
+  }
+ ],
+ "basins": [
+  {
+   "name": "Permian Basin",
+   "setting": "Onshore unconventional",
+   "line": "Exxon plans about 2 million boe/d here in 2027.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/01/exxonmobil-forecasts-higher-output-in-2027"
+   }
+  },
+  {
+   "name": "Guyana",
+   "setting": "Offshore deepwater",
+   "line": "Exxon sees more than 1 million gross b/d; Uaru ramps in Q1, Whiptail in H2.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/01/exxonmobil-forecasts-higher-output-in-2027"
+   }
+  },
+  {
+   "name": "Strait of Hormuz",
+   "setting": "Offshore shipping",
+   "line": "Iran's Guards say three tankers hit mines; claims unverified.",
+   "source": {
+    "name": "Reuters via Insurance Journal",
+    "url": "https://www.insurancejournal.com/news/international/2026/12/01/894064.htm"
+   }
+  },
+  {
+   "name": "Los Angeles Basin",
+   "setting": "Refining",
+   "line": "El Segundo, 276,000 b/d, flared after a magnitude 5.0 quake on Nov 28.",
+   "source": {
+    "name": "Rigzone",
+    "url": "https://www.rigzone.com/news/la_earthquakes_trigger_chevron_refinery_safety_system-01-dec-2026-185205-article/"
+   }
+  },
+  {
+   "name": "Orange Basin, Namibia",
+   "setting": "Offshore frontier",
+   "line": "Chevron spuds Nabba-1X; Shell drilling PEL 39.",
+   "source": {
+    "name": "Zacks",
+    "url": "https://zacks.com/stock/news/3038068/chevron-starts-drilling-in-namibia-as-offshore-activity-surges"
+   }
+  },
+  {
+   "name": "Ras Laffan, Qatar",
+   "setting": "LNG",
+   "line": "QatarEnergy signs a 10 year, 0.4 mtpa supply deal with Gujarat Energy.",
+   "source": {
+    "name": "The National",
+    "url": "https://www.thenationalnews.com/business/energy/2026/12/01/qatarenergy-signs-long-term-lng-supply-deal-with-india-in-expansion-push/"
+   }
+  }
+ ],
+ "leader": {
+  "week_of": "Week of November 30, 2026",
+  "name": "Horacio Marín",
+  "role": "Chairman and chief executive, YPF",
+  "summary": "Marín signed the final investment decision on November 30 on Argentina LNG, a $50.75 billion export project YPF owns 36% of with Eni and XRG. YPF says the project is three times the size of its 2013 shale alliance with Chevron. He also leads the company's 4x4 Plan.",
+  "path": "A chemical engineer from the National University of La Plata, he earned a master's in petroleum engineering at the University of Texas at Austin in 1994 and attended Stanford's executive program in 2009. He spent about 35 years at Techint's Tecpetrol, working in reservoir engineering in Venezuela and rising to president of exploration and production in 2022, and led development of the Fortín de Piedra gas field in Vaca Muerta. President-elect Javier Milei named him to run YPF in November 2023.",
+  "why": "If Argentina LNG is built on schedule, Vaca Muerta gas reaches world markets from 2030, and YPF becomes an LNG seller competing for the same buyers as US Gulf Coast plants.",
+  "sources": [
+   {
+    "name": "YPF",
+    "url": "https://english.ypf.com/thecompany/horacio-daniel-marin.html"
+   },
+   {
+    "name": "S&P Global Commodity Insights",
+    "url": "https://spglobal.com/commodity-insights/en/news-research/latest-news/crude-oil/112423-argentina-president-elect-picks-horacio-marn-to-run-ypf-in-run-up-to-selling-state-shares"
+   },
+   {
+    "name": "Chequeado",
+    "url": "https://chequeado.com/personajes/quien-es-horacio-marin/"
+   },
+   {
+    "name": "UT Austin Petroleum and Geosystems Engineering",
+    "url": "https://www.pge.utexas.edu/?p=4301"
+   },
+   {
+    "name": "elDiarioAR",
+    "url": "https://www.eldiarioar.com/economia/ypf-firma-inversion-final-us-50-750-millones-proyecto-argentina-lng-capitales-italianos-arabes_1_13704925.html"
+   }
+  ]
+ },
+ "events": [
+  {
+   "when": "Feb 2 to 4, 2027",
+   "name": "SPE Hydraulic Fracturing Technology Conference",
+   "where": "The Woodlands, Texas",
+   "note": "Completions and frac technology",
+   "url": "https://www.spe-events.org/hydraulicfracturing/about-the-conference"
+  },
+  {
+   "when": "Feb 3 to 5, 2027",
+   "name": "NAPE Summit",
+   "where": "Houston",
+   "note": "The upstream deal floor",
+   "url": "https://napeexpo.com/summit/exhibit"
+  },
+  {
+   "when": "Feb 8 to 11, 2027",
+   "name": "Produced Water Society 37th Annual Conference",
+   "where": "Sugar Land, Texas",
+   "note": "Water handling, disposal, reuse and minerals",
+   "url": "https://producedwatersociety.com/"
+  },
+  {
+   "when": "Mar 8 to 12, 2027",
+   "name": "CERAWeek by S&P Global",
+   "where": "Houston",
+   "note": "Executive conference; dates as listed by the organizer",
+   "url": "https://baxtel.com/events/ceraweek-2027"
+  },
+  {
+   "when": "May 3 to 5, 2027",
+   "name": "OTC with URTeC",
+   "where": "NRG Park, Houston",
+   "note": "Offshore and unconventional technology, co-located",
+   "url": "https://otcnet.org/"
+  },
+  {
+   "when": "Jun 6, 2027",
+   "name": "43rd OPEC and non-OPEC Ministerial Meeting",
+   "where": "OPEC+ ministers",
+   "note": "Decision on 2027 production levels, or earlier",
+   "url": "https://upstox.com/news/business-news/latest-updates/opec-fails-to-agree-on-2027-output-levels-defers-decision-to-june/article-204138"
+  },
+  {
+   "when": "Aug 3 to 5, 2027",
+   "name": "PWS Permian Basin Conference",
+   "where": "Bush Convention Center, Midland",
+   "note": "Produced water in the Permian",
+   "url": "https://producedwatersociety.com/"
+  },
+  {
+   "when": "Sep 14 to 17, 2027",
+   "name": "Gastech",
+   "where": "George R. Brown Convention Center, Houston",
+   "note": "Gas, LNG and hydrogen",
+   "url": "https://chemxplore.com/events/2027-gastech"
+  }
+ ],
+ "social": {
+  "kicker": "Morning: the flow",
+  "headline": "Exxon aims for 5 million barrels a day in 2027",
+  "points": [
+   "About 10% more output next year",
+   "Permian near 2 million boe/d",
+   "$20 billion of buybacks"
+  ],
+  "watch": "Q4 results bring the details.",
+  "caption": "Exxon Mobil wants to pump about 5 million barrels of oil equivalent a day next year, up roughly 10% and its most in at least 50 years. The Permian supplies about 2 million of that and Guyana tops 1 million.\n\nIf you sell sand, rigs or gathering capacity in West Texas, this is your 2027 demand signal. The plan assumes Hormuz settles down.\n\nPrices and the full read: uticamidstream.com\n\n#ExxonMobil #Permian #Guyana #OilAndGas #Shale"
+ },
+ "social_slots": {
+  "midday": {
+   "kicker": "Midday: the money",
+   "headline": "MidOcean takes 13% of Santos",
+   "points": [
+    "Paid A$10.50 a share",
+    "About 17% over the close",
+    "No takeover bid planned"
+   ],
+   "watch": "A 180 day standstill on adding more.",
+   "stat": {
+    "value": "A$2.75B",
+    "label": "Santos shares bought by MidOcean Energy"
+   },
+   "caption": "A$2.75 billion. That is how much EIG backed MidOcean Energy spent on Santos shares, taking its economic interest in the Australian gas producer to 13.05% at a 17% premium.\n\nIt says it has no plans to bid for the whole company, at least for now.\n\nuticamidstream.com\n\n#LNG #Santos #Australia #NaturalGas #MergersAndAcquisitions"
+  },
+  "evening": {
+   "kicker": "Evening: the world",
+   "headline": "EU's Russian LNG bill tops €10 billion",
+   "points": [
+    "Yamal cargoes rose in November",
+    "France is the biggest EU buyer",
+    "Ban starts January 1"
+   ],
+   "watch": "Where Novatek sends cargoes in January.",
+   "caption": "Zeebrugge has taken 45 cargoes of Yamal LNG this year, and Dunkirk 44. Across the EU, buyers spent an estimated €10.2 billion on the Russian fuel through November, Urgewald and Kpler data show, about €3 billion more than in all of 2025.\n\nA ban on Russian LNG under existing contracts starts on January 1, in a winter when European storage is already low. Watch who fills the gap.\n\nDetails and sources at uticamidstream.com\n\n#LNG #Europe #Russia #Energy"
+  }
+ }
+}
