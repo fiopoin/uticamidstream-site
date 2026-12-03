@@ -1,0 +1,753 @@
+{
+ "date": "2026-12-03",
+ "date_long": "December 3, 2026",
+ "edition": 16,
+ "prices": {
+  "asof": "Quotes as shown on OilPrice.com's price charts page, checked about 05:20 Central on Thursday, December 3, 2026. The page gives delay labels (one hour for WTI and NYMEX products, 14 minutes for Brent) but no clock times. The WTI figure matches Wednesday's settlement, so read the table as Wednesday's close more than live Thursday trade. Murban is dated December 2 and the OPEC basket runs two days behind.",
+  "rows": [
+   {
+    "group": "Crude",
+    "name": "WTI (NYMEX)",
+    "value": "86.99",
+    "unit": "$/bbl",
+    "change": "+0.58",
+    "pct": "+0.67%",
+    "note": "January contract; matches Wednesday's settlement",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "Brent (ICE)",
+    "value": "95.82",
+    "unit": "$/bbl",
+    "change": "+1.03",
+    "pct": "+1.09%",
+    "note": "February contract; 14 minute delay",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "WTI Midland",
+    "value": "88.36",
+    "unit": "$/bbl",
+    "change": "+0.53",
+    "pct": "+0.60%",
+    "note": "Two hour delay",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "Murban",
+    "value": "91.36",
+    "unit": "$/bbl",
+    "change": "+3.54",
+    "pct": "+4.03%",
+    "note": "Platts, dated December 2",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "OPEC basket",
+    "value": "86.08",
+    "unit": "$/bbl",
+    "change": "-0.93",
+    "pct": "-1.07%",
+    "note": "Stale: two day delay",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Gas",
+    "name": "Henry Hub (NYMEX)",
+    "value": "3.552",
+    "unit": "$/MMBtu",
+    "change": "+0.067",
+    "pct": "+1.92%",
+    "note": "One hour delay",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Products",
+    "name": "RBOB gasoline (NYMEX)",
+    "value": "2.575",
+    "unit": "$/gal",
+    "change": "+0.041",
+    "pct": "+1.62%",
+    "note": "One hour delay",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Products",
+    "name": "ULSD heating oil (NYMEX)",
+    "value": "3.763",
+    "unit": "$/gal",
+    "change": "+0.008",
+    "pct": "+0.20%",
+    "note": "One hour delay",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   }
+  ],
+  "spreads": [
+   {
+    "name": "Brent over WTI",
+    "value": "$8.83/bbl",
+    "note": "Calculated from the two crude quotes above."
+   },
+   {
+    "name": "Diesel over gasoline",
+    "value": "$49.90/bbl",
+    "note": "ULSD less RBOB, times 42 gallons. Calculated."
+   },
+   {
+    "name": "NYMEX 3-2-1 crack",
+    "value": "$37.79/bbl",
+    "note": "Two barrels of gasoline plus one of diesel, less three of WTI, per barrel. Calculated from the quotes above."
+   }
+  ]
+ },
+ "markets": {
+  "asof": "Close, Wednesday, December 2, 2026, the last US session before this edition.",
+  "indexes": [
+   {
+    "name": "S&P 500",
+    "value": "7,401.26",
+    "change": "-2.94",
+    "pct": "-0.04%"
+   },
+   {
+    "name": "Dow Jones Industrial Average",
+    "value": "51,257.32",
+    "change": "+321.99",
+    "pct": "+0.6%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "value": "24,689.01",
+    "change": "-111.03",
+    "pct": "-0.4%"
+   },
+   {
+    "name": "Russell 2000",
+    "value": "2,781.24",
+    "change": "+15.18",
+    "pct": "+0.5%"
+   }
+  ],
+  "index_source": {
+   "name": "AP via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212554240.html"
+  },
+  "read": "Most US stocks rose on Wednesday, but a renewed drop in Nvidia left the S&P 500 nearly flat, AP said, while the Dow gained 0.6%. Oil rose for a third straight session as attacks on Gulf shipping continued, with Brent settling at $95.33, Rigzone reported, citing Saxo Bank. Standard Chartered expects Brent to stay broadly anchored in the mid $90s, while the IEA and Rystad Energy point to surpluses ahead.",
+  "read_source": {
+   "name": "Rigzone",
+   "url": "https://www.rigzone.com/news/opec_risks_could_weaken_oil_price_floor-03-dec-2026-185227-article"
+  },
+  "stocks": [
+   {
+    "ticker": "FANG",
+    "name": "Diamondback Energy",
+    "segment": "Upstream",
+    "note": "Will supply Permian gas, land and recycled water to a 486 MW power plant and AI data center campus at its Bryant Ranch near Midland.",
+    "source": {
+     "name": "World Oil",
+     "url": "https://worldoil.com/news/2026/12/2/diamondback-vistra-helix-to-power-west-texas-ai-data-center-with-permian-gas/"
+    }
+   },
+   {
+    "ticker": "VST",
+    "name": "Vistra",
+    "segment": "Power",
+    "note": "Signed a 15 year power purchase agreement with an unnamed frontier AI lab and will build and run the Bryant Ranch plant.",
+    "source": {
+     "name": "World Oil",
+     "url": "https://worldoil.com/news/2026/12/2/diamondback-vistra-helix-to-power-west-texas-ai-data-center-with-permian-gas/"
+    }
+   },
+   {
+    "ticker": "CVX",
+    "name": "Chevron",
+    "segment": "Integrated",
+    "note": "Plans up to $19.5 billion of 2027 capital spending, with up to $10.5 billion for international upstream and about $7 billion in the US.",
+    "source": {
+     "name": "Reuters via BOE Report",
+     "url": "https://boereport.com/2026/12/02/chevron-to-shift-2027-upstream-spending-outside-us-to-pursue-international-growth/"
+    }
+   },
+   {
+    "ticker": "SU",
+    "name": "Suncor Energy",
+    "segment": "Integrated",
+    "note": "Plans a C$12 billion share buyback in 2027 and upstream output of 840,000 to 870,000 b/d.",
+    "source": {
+     "name": "Reuters via BOE Report",
+     "url": "https://boereport.com/2026/12/02/suncor-forecasts-near-record-2027-volumes-plans-c12-billion-share-repurchase/"
+    }
+   },
+   {
+    "ticker": "SHEL",
+    "name": "Shell",
+    "segment": "Integrated",
+    "note": "Took FID on four gas fields off Sarawak and completed its buyout of Tri Star Energy's US fuel stations.",
+    "source": {
+     "name": "Bernama via DayakDaily",
+     "url": "https://dayakdaily.com/shell-invests-in-four-offshore-sarawak-gas-fields/"
+    }
+   }
+  ]
+ },
+ "lead": {
+  "kicker": "Cross-industry: gas to power",
+  "chain": [
+   "upstream",
+   "midstream",
+   "market"
+  ],
+  "headline": "Diamondback, Vistra and Helix plan a $2.3 billion gas powered AI data center on a Permian ranch",
+  "dek": "Diamondback supplies the land, the gas and recycled water; Vistra builds and runs 486 MW of on site generation for an unnamed AI lab under a 15 year contract.",
+  "body": [
+   "Vistra, Diamondback Energy and Helix Digital Infrastructure said on Wednesday, December 2 that they will build a data center campus with its own power plant at Bryant Ranch, a 30,000 acre Diamondback property near Midland, Texas, World Oil reported. The first phase costs about $2.3 billion and pairs 486 MW of modular natural gas generation with energy storage. A frontier AI lab, not named, has signed definitive power agreements for that phase under a 15 year power purchase agreement with Vistra, which will develop and operate the plant.",
+   "Diamondback is providing about 2,000 acres for the plant and the data center and has committed natural gas from its own Permian production as fuel. Deep Blue, the water network Diamondback owns with KKR, will supply the site with water that is nearly all recycled, including treated produced water. Helix counts Vistra as a founding investor and is backed by KKR, Xenospectrum reported. The partners did not disclose ownership splits, gas volumes or the power price.",
+   "On site generation is due to begin commercial operation in the fourth quarter of 2027, with power ramping up through the second quarter of 2028. Until it can connect to the ERCOT grid, the campus will run as an island; a grid link of up to 800 MW could come as early as 2029, after ERCOT's Batch Zero study for large loads. The partners also signed a framework for possible expansion across the ranch. Diamondback chief executive Kaes Van't Hof called it \"a new, long-term value creation opportunity for our stockholders.\""
+  ],
+  "flow": {
+   "upstream": "Diamondback commits its own Permian gas as fuel and contributes about 2,000 acres of surface land.",
+   "midstream": "Gas burns next to where it is produced instead of entering long haul pipes, and Deep Blue's treated produced water gets a steady new customer.",
+   "downstream": "The end user is power, not refining: 486 MW of modular gas generation with storage serving one AI campus.",
+   "market": "Commercial operation is targeted for the fourth quarter of 2027, with a possible 800 MW ERCOT link from 2029."
+  },
+  "use": [
+   {
+    "who": "Producers",
+    "text": "Diamondback is turning its own gas and surface acreage into a power customer; other Permian operators with land and gas will be asked to do the same."
+   },
+   {
+    "who": "Midstream and water",
+    "text": "Gas burned on site skips takeaway, and treated produced water becomes an input to a data center rather than a disposal cost."
+   },
+   {
+    "who": "Power buyers",
+    "text": "Islanded generation until a 2029 grid link shows how large loads in ERCOT are getting power before the grid can serve them."
+   },
+   {
+    "who": "Investors",
+    "text": "Phase one is $2.3 billion for 486 MW; ownership splits, gas volumes and pricing were not disclosed."
+   }
+  ],
+  "sources": [
+   {
+    "name": "World Oil",
+    "url": "https://worldoil.com/news/2026/12/2/diamondback-vistra-helix-to-power-west-texas-ai-data-center-with-permian-gas/"
+   },
+   {
+    "name": "Xenospectrum",
+    "url": "https://xenospectrum.com/en/bryant-ranch-data-center-power/"
+   }
+  ]
+ },
+ "briefs": [
+  {
+   "id": "money",
+   "segment": "Upstream",
+   "setting": "Global upstream",
+   "region": "United States and international",
+   "headline": "Chevron moves most of its 2027 upstream budget outside the US",
+   "text": "Chevron said on December 2 it plans to spend up to $10.5 billion on international upstream projects in 2027, up from $8.1 billion budgeted for 2026, while US upstream spending falls by $2 billion to about $7 billion, Reuters reported. Total capital spending including downstream is up to $19.5 billion, $500 million more than this year. Chevron expects to hold US output at about 2 million boe/d while dropping one Bakken rig, add a second rig in Argentina's Vaca Muerta, and pursue small backfill projects in West Africa. The same day Suncor Energy set a C$12 billion share buyback for 2027, about 10% of its market value, with upstream output of 840,000 to 870,000 b/d.",
+   "why": "A day after Exxon put the Permian at the center of its growth, Chevron is holding US output flat and sending new money to Argentina, Guyana, West Africa and the Eastern Mediterranean.",
+   "sources": [
+    {
+     "name": "Reuters via BOE Report",
+     "url": "https://boereport.com/2026/12/02/chevron-to-shift-2027-upstream-spending-outside-us-to-pursue-international-growth/"
+    },
+    {
+     "name": "Reuters via BOE Report",
+     "url": "https://boereport.com/2026/12/02/suncor-forecasts-near-record-2027-volumes-plans-c12-billion-share-repurchase/"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "segment": "Gas and LNG",
+   "setting": "Onshore gas",
+   "region": "Kurdistan Region, Iraq",
+   "headline": "No restart date for Iraq's Khor Mor gas field after drone strike",
+   "text": "Iraq's Khor Mor gas field, hit by a drone strike and fire on November 8, has no confirmed restart timeline more than three weeks later, Bloomberg reported on December 3. A spokesman for operator Pearl Petroleum, run by Crescent Petroleum and Dana Gas, said the damage is still being repaired and the partners want a government investigation and concrete steps to prevent a repeat. A Kurdistan Regional Government official said some output would resume in the coming days, which the spokesman called inaccurate. Khor Mor made about 750 million cubic feet a day of gas for power before the attack, and the strike knocked out about 2,500 MW of the region's roughly 4,500 MW of generation.",
+   "why": "Gas for power is a soft target in the wider Gulf conflict, and every lost cubic foot pushes Iraq to burn more liquids or import power.",
+   "sources": [
+    {
+     "name": "Bloomberg via Rigzone",
+     "url": "https://rigzone.com/news/restart_of_khor_mor_gas_field_uncertain_following_drone_strikes-03-dec-2026-185226-article"
+    }
+   ]
+  },
+  {
+   "id": "eia",
+   "segment": "Midstream",
+   "setting": "Storage",
+   "region": "United States",
+   "headline": "US crude stocks rise for a fourth week as the SPR falls to its lowest since 1982",
+   "text": "US commercial crude inventories rose 3.3 million barrels to 422.2 million in the week to November 27, against a Reuters poll forecast of a 363,000 barrel build, EIA data showed on December 2. Stocks at Cushing, Oklahoma fell 590,000 barrels, gasoline rose 1.1 million barrels to 218.8 million and distillates rose 1.2 million to 106.8 million. The Strategic Petroleum Reserve fell about 3 million barrels to 270.5 million, matching August 1982 as its lowest level since weekly data began, Arab Times reported, as Washington proceeds with a 172 million barrel release. The next weekly report is due December 9.",
+   "why": "Commercial tanks are filling even as the emergency reserve drains, which leaves less of a cushion if Gulf shipping gets worse.",
+   "sources": [
+    {
+     "name": "Reuters via BOE Report",
+     "url": "https://boereport.com/2026/12/02/us-crude-stocks-gasoline-and-distillate-inventories-rise-eia-4"
+    },
+    {
+     "name": "Arab Times",
+     "url": "https://www.arabtimesonline.com/news/us-emergency-oil-reserves-plunge-to-44-year-low-amid-iran-conflict/"
+    }
+   ]
+  },
+  {
+   "id": "sarawak",
+   "segment": "Gas and LNG",
+   "setting": "Offshore",
+   "region": "Sarawak, Malaysia",
+   "headline": "Shell takes FID on four gas fields off Sarawak to feed Malaysia LNG",
+   "text": "Sarawak Shell made a final investment decision on December 3 to develop the Teja and Pepulut fields in the SK408 block and the Temu and Inai fields under the Malaysia LNG production sharing contract, Bernama reported. The plan uses three unmanned wellhead platforms and subsea pipelines tied into the existing F23 hub, with gas piped to the Petronas LNG complex in Bintulu. First production is expected in 2029, with peak output of about 320 million cubic feet a day. Partners in Teja and Pepulut are Shell and Petronas Carigali with 30% each and TotalEnergies and Azurvista with 20% each, LNG Prime and Bernama reported.",
+   "why": "Backfill gas for existing LNG trains is among the cheapest new LNG supply, and Bintulu competes with US cargoes for Asian buyers.",
+   "sources": [
+    {
+     "name": "Bernama via DayakDaily",
+     "url": "https://dayakdaily.com/shell-invests-in-four-offshore-sarawak-gas-fields/"
+    },
+    {
+     "name": "LNG Prime",
+     "url": "https://lngprime.com/asia/shell-partners-take-fid-on-teja-and-pepulut-gas-fields-to-supply-malaysia-lng/200973/"
+    }
+   ]
+  },
+  {
+   "id": "tristar",
+   "segment": "Downstream",
+   "setting": "Fuel retail",
+   "region": "Tennessee and the US Southeast",
+   "headline": "Shell buys out its partners in Tri Star Energy's 320 fuel stations",
+   "text": "Shell said on December 1 that it completed its purchase of full ownership of Tri Star Energy from The Parman Corp and Kimbro Oil, up from a 33% stake, Rigzone reported. The deal adds 320 fuel and convenience sites in Tennessee and nearby states, plus supply agreements with 552 dealer owned locations. Shell already had the largest branded fuel network in the US, with about 12,000 mostly dealer and wholesaler owned sites in 49 states. Terms were not disclosed. Shell sold Jiffy Lube to Monomoy Capital Partners for $1.3 billion this year and plans to focus most mobility spending on 10 markets.",
+   "why": "Majors are selling some retail and buying more in markets they see as core, which shapes who buys Gulf Coast gasoline and diesel at the rack in the Southeast.",
+   "sources": [
+    {
+     "name": "Rigzone",
+     "url": "https://www.rigzone.com/news/shell_takes_full_control_of_tri_star-02-dec-2026-185219-article/"
+    }
+   ]
+  }
+ ],
+ "docket": [
+  {
+   "agency": "ERCOT",
+   "action": "Batch Zero large load study for the Bryant Ranch data center grid link, up to 800 MW",
+   "date": "Connection as early as 2029",
+   "status": "Pending study",
+   "means": "The campus runs on its own 486 MW of gas generation until the grid link is approved.",
+   "source": {
+    "name": "World Oil",
+    "url": "https://worldoil.com/news/2026/12/2/diamondback-vistra-helix-to-power-west-texas-ai-data-center-with-permian-gas/"
+   }
+  },
+  {
+   "agency": "Kurdistan Regional Government",
+   "action": "Investigation of the Nov 8 drone strike on the Khor Mor gas field",
+   "date": "Reported Dec 3, 2026",
+   "status": "Pending; no restart date",
+   "means": "Operators want the inquiry and protective steps before restarting.",
+   "source": {
+    "name": "Bloomberg via Rigzone",
+    "url": "https://rigzone.com/news/restart_of_khor_mor_gas_field_uncertain_following_drone_strikes-03-dec-2026-185226-article"
+   }
+  },
+  {
+   "agency": "Petronas (Malaysia LNG PSC and SK408)",
+   "action": "Final investment decision on the Teja, Pepulut, Temu and Inai gas fields",
+   "date": "Dec 3, 2026",
+   "status": "FID taken",
+   "means": "First gas expected in 2029, about 320 MMcf/d at peak, for Bintulu LNG.",
+   "source": {
+    "name": "Bernama via DayakDaily",
+    "url": "https://dayakdaily.com/shell-invests-in-four-offshore-sarawak-gas-fields/"
+   }
+  },
+  {
+   "agency": "European Union",
+   "action": "Ban on Russian LNG under existing long term contracts",
+   "date": "From Jan 1, 2027",
+   "status": "Scheduled",
+   "means": "EU ports took about 81% of Yamal deliveries by volume this year; buyers must replace them.",
+   "source": {
+    "name": "Euronews",
+    "url": "https://euronews.com/2026/12/02/eus-russian-lng-bill-hits-10bn-as-import-ban-looms"
+   }
+  },
+  {
+   "agency": "Papua New Guinea government and partners",
+   "action": "Final investment decision on the $14.5 billion Papua LNG project",
+   "date": "Target Dec 15, 2026",
+   "status": "Fiscal Stability Agreement signed Nov 16; FID not yet announced",
+   "means": "Exxon Mobil is taking over as operator; TotalEnergies and Santos are partners.",
+   "source": {
+    "name": "Global Flow Control",
+    "url": "https://globalflowcontrol.com/newsroom/papua-lng-fiscal-agreement-december-2026-fid/"
+   }
+  },
+  {
+   "agency": "BLM California",
+   "action": "Oil and gas lease sale, 43 parcels on about 35,000 acres in Kern, Kings, San Luis Obispo and Fresno counties",
+   "date": "Dec 1, 2026",
+   "status": "Held Dec 1; results to be posted by BLM",
+   "means": "Parcels are in or near existing fields; protests are handled through the National NEPA Register.",
+   "source": {
+    "name": "blm.gov",
+    "url": "https://www.blm.gov/press-release/blm-announces-december-2026-sale-oil-and-gas-leases-california"
+   }
+  },
+  {
+   "agency": "FTC/DOJ (HSR) and Kinetik shareholders",
+   "action": "Targa Resources' $13.3 billion acquisition of Kinetik",
+   "date": "Announced Nov 30, 2026",
+   "status": "Pending",
+   "means": "Needs the HSR waiting period to end and a Kinetik vote; close expected in Q1 2027.",
+   "source": {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/company-news/targa-resources-to-acquire-kinetik-in-133b-cashstock-deal-93CH-5055353"
+   }
+  },
+  {
+   "agency": "NGX Regulation",
+   "action": "First day price limit suspended for the Dangote refinery listing",
+   "date": "Nov 30, 2026",
+   "status": "Effective; trading began Dec 1",
+   "means": "The 10% daily limit applies again from the second trading day.",
+   "source": {
+    "name": "Premium Times",
+    "url": "https://www.premiumtimesng.com/business/business-news/929219-ngx-suspends-first-day-ipo-price-movement-limit-as-dangote-refinery-lists-shares.html"
+   }
+  },
+  {
+   "agency": "OPEC+",
+   "action": "2027 production levels and capacity baselines",
+   "date": "Nov 29, 2026",
+   "status": "Deferred to June 6, 2027",
+   "means": "Capacity assessment endorsed as the reference; further consultant work due by end of March 2027.",
+   "source": {
+    "name": "Upstox",
+    "url": "https://upstox.com/news/business-news/latest-updates/opec-fails-to-agree-on-2027-output-levels-defers-decision-to-june/article-204138"
+   }
+  },
+  {
+   "agency": "Argentina government (RIGI)",
+   "action": "Final investment decision on the $50.75 billion Argentina LNG project",
+   "date": "Nov 30, 2026",
+   "status": "FID taken Nov 30",
+   "means": "Production targeted for 2030; YPF 36%, Eni and XRG 32% each.",
+   "source": {
+    "name": "elDiarioAR",
+    "url": "https://www.eldiarioar.com/economia/ypf-firma-inversion-final-us-50-750-millones-proyecto-argentina-lng-capitales-italianos-arabes_1_13704925.html"
+   }
+  },
+  {
+   "agency": "Railroad Commission of Texas",
+   "action": "Investigation of Atmos Energy's distribution integrity management program",
+   "date": "Reported Nov 25, 2026",
+   "status": "Under investigation; revised plans were due Dec 2",
+   "means": "Seven alleged violations and possible fines up to $2 million.",
+   "source": {
+    "name": "Texas Tribune",
+    "url": "https://www.texastribune.org/2026/11/25/texas-railroad-commission-investigates-atmos-energy/"
+   }
+  },
+  {
+   "agency": "US Treasury",
+   "action": "Sale of Lukoil International to a consortium led by Eldridge",
+   "date": "Agreed Nov 25, 2026",
+   "status": "Agreement reached; needs OFAC approval",
+   "means": "Share swap; proceeds held in a restricted account for five years or until sanctions lift. OFAC's authorization for talks on the Kazakh assets runs to Dec 19; the sale deadline is Feb 28.",
+   "source": {
+    "name": "Rigzone",
+    "url": "https://www.rigzone.com/news/eldridge_consortium_pens_deal_to_acquire_lukoil_international-26-nov-2026-185176-article/"
+   }
+  },
+  {
+   "agency": "Norway Ministry of Energy",
+   "action": "Approval of Vår Energi's purchase of ConocoPhillips Skandinavia and the Teesside operator",
+   "date": "Agreed Nov 23, 2026",
+   "status": "Pending approval",
+   "means": "Closing expected by the end of the first quarter of 2027.",
+   "source": {
+    "name": "ConocoPhillips release",
+    "url": "https://www.conocophillips.com/news-media/story/conocophillips-announces-agreement-to-sell-norway-business-and-teesside-asset-to-var-energi-2/"
+   }
+  },
+  {
+   "agency": "NUPRC (Nigeria)",
+   "action": "2026 licensing round, 40 blocks",
+   "date": "Registration until Jan 15, 2027",
+   "status": "Open",
+   "means": "Pre-bid conference in Lagos on December 16.",
+   "source": {
+    "name": "BusinessDay",
+    "url": "https://businessday.ng/energy/article/nuprc-opens-portal-for-2026-oil-bid-round-as-40-blocks-go-on-offer/"
+   }
+  },
+  {
+   "agency": "BOEM",
+   "action": "Next Gulf of America lease sale required under the One Big Beautiful Bill Act",
+   "date": "By Mar 15, 2027",
+   "status": "Required by statute",
+   "means": "The law calls for at least two Gulf sales a year through 2039, by March 15 and August 15.",
+   "source": {
+    "name": "boem.gov",
+    "url": "https://www.boem.gov/oil-gas-energy/leasing/proposed-nos-bbg-3"
+   }
+  },
+  {
+   "agency": "ITLOS",
+   "action": "Argentina's request to suspend the Sea Lion oil project off the Falklands",
+   "date": "Nov 28, 2026",
+   "status": "Rejected, 18 to 3",
+   "means": "Drilling can proceed toward early 2027; Argentina says it is not the final word.",
+   "source": {
+    "name": "International Business Times via Yahoo News",
+    "url": "https://www.yahoo.com/news/world/articles/argentina-loses-bid-stop-oil-185446057.html"
+   }
+  },
+  {
+   "agency": "FERC",
+   "action": "Blanket authorization program for LNG plants (RM26-2-001)",
+   "date": "Proposed Oct 15, 2026",
+   "status": "Comments due Dec 21",
+   "means": "60 or 90 day prior notice for in footprint growth and new trains, tanks or berths.",
+   "source": {
+    "name": "Beatty & Wozniak",
+    "url": "https://www.bwenergylaw.com/blog/2026/11/cos-face-uncertainty-over-parallel-updates-to-lng-rules/"
+   }
+  },
+  {
+   "agency": "PHMSA",
+   "action": "Revision of LNG safety rules, 49 CFR Part 193 (PHMSA-2019-0091)",
+   "date": "Proposed Oct 28, 2026",
+   "status": "Comments due Jan 4, 2027",
+   "means": "Adopts NFPA 59A (2026); siting provisions apply five years after publication.",
+   "source": {
+    "name": "Beatty & Wozniak",
+    "url": "https://www.bwenergylaw.com/blog/2026/11/cos-face-uncertainty-over-parallel-updates-to-lng-rules/"
+   }
+  },
+  {
+   "agency": "India DGH",
+   "action": "Revised terms for 18 deepwater and ultra deepwater blocks",
+   "date": "Issued Nov 26, 2026",
+   "status": "Bids due Dec 17",
+   "means": "Revenue share holiday in seven blocks and up to 50% drilling cost support.",
+   "source": {
+    "name": "Business Today",
+    "url": "https://businesstoday.in/latest/corporate/story/eight-deadline-extensions-150-million-per-well-why-india-is-sweetening-offshore-oil-exploration-deals-570150-2026-11-30"
+   }
+  }
+ ],
+ "basins": [
+  {
+   "name": "Permian Basin",
+   "setting": "Onshore unconventional",
+   "line": "Diamondback gas to fuel a 486 MW AI campus at Bryant Ranch near Midland.",
+   "source": {
+    "name": "World Oil",
+    "url": "https://worldoil.com/news/2026/12/2/diamondback-vistra-helix-to-power-west-texas-ai-data-center-with-permian-gas/"
+   }
+  },
+  {
+   "name": "Kurdistan Region, Iraq",
+   "setting": "Onshore gas",
+   "line": "Khor Mor, 750 MMcf/d before Nov 8, still has no restart date.",
+   "source": {
+    "name": "Bloomberg via Rigzone",
+    "url": "https://rigzone.com/news/restart_of_khor_mor_gas_field_uncertain_following_drone_strikes-03-dec-2026-185226-article"
+   }
+  },
+  {
+   "name": "Cushing, Oklahoma",
+   "setting": "Storage",
+   "line": "Stocks fell 590,000 barrels in the week to Nov 27.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/02/us-crude-stocks-gasoline-and-distillate-inventories-rise-eia-4"
+   }
+  },
+  {
+   "name": "Sarawak, Malaysia",
+   "setting": "Offshore gas",
+   "line": "Shell FID on four fields; first gas in 2029 for Bintulu LNG.",
+   "source": {
+    "name": "Bernama via DayakDaily",
+    "url": "https://dayakdaily.com/shell-invests-in-four-offshore-sarawak-gas-fields/"
+   }
+  },
+  {
+   "name": "Vaca Muerta, Argentina",
+   "setting": "Onshore unconventional",
+   "line": "Chevron adds a second rig in 2027 and aims to triple output by 2035.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/02/chevron-to-shift-2027-upstream-spending-outside-us-to-pursue-international-growth/"
+   }
+  },
+  {
+   "name": "Western Canada",
+   "setting": "Oil sands",
+   "line": "WCS settled $22.80 under WTI on Dec 2, from $22 a day earlier.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/02/discount-on-western-canada-select-oil-widens/"
+   }
+  }
+ ],
+ "leader": {
+  "week_of": "Week of November 30, 2026",
+  "name": "Horacio Marín",
+  "role": "Chairman and chief executive, YPF",
+  "summary": "Marín signed the final investment decision on November 30 on Argentina LNG, a $50.75 billion export project YPF owns 36% of with Eni and XRG. YPF says the project is three times the size of its 2013 shale alliance with Chevron. He also leads the company's 4x4 Plan.",
+  "path": "A chemical engineer from the National University of La Plata, he earned a master's in petroleum engineering at the University of Texas at Austin in 1994 and attended Stanford's executive program in 2009. He spent about 35 years at Techint's Tecpetrol, working in reservoir engineering in Venezuela and rising to president of exploration and production in 2022, and led development of the Fortín de Piedra gas field in Vaca Muerta. President-elect Javier Milei named him to run YPF in November 2023.",
+  "why": "If Argentina LNG is built on schedule, Vaca Muerta gas reaches world markets from 2030, and YPF becomes an LNG seller competing for the same buyers as US Gulf Coast plants.",
+  "sources": [
+   {
+    "name": "YPF",
+    "url": "https://english.ypf.com/thecompany/horacio-daniel-marin.html"
+   },
+   {
+    "name": "S&P Global Commodity Insights",
+    "url": "https://spglobal.com/commodity-insights/en/news-research/latest-news/crude-oil/112423-argentina-president-elect-picks-horacio-marn-to-run-ypf-in-run-up-to-selling-state-shares"
+   },
+   {
+    "name": "Chequeado",
+    "url": "https://chequeado.com/personajes/quien-es-horacio-marin/"
+   },
+   {
+    "name": "UT Austin Petroleum and Geosystems Engineering",
+    "url": "https://www.pge.utexas.edu/?p=4301"
+   },
+   {
+    "name": "elDiarioAR",
+    "url": "https://www.eldiarioar.com/economia/ypf-firma-inversion-final-us-50-750-millones-proyecto-argentina-lng-capitales-italianos-arabes_1_13704925.html"
+   }
+  ]
+ },
+ "events": [
+  {
+   "when": "Feb 2 to 4, 2027",
+   "name": "SPE Hydraulic Fracturing Technology Conference",
+   "where": "The Woodlands, Texas",
+   "note": "Completions and frac technology",
+   "url": "https://www.spe-events.org/hydraulicfracturing/about-the-conference"
+  },
+  {
+   "when": "Feb 3 to 5, 2027",
+   "name": "NAPE Summit",
+   "where": "Houston",
+   "note": "The upstream deal floor",
+   "url": "https://napeexpo.com/summit/exhibit"
+  },
+  {
+   "when": "Feb 8 to 11, 2027",
+   "name": "Produced Water Society 37th Annual Conference",
+   "where": "Sugar Land, Texas",
+   "note": "Water handling, disposal, reuse and minerals",
+   "url": "https://producedwatersociety.com/"
+  },
+  {
+   "when": "Mar 8 to 12, 2027",
+   "name": "CERAWeek by S&P Global",
+   "where": "Houston",
+   "note": "Executive conference; dates as listed by the organizer",
+   "url": "https://baxtel.com/events/ceraweek-2027"
+  },
+  {
+   "when": "May 3 to 5, 2027",
+   "name": "OTC with URTeC",
+   "where": "NRG Park, Houston",
+   "note": "Offshore and unconventional technology, co-located",
+   "url": "https://otcnet.org/"
+  },
+  {
+   "when": "Jun 6, 2027",
+   "name": "43rd OPEC and non-OPEC Ministerial Meeting",
+   "where": "OPEC+ ministers",
+   "note": "Decision on 2027 production levels, or earlier",
+   "url": "https://upstox.com/news/business-news/latest-updates/opec-fails-to-agree-on-2027-output-levels-defers-decision-to-june/article-204138"
+  },
+  {
+   "when": "Aug 3 to 5, 2027",
+   "name": "PWS Permian Basin Conference",
+   "where": "Bush Convention Center, Midland",
+   "note": "Produced water in the Permian",
+   "url": "https://producedwatersociety.com/"
+  },
+  {
+   "when": "Sep 14 to 17, 2027",
+   "name": "Gastech",
+   "where": "George R. Brown Convention Center, Houston",
+   "note": "Gas, LNG and hydrogen",
+   "url": "https://chemxplore.com/events/2027-gastech"
+  }
+ ],
+ "social": {
+  "kicker": "Morning: the flow",
+  "headline": "A Permian oil producer goes into the power business",
+  "points": [
+   "486 MW of gas generation",
+   "15 year deal with an AI lab",
+   "Power from late 2027"
+  ],
+  "watch": "ERCOT's Batch Zero study sets the grid date.",
+  "caption": "Diamondback Energy will feed its own Permian gas to a new $2.3 billion power plant and AI data center on its Bryant Ranch near Midland, built and run by Vistra with Helix Digital Infrastructure.\n\nThe campus runs off the grid at first, cooled with mostly recycled and produced water, until an ERCOT link possibly arrives in 2029.\n\nIf you own acreage and gas in West Texas, expect the same pitch.\n\nThe rest of today's edition: uticamidstream.com\n\n#Permian #NaturalGas #DataCenters #ProducedWater #ERCOT"
+ },
+ "social_slots": {
+  "midday": {
+   "kicker": "Midday: the money",
+   "headline": "Chevron sends its 2027 dollars abroad",
+   "points": [
+    "US upstream cut to about $7B",
+    "Up to $19.5B in all",
+    "Second rig in Vaca Muerta"
+   ],
+   "watch": "Whether US output holds near 2 million boe/d.",
+   "stat": {
+    "value": "$10.5B",
+    "label": "Chevron's 2027 international upstream budget, at most"
+   },
+   "caption": "Where does Chevron want to grow next year? Mostly outside the US. It plans up to $10.5 billion for international upstream in 2027 and about $7 billion at home, the reverse of this year.\n\nFull edition: uticamidstream.com\n\n#Chevron #Capex #Argentina #Guyana #OilAndGas"
+  },
+  "evening": {
+   "kicker": "Evening: the world",
+   "headline": "Iraq's Khor Mor gas field still has no restart date",
+   "points": [
+    "Hit by a drone on November 8",
+    "750 MMcf/d offline",
+    "Operators want an inquiry first"
+   ],
+   "watch": "Whether Pearl Petroleum confirms any restart.",
+   "caption": "2,500 megawatts. That is how much power generation went dark in Iraq's Kurdistan Region when a drone strike set fire to the Khor Mor gas field on November 8, Bloomberg reports.\n\nMore than three weeks on, operator Pearl Petroleum says repairs continue and it wants a government investigation before restarting. A regional official says some output is days away; the company says that is not accurate.\n\nDetails and sources at uticamidstream.com\n\n#Iraq #Kurdistan #NaturalGas #Energy"
+  }
+ }
+}

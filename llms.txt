@@ -3,12 +3,12 @@
 > A free daily read on oil and gas from wellhead to market: prices, stocks, pipelines, policy, projects and people, with every fact sourced and dated. Each edition has a price board (crude, gas, products and calculated spreads), market and stock notes, a lead story traced through upstream, midstream, downstream and the market, briefs by segment, a regulatory docket, basin watch, a weekly leader profile and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [Exxon plans a 10% output rise in 2027 to about 5 million barrels a day, led by the Permian and Guyana](https://uticamidstream.com/): December 2, 2026. Exxon Mobil wants to pump about 5 million barrels of oil equivalent a day next year, up roughly 10% and its most in at least 50 years. The Permian supplies about 2 million of that and Guyana tops 1 million.
-- [Gas and LNG: EIG backed MidOcean buys a 13% economic stake in Santos for A$2.75 billion](https://uticamidstream.com/news/2026-12-02/eig-backed-midocean-buys-a-13-percent-economic-stake-in-santos-for-a2.html)
-- [Cross-industry: Oil jumps nearly 5% after Iran says three tankers hit mines near Hormuz](https://uticamidstream.com/news/2026-12-02/oil-jumps-nearly-5-percent-after-iran-says-three-tankers-hit-mines-near.html)
-- [Downstream: Quakes trip safety systems at Chevron's El Segundo refinery](https://uticamidstream.com/news/2026-12-02/quakes-trip-safety-systems-at-chevron-s-el-segundo-refinery.html)
-- [Regulation: EU spent an estimated €10.2 billion on Russian Yamal LNG before January ban](https://uticamidstream.com/news/2026-12-02/eu-spent-an-estimated-10-2-billion-on-russian-yamal-lng-before-january.html)
-- [Upstream: Chevron starts drilling Nabba-1X off Namibia](https://uticamidstream.com/news/2026-12-02/chevron-starts-drilling-nabba-1x-off-namibia.html)
+- [Diamondback, Vistra and Helix plan a $2.3 billion gas powered AI data center on a Permian ranch](https://uticamidstream.com/): December 3, 2026. Diamondback Energy will feed its own Permian gas to a new $2.3 billion power plant and AI data center on its Bryant Ranch near Midland, built and run by Vistra with Helix Digital Infrastructure.
+- [Upstream: Chevron moves most of its 2027 upstream budget outside the US](https://uticamidstream.com/news/2026-12-03/chevron-moves-most-of-its-2027-upstream-budget-outside-the-us.html)
+- [Gas and LNG: No restart date for Iraq's Khor Mor gas field after drone strike](https://uticamidstream.com/news/2026-12-03/no-restart-date-for-iraq-s-khor-mor-gas-field-after-drone-strike.html)
+- [Midstream: US crude stocks rise for a fourth week as the SPR falls to its lowest since 1982](https://uticamidstream.com/news/2026-12-03/us-crude-stocks-rise-for-a-fourth-week-as-the-spr-falls-to-its-lowest.html)
+- [Gas and LNG: Shell takes FID on four gas fields off Sarawak to feed Malaysia LNG](https://uticamidstream.com/news/2026-12-03/shell-takes-fid-on-four-gas-fields-off-sarawak-to-feed-malaysia-lng.html)
+- [Downstream: Shell buys out its partners in Tri Star Energy's 320 fuel stations](https://uticamidstream.com/news/2026-12-03/shell-buys-out-its-partners-in-tri-star-energy-s-320-fuel-stations.html)
 
 ## About
 - [How we work](https://uticamidstream.com/method.html)
@@ -17,6 +17,7 @@
 - [Sitemap](https://uticamidstream.com/sitemap.xml)
 
 ## Recent editions
+- [December 3, 2026: Diamondback, Vistra and Helix plan a $2.3 billion gas powered AI data center on a Permian ranch](https://uticamidstream.com/archive/2026-12-03.html)
 - [December 2, 2026: Exxon plans a 10% output rise in 2027 to about 5 million barrels a day, led by the Permian and Guyana](https://uticamidstream.com/archive/2026-12-02.html)
 - [December 1, 2026: Targa agrees to buy Kinetik for $13.3 billion, adding 2.8 Bcf/d of Delaware Basin processing](https://uticamidstream.com/archive/2026-12-01.html)
 - [November 30, 2026: OPEC+ puts off 2027 output decision to June as Iraq disputes its capacity number](https://uticamidstream.com/archive/2026-11-30.html)
