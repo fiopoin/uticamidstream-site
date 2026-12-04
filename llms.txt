@@ -3,12 +3,12 @@
 > A free daily read on oil and gas from wellhead to market: prices, stocks, pipelines, policy, projects and people, with every fact sourced and dated. Each edition has a price board (crude, gas, products and calculated spreads), market and stock notes, a lead story traced through upstream, midstream, downstream and the market, briefs by segment, a regulatory docket, basin watch, a weekly leader profile and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [Diamondback, Vistra and Helix plan a $2.3 billion gas powered AI data center on a Permian ranch](https://uticamidstream.com/): December 3, 2026. Diamondback Energy will feed its own Permian gas to a new $2.3 billion power plant and AI data center on its Bryant Ranch near Midland, built and run by Vistra with Helix Digital Infrastructure.
-- [Upstream: Chevron moves most of its 2027 upstream budget outside the US](https://uticamidstream.com/news/2026-12-03/chevron-moves-most-of-its-2027-upstream-budget-outside-the-us.html)
-- [Gas and LNG: No restart date for Iraq's Khor Mor gas field after drone strike](https://uticamidstream.com/news/2026-12-03/no-restart-date-for-iraq-s-khor-mor-gas-field-after-drone-strike.html)
-- [Midstream: US crude stocks rise for a fourth week as the SPR falls to its lowest since 1982](https://uticamidstream.com/news/2026-12-03/us-crude-stocks-rise-for-a-fourth-week-as-the-spr-falls-to-its-lowest.html)
-- [Gas and LNG: Shell takes FID on four gas fields off Sarawak to feed Malaysia LNG](https://uticamidstream.com/news/2026-12-03/shell-takes-fid-on-four-gas-fields-off-sarawak-to-feed-malaysia-lng.html)
-- [Downstream: Shell buys out its partners in Tri Star Energy's 320 fuel stations](https://uticamidstream.com/news/2026-12-03/shell-buys-out-its-partners-in-tri-star-energy-s-320-fuel-stations.html)
+- [Trump signs a bipartisan permitting law that speeds gas pipeline and power line approvals](https://uticamidstream.com/): December 4, 2026. Pipeline builders got the permitting law they have chased for four years. President Trump signed the Bipartisan American Affordability and Jobs Act on Thursday, after a 62 to 33 Senate vote and 249 to 176 in the House.
+- [Cross-industry: Apollo and CPP Investments agree to buy Capital Power for C$85 a share](https://uticamidstream.com/news/2026-12-04/apollo-and-cpp-investments-agree-to-buy-capital-power-for-c85-a-share.html)
+- [Midstream: Iran says more tankers hit mines in Hormuz, but oil keeps falling](https://uticamidstream.com/news/2026-12-04/iran-says-more-tankers-hit-mines-in-hormuz-but-oil-keeps-falling.html)
+- [Upstream: BP sets up a $6.1 billion trust for remaining Deepwater Horizon costs](https://uticamidstream.com/news/2026-12-04/bp-sets-up-a-6-1-billion-trust-for-remaining-deepwater-horizon-costs.html)
+- [Upstream: Cenovus closes its Athabasca Oil purchase as the WCS discount widens](https://uticamidstream.com/news/2026-12-04/cenovus-closes-its-athabasca-oil-purchase-as-the-wcs-discount-widens.html)
+- [Gas and LNG: US LNG plants ship 37 cargoes in the week to December 2](https://uticamidstream.com/news/2026-12-04/us-lng-plants-ship-37-cargoes-in-the-week-to-december-2.html)
 
 ## About
 - [How we work](https://uticamidstream.com/method.html)
@@ -17,6 +17,7 @@
 - [Sitemap](https://uticamidstream.com/sitemap.xml)
 
 ## Recent editions
+- [December 4, 2026: Trump signs a bipartisan permitting law that speeds gas pipeline and power line approvals](https://uticamidstream.com/archive/2026-12-04.html)
 - [December 3, 2026: Diamondback, Vistra and Helix plan a $2.3 billion gas powered AI data center on a Permian ranch](https://uticamidstream.com/archive/2026-12-03.html)
 - [December 2, 2026: Exxon plans a 10% output rise in 2027 to about 5 million barrels a day, led by the Permian and Guyana](https://uticamidstream.com/archive/2026-12-02.html)
 - [December 1, 2026: Targa agrees to buy Kinetik for $13.3 billion, adding 2.8 Bcf/d of Delaware Basin processing](https://uticamidstream.com/archive/2026-12-01.html)

@@ -1,0 +1,789 @@
+{
+ "date": "2026-12-04",
+ "date_long": "December 4, 2026",
+ "edition": 17,
+ "prices": {
+  "asof": "Quotes as shown on OilPrice.com's price tables, checked about 05:30 Central on Friday, December 4, 2026. The page gives delay labels (11 minutes for WTI, Brent and NYMEX gas and products) but no clock times, so these reflect early Friday trade. Changes are against Thursday's settlement, when WTI closed at $84.36 and Brent at $92.94. WTI Midland was last updated 11 hours earlier, Murban a day earlier and the OPEC basket two days earlier.",
+  "rows": [
+   {
+    "group": "Crude",
+    "name": "WTI (NYMEX)",
+    "value": "82.71",
+    "unit": "$/bbl",
+    "change": "-1.65",
+    "pct": "-1.96%",
+    "note": "January contract; 11 minute delay",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "Brent (ICE)",
+    "value": "90.94",
+    "unit": "$/bbl",
+    "change": "-2.00",
+    "pct": "-2.15%",
+    "note": "February contract; 11 minute delay",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "WTI Midland",
+    "value": "85.58",
+    "unit": "$/bbl",
+    "change": "-2.71",
+    "pct": "-3.07%",
+    "note": "Stale: last updated 11 hours before the check",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "Murban",
+    "value": "89.92",
+    "unit": "$/bbl",
+    "change": "-1.44",
+    "pct": "-1.58%",
+    "note": "Physical; one day delay",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "OPEC basket",
+    "value": "87.17",
+    "unit": "$/bbl",
+    "change": "+1.09",
+    "pct": "+1.27%",
+    "note": "Stale: two day delay",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/"
+    }
+   },
+   {
+    "group": "Gas",
+    "name": "Henry Hub (NYMEX)",
+    "value": "3.657",
+    "unit": "$/MMBtu",
+    "change": "-0.002",
+    "pct": "-0.05%",
+    "note": "11 minute delay",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/"
+    }
+   },
+   {
+    "group": "Products",
+    "name": "RBOB gasoline (NYMEX)",
+    "value": "2.475",
+    "unit": "$/gal",
+    "change": "-0.038",
+    "pct": "-1.52%",
+    "note": "11 minute delay",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/"
+    }
+   },
+   {
+    "group": "Products",
+    "name": "ULSD heating oil (NYMEX)",
+    "value": "3.529",
+    "unit": "$/gal",
+    "change": "-0.061",
+    "pct": "-1.71%",
+    "note": "11 minute delay",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/"
+    }
+   }
+  ],
+  "spreads": [
+   {
+    "name": "Brent over WTI",
+    "value": "$8.23/bbl",
+    "note": "Calculated from the two crude quotes above."
+   },
+   {
+    "name": "Diesel over gasoline",
+    "value": "$44.27/bbl",
+    "note": "ULSD less RBOB, times 42 gallons. Calculated."
+   },
+   {
+    "name": "NYMEX 3-2-1 crack",
+    "value": "$36.00/bbl",
+    "note": "Two barrels of gasoline plus one of diesel, less three of WTI, per barrel. Calculated from the quotes above."
+   }
+  ]
+ },
+ "markets": {
+  "asof": "Close, Thursday, December 3, 2026, the last US session before this edition.",
+  "indexes": [
+   {
+    "name": "S&P 500",
+    "value": "7,405.98",
+    "change": "+4.72",
+    "pct": "+0.1%"
+   },
+   {
+    "name": "Dow Jones Industrial Average",
+    "value": "51,156.87",
+    "change": "-100.45",
+    "pct": "-0.2%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "value": "24,773.02",
+    "change": "+84.01",
+    "pct": "+0.3%"
+   },
+   {
+    "name": "Russell 2000",
+    "value": "2,778.70",
+    "change": "-2.54",
+    "pct": "-0.1%"
+   }
+  ],
+  "index_source": {
+   "name": "AP via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212014343.html"
+  },
+  "read": "US stocks were mixed and volatile on Thursday as Nvidia swung after its chief executive faced hard questions from senators, AP said. Oil fell for the first time in four sessions: WTI settled at $84.36, down 3%, and Brent at $92.94, down 2.5%, after EIA data showed a fourth weekly crude build and record US output of 14.09 million b/d. Prices slid about 2% more early Friday, Reuters reported, with traders focused on a 2027 surplus more than on Gulf shipping attacks.",
+  "read_source": {
+   "name": "Reuters via Business Recorder",
+   "url": "https://www.brecorder.com/news/40452064/oil-extends-decline-as-rising-us-inventories-offset-middle-east-disruptions"
+  },
+  "stocks": [
+   {
+    "ticker": "CPX",
+    "name": "Capital Power",
+    "segment": "Power",
+    "note": "Agreed to be bought by Apollo Funds and CPP Investments for C$85 a share in cash, a 23% premium; enterprise value about C$21 billion.",
+    "source": {
+     "name": "Reuters via BOE Report",
+     "url": "https://boereport.com/2026/12/03/apollo-funds-cpp-investments-to-buy-capital-power-in-9-8-billion-deal/"
+    }
+   },
+   {
+    "ticker": "BP",
+    "name": "BP",
+    "segment": "Integrated",
+    "note": "Will put $6.1 billion into an irrevocable trust to cover remaining Deepwater Horizon obligations.",
+    "source": {
+     "name": "Reuters via BOE Report",
+     "url": "https://boereport.com/2026/12/03/bp-sets-up-6-billion-fund-to-draw-line-under-deepwater-horizon-oil-spill-liabilities/"
+    }
+   },
+   {
+    "ticker": "CVE",
+    "name": "Cenovus Energy",
+    "segment": "Integrated",
+    "note": "Closed its purchase of Athabasca Oil on December 3; Athabasca shares are due to be delisted from the TSX at the close on December 7.",
+    "source": {
+     "name": "BOE Report",
+     "url": "https://boereport.com/2026/12/03/boe-report-daily-wrap-cenovus-closes-athabasca-acquisition-capital-power-takeover-and-u-s-permitting-reform/"
+    }
+   }
+  ]
+ },
+ "lead": {
+  "kicker": "Regulation: permitting",
+  "chain": [
+   "midstream",
+   "upstream",
+   "market"
+  ],
+  "headline": "Trump signs a bipartisan permitting law that speeds gas pipeline and power line approvals",
+  "dek": "The law sets tighter federal review deadlines, a 150 day window for many court challenges and limits on revoking permits once issued.",
+  "body": [
+   "President Donald Trump signed the Bipartisan American Affordability and Jobs Act into law on Thursday, December 3, at a ceremony at the Interior Department, S&P Global reported. The Senate passed it 62 to 33 on November 19 and the House 249 to 176 on December 1, with 46 House Democrats joining most Republicans, Reuters said. The law covers natural gas pipelines, transmission lines, power plants, mines, renewable projects and data centers.",
+   "It sets a two year target for major environmental reviews, requires agencies to coordinate approvals and limits when a permit can be revoked or challenged in court, Reuters reported. In the Senate passed text, Vinson & Elkins wrote, interstate gas work in existing rights of way or already reviewed footprints is exempt from NEPA and historic preservation review, pipeline loops can run up to a quarter mile outside the right of way, and many projects get a 150 day deadline for lawsuits. States still decide water quality certificates under Clean Water Act Section 401, but denials now need clear and convincing evidence that no reasonable condition would work.",
+   "On power, the law widens FERC's backstop authority to site lines of 230 kV or more when states fail to act within a year, and requires large data centers to pay more of the grid upgrades they need, Reuters reported. Democratic House leaders and environmental and tribal groups opposed it, saying it weakens environmental review and protections for public lands and cultural sites. On December 3 the Senate passed a separate amendment revising the law's historic preservation changes, which S&P Global said still needs House action. Trump said the law will mean \"dramatically lower energy costs.\""
+  ],
+  "flow": {
+   "upstream": "Producers waiting on new gas takeaway could see pipe approved and built sooner.",
+   "midstream": "NEPA exemptions for work inside existing rights of way and a 150 day lawsuit window cut the time and risk of expansions and loops.",
+   "downstream": "Gas fired plants and data centers get coordinated reviews, and data centers carry more of their grid upgrade costs.",
+   "market": "Durable permits lower the chance a finished approval is undone by a later administration or a late court challenge."
+  },
+  "use": [
+   {
+    "who": "Pipeline developers",
+    "text": "Check which expansions fit inside existing rights of way or reviewed footprints; those may now skip NEPA review."
+   },
+   {
+    "who": "Producers",
+    "text": "New takeaway could clear sooner, which matters most for basins where gas output has outrun pipe."
+   },
+   {
+    "who": "Power and data centers",
+    "text": "Expect more FERC backstop siting for big lines and a larger share of grid upgrade costs billed to large loads."
+   },
+   {
+    "who": "Investors",
+    "text": "Litigation risk on approved projects falls, but agencies still have to write rules and the tribal amendment is unsettled."
+   }
+  ],
+  "sources": [
+   {
+    "name": "S&P Global",
+    "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/120326-trump-signs-bipartisan-permitting-reform-bill-into-law"
+   },
+   {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/03/trump-signs-energy-and-infrastructure-permitting-bill-into-law/"
+   },
+   {
+    "name": "Vinson & Elkins",
+    "url": "https://www.velaw.com/insights/closer-to-the-finish-line-what-changed-in-the-senate-passed-permitting-bill-and-what-it-means-for-energy-infrastructure/"
+   }
+  ]
+ },
+ "briefs": [
+  {
+   "id": "money",
+   "segment": "Cross-industry",
+   "setting": "Power and data centers",
+   "region": "Alberta, Canada",
+   "headline": "Apollo and CPP Investments agree to buy Capital Power for C$85 a share",
+   "text": "Apollo Funds and CPP Investments agreed on December 3 to buy Edmonton based Capital Power for C$85 a share in cash, a 23% premium to Wednesday's close, Reuters reported. The companies put equity value at about C$14 billion and enterprise value at about C$21 billion including debt. CPP Investments will invest about C$5 billion for roughly 35%, and OMERS and Temasek are investing alongside Apollo. Capital Power has pitched its Genesee gas station southwest of Edmonton as a data center site and will supply Meta's first Canadian data center until 2030. Closing is expected in the second half of 2027.",
+   "why": "Private capital is paying up for gas fired generation that can serve data centers, which supports long term gas demand in Alberta.",
+   "sources": [
+    {
+     "name": "Reuters via BOE Report",
+     "url": "https://boereport.com/2026/12/03/apollo-funds-cpp-investments-to-buy-capital-power-in-9-8-billion-deal/"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "segment": "Midstream",
+   "setting": "Shipping",
+   "region": "Strait of Hormuz and global",
+   "headline": "Iran says more tankers hit mines in Hormuz, but oil keeps falling",
+   "text": "Iran's Revolutionary Guard navy said three tankers trying to cross the Strait of Hormuz struck mines after Thursday night, causing fires and explosions, and that two others turned back, AP reported on December 4; the claims could not be independently verified. Oil fell anyway. Brent settled at $92.94 on Thursday, down 2.5%, and traded near $91 on Friday morning, heading for a weekly drop of almost 5%, Reuters reported. Gulf crude, condensate and product loadings stayed above 80% of prewar levels in November, according to Vortexa data cited by Reuters, while US output hit a record 14.09 million b/d.",
+   "why": "Traders are pricing a 2027 surplus ahead of the war risk, which leaves buyers in Asia and Europe paying insurance and freight costs even as benchmark prices drop.",
+   "sources": [
+    {
+     "name": "AP via News4JAX",
+     "url": "https://www.news4jax.com/news/world/2026/12/04/iran-says-3-tankers-have-struck-mines-in-strait-of-hormuz-and-other-mideast-news/"
+    },
+    {
+     "name": "Reuters via Business Recorder",
+     "url": "https://www.brecorder.com/news/40452064/oil-extends-decline-as-rising-us-inventories-offset-middle-east-disruptions"
+    },
+    {
+     "name": "The Nation (Thailand)",
+     "url": "https://www.nationthailand.com/news/world/40074244"
+    }
+   ]
+  },
+  {
+   "id": "bp",
+   "segment": "Upstream",
+   "setting": "Offshore",
+   "region": "Gulf of America",
+   "headline": "BP sets up a $6.1 billion trust for remaining Deepwater Horizon costs",
+   "text": "BP said on December 3 it will fund an irrevocable trust with $6.1 billion to cover its remaining obligations from the 2010 Deepwater Horizon spill, Reuters reported. About $5.1 billion will be invested in US Treasuries to pay future obligations. BP put the accounting value of the remaining obligations at $5.9 billion at the end of the third quarter and has been paying about $1 billion a year from cash flow. The company said the money comes from higher profits this year and that it wants a stronger balance sheet for when oil prices fall.",
+   "why": "Taking a $1 billion yearly drain off cash flow frees BP to spend on its upstream plans, including the Gulf of America.",
+   "sources": [
+    {
+     "name": "Reuters via BOE Report",
+     "url": "https://boereport.com/2026/12/03/bp-sets-up-6-billion-fund-to-draw-line-under-deepwater-horizon-oil-spill-liabilities/"
+    }
+   ]
+  },
+  {
+   "id": "cenovus",
+   "segment": "Upstream",
+   "setting": "Oil sands",
+   "region": "Alberta, Canada",
+   "headline": "Cenovus closes its Athabasca Oil purchase as the WCS discount widens",
+   "text": "Cenovus Energy completed its acquisition of Athabasca Oil on December 3, paying a total of $4.3 billion in cash, including shares it had already bought in the market, plus 31.7 million Cenovus shares, the companies said. Athabasca shares are expected to be delisted from the TSX at the close on December 7. The same day, Western Canada Select for January delivery at Hardisty settled $23 a barrel under WTI, from $22.80 a day earlier, Reuters reported, citing CalRock. Canadian export pipelines are full or nearly full, Reuters said.",
+   "why": "Consolidation adds oil sands barrels to a system with little spare export pipe, so heavy oil discounts stay sensitive to every new barrel.",
+   "sources": [
+    {
+     "name": "Cenovus via GlobeNewswire",
+     "url": "https://www.globenewswire.com/news-release/2026/12/03/3415068/0/en/cenovus-announces-closing-of-athabasca-oil-acquisition.html"
+    },
+    {
+     "name": "BOE Report",
+     "url": "https://boereport.com/2026/12/03/boe-report-daily-wrap-cenovus-closes-athabasca-acquisition-capital-power-takeover-and-u-s-permitting-reform/"
+    },
+    {
+     "name": "Reuters via BOE Report",
+     "url": "https://boereport.com/2026/12/03/discount-on-western-canada-select-oil-widens-2/"
+    }
+   ]
+  },
+  {
+   "id": "lng",
+   "segment": "Gas and LNG",
+   "setting": "Exports",
+   "region": "United States",
+   "headline": "US LNG plants ship 37 cargoes in the week to December 2",
+   "text": "US LNG plants sent out 37 cargoes in the week ending December 2, five fewer than the week before, according to EIA data reported by LNG Prime on December 4. NYMEX Henry Hub gas traded near $3.66 per MMBtu early Friday, about flat, on OilPrice.com. In Suriname, Petronas and Staatsolie took a final investment decision on November 26 on the $1.6 billion Sloanea gas project in Block 52, a 1.5 million tonne a year floating LNG plant targeting first output in mid 2030, Energy Capital & Power reported.",
+   "why": "Weekly cargo counts swing with weather and maintenance, while new floating LNG supply from South America adds to the competition US plants face after 2030.",
+   "sources": [
+    {
+     "name": "LNG Prime",
+     "url": "https://lngprime.com/americas/us-lng-exports-down-to-37-shipments/201026/"
+    },
+    {
+     "name": "Energy Capital & Power",
+     "url": "https://energycapitalandpower.africa-newsroom.com/press/guyana-suriname-unlock-141b-in-offshore-gas-investment-with-sloanea-longtail-final-investment-decision-fid?lang=en"
+    }
+   ]
+  }
+ ],
+ "docket": [
+  {
+   "agency": "US Congress and White House",
+   "action": "Bipartisan American Affordability and Jobs Act, federal permitting overhaul",
+   "date": "Signed Dec 3, 2026",
+   "status": "Law",
+   "means": "Tighter review deadlines, 150 day lawsuit window for many projects, NEPA exemptions for gas work in existing rights of way.",
+   "source": {
+    "name": "S&P Global",
+    "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/120326-trump-signs-bipartisan-permitting-reform-bill-into-law"
+   }
+  },
+  {
+   "agency": "US House",
+   "action": "Senate passed manager's amendment revising the permitting law's National Historic Preservation Act changes",
+   "date": "Senate passed Dec 3, 2026",
+   "status": "Awaiting House action",
+   "means": "Addresses tribal concerns; the law's historic preservation terms could change.",
+   "source": {
+    "name": "S&P Global",
+    "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/120326-trump-signs-bipartisan-permitting-reform-bill-into-law"
+   }
+  },
+  {
+   "agency": "Capital Power shareholders and regulators",
+   "action": "Apollo Funds and CPP Investments acquisition of Capital Power, C$85 a share",
+   "date": "Announced Dec 3, 2026",
+   "status": "Pending",
+   "means": "Expected to close in the second half of 2027.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/03/apollo-funds-cpp-investments-to-buy-capital-power-in-9-8-billion-deal/"
+   }
+  },
+  {
+   "agency": "TSX",
+   "action": "Delisting of Athabasca Oil after Cenovus closed its acquisition",
+   "date": "Dec 7, 2026",
+   "status": "Scheduled",
+   "means": "Deal closed Dec 3 for $4.3 billion cash plus 31.7 million Cenovus shares.",
+   "source": {
+    "name": "BOE Report",
+    "url": "https://boereport.com/2026/12/03/boe-report-daily-wrap-cenovus-closes-athabasca-acquisition-capital-power-takeover-and-u-s-permitting-reform/"
+   }
+  },
+  {
+   "agency": "ERCOT",
+   "action": "Batch Zero large load study for the Bryant Ranch data center grid link, up to 800 MW",
+   "date": "Connection as early as 2029",
+   "status": "Pending study",
+   "means": "The campus runs on its own 486 MW of gas generation until the grid link is approved.",
+   "source": {
+    "name": "World Oil",
+    "url": "https://worldoil.com/news/2026/12/2/diamondback-vistra-helix-to-power-west-texas-ai-data-center-with-permian-gas/"
+   }
+  },
+  {
+   "agency": "Kurdistan Regional Government",
+   "action": "Investigation of the Nov 8 drone strike on the Khor Mor gas field",
+   "date": "Reported Dec 3, 2026",
+   "status": "Pending; no restart date",
+   "means": "Operators want the inquiry and protective steps before restarting.",
+   "source": {
+    "name": "Bloomberg via Rigzone",
+    "url": "https://rigzone.com/news/restart_of_khor_mor_gas_field_uncertain_following_drone_strikes-03-dec-2026-185226-article"
+   }
+  },
+  {
+   "agency": "Petronas (Malaysia LNG PSC and SK408)",
+   "action": "Final investment decision on the Teja, Pepulut, Temu and Inai gas fields",
+   "date": "Dec 3, 2026",
+   "status": "FID taken",
+   "means": "First gas expected in 2029, about 320 MMcf/d at peak, for Bintulu LNG.",
+   "source": {
+    "name": "Bernama via DayakDaily",
+    "url": "https://dayakdaily.com/shell-invests-in-four-offshore-sarawak-gas-fields/"
+   }
+  },
+  {
+   "agency": "European Union",
+   "action": "Ban on Russian LNG under existing long term contracts",
+   "date": "From Jan 1, 2027",
+   "status": "Scheduled",
+   "means": "EU ports took about 81% of Yamal deliveries by volume this year; buyers must replace them.",
+   "source": {
+    "name": "Euronews",
+    "url": "https://euronews.com/2026/12/02/eus-russian-lng-bill-hits-10bn-as-import-ban-looms"
+   }
+  },
+  {
+   "agency": "Papua New Guinea government and partners",
+   "action": "Final investment decision on the $14.5 billion Papua LNG project",
+   "date": "Target Dec 15, 2026",
+   "status": "Fiscal Stability Agreement signed Nov 16; FID not yet announced",
+   "means": "Exxon Mobil is taking over as operator; TotalEnergies and Santos are partners.",
+   "source": {
+    "name": "Global Flow Control",
+    "url": "https://globalflowcontrol.com/newsroom/papua-lng-fiscal-agreement-december-2026-fid/"
+   }
+  },
+  {
+   "agency": "BLM California",
+   "action": "Oil and gas lease sale, 43 parcels on about 35,000 acres in Kern, Kings, San Luis Obispo and Fresno counties",
+   "date": "Dec 1, 2026",
+   "status": "Held Dec 1; results to be posted by BLM",
+   "means": "Parcels are in or near existing fields; protests are handled through the National NEPA Register.",
+   "source": {
+    "name": "blm.gov",
+    "url": "https://www.blm.gov/press-release/blm-announces-december-2026-sale-oil-and-gas-leases-california"
+   }
+  },
+  {
+   "agency": "FTC/DOJ (HSR) and Kinetik shareholders",
+   "action": "Targa Resources' $13.3 billion acquisition of Kinetik",
+   "date": "Announced Nov 30, 2026",
+   "status": "Pending",
+   "means": "Needs the HSR waiting period to end and a Kinetik vote; close expected in Q1 2027.",
+   "source": {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/company-news/targa-resources-to-acquire-kinetik-in-133b-cashstock-deal-93CH-5055353"
+   }
+  },
+  {
+   "agency": "NGX Regulation",
+   "action": "First day price limit suspended for the Dangote refinery listing",
+   "date": "Nov 30, 2026",
+   "status": "Effective; trading began Dec 1",
+   "means": "The 10% daily limit applies again from the second trading day.",
+   "source": {
+    "name": "Premium Times",
+    "url": "https://www.premiumtimesng.com/business/business-news/929219-ngx-suspends-first-day-ipo-price-movement-limit-as-dangote-refinery-lists-shares.html"
+   }
+  },
+  {
+   "agency": "OPEC+",
+   "action": "2027 production levels and capacity baselines",
+   "date": "Nov 29, 2026",
+   "status": "Deferred to June 6, 2027",
+   "means": "Capacity assessment endorsed as the reference; further consultant work due by end of March 2027.",
+   "source": {
+    "name": "Upstox",
+    "url": "https://upstox.com/news/business-news/latest-updates/opec-fails-to-agree-on-2027-output-levels-defers-decision-to-june/article-204138"
+   }
+  },
+  {
+   "agency": "Argentina government (RIGI)",
+   "action": "Final investment decision on the $50.75 billion Argentina LNG project",
+   "date": "Nov 30, 2026",
+   "status": "FID taken Nov 30",
+   "means": "Production targeted for 2030; YPF 36%, Eni and XRG 32% each.",
+   "source": {
+    "name": "elDiarioAR",
+    "url": "https://www.eldiarioar.com/economia/ypf-firma-inversion-final-us-50-750-millones-proyecto-argentina-lng-capitales-italianos-arabes_1_13704925.html"
+   }
+  },
+  {
+   "agency": "Railroad Commission of Texas",
+   "action": "Investigation of Atmos Energy's distribution integrity management program",
+   "date": "Reported Nov 25, 2026",
+   "status": "Under investigation; revised plans were due Dec 2",
+   "means": "Seven alleged violations and possible fines up to $2 million.",
+   "source": {
+    "name": "Texas Tribune",
+    "url": "https://www.texastribune.org/2026/11/25/texas-railroad-commission-investigates-atmos-energy/"
+   }
+  },
+  {
+   "agency": "US Treasury",
+   "action": "Sale of Lukoil International to a consortium led by Eldridge",
+   "date": "Agreed Nov 25, 2026",
+   "status": "Agreement reached; needs OFAC approval",
+   "means": "Share swap; proceeds held in a restricted account for five years or until sanctions lift. OFAC's authorization for talks on the Kazakh assets runs to Dec 19; the sale deadline is Feb 28.",
+   "source": {
+    "name": "Rigzone",
+    "url": "https://www.rigzone.com/news/eldridge_consortium_pens_deal_to_acquire_lukoil_international-26-nov-2026-185176-article/"
+   }
+  },
+  {
+   "agency": "Norway Ministry of Energy",
+   "action": "Approval of Vår Energi's purchase of ConocoPhillips Skandinavia and the Teesside operator",
+   "date": "Agreed Nov 23, 2026",
+   "status": "Pending approval",
+   "means": "Closing expected by the end of the first quarter of 2027.",
+   "source": {
+    "name": "ConocoPhillips release",
+    "url": "https://www.conocophillips.com/news-media/story/conocophillips-announces-agreement-to-sell-norway-business-and-teesside-asset-to-var-energi-2/"
+   }
+  },
+  {
+   "agency": "NUPRC (Nigeria)",
+   "action": "2026 licensing round, 40 blocks",
+   "date": "Registration until Jan 15, 2027",
+   "status": "Open",
+   "means": "Pre-bid conference in Lagos on December 16.",
+   "source": {
+    "name": "BusinessDay",
+    "url": "https://businessday.ng/energy/article/nuprc-opens-portal-for-2026-oil-bid-round-as-40-blocks-go-on-offer/"
+   }
+  },
+  {
+   "agency": "BOEM",
+   "action": "Next Gulf of America lease sale required under the One Big Beautiful Bill Act",
+   "date": "By Mar 15, 2027",
+   "status": "Required by statute",
+   "means": "The law calls for at least two Gulf sales a year through 2039, by March 15 and August 15.",
+   "source": {
+    "name": "boem.gov",
+    "url": "https://www.boem.gov/oil-gas-energy/leasing/proposed-nos-bbg-3"
+   }
+  },
+  {
+   "agency": "ITLOS",
+   "action": "Argentina's request to suspend the Sea Lion oil project off the Falklands",
+   "date": "Nov 28, 2026",
+   "status": "Rejected, 18 to 3",
+   "means": "Drilling can proceed toward early 2027; Argentina says it is not the final word.",
+   "source": {
+    "name": "International Business Times via Yahoo News",
+    "url": "https://www.yahoo.com/news/world/articles/argentina-loses-bid-stop-oil-185446057.html"
+   }
+  },
+  {
+   "agency": "FERC",
+   "action": "Blanket authorization program for LNG plants (RM26-2-001)",
+   "date": "Proposed Oct 15, 2026",
+   "status": "Comments due Dec 21",
+   "means": "60 or 90 day prior notice for in footprint growth and new trains, tanks or berths.",
+   "source": {
+    "name": "Beatty & Wozniak",
+    "url": "https://www.bwenergylaw.com/blog/2026/11/cos-face-uncertainty-over-parallel-updates-to-lng-rules/"
+   }
+  },
+  {
+   "agency": "PHMSA",
+   "action": "Revision of LNG safety rules, 49 CFR Part 193 (PHMSA-2019-0091)",
+   "date": "Proposed Oct 28, 2026",
+   "status": "Comments due Jan 4, 2027",
+   "means": "Adopts NFPA 59A (2026); siting provisions apply five years after publication.",
+   "source": {
+    "name": "Beatty & Wozniak",
+    "url": "https://www.bwenergylaw.com/blog/2026/11/cos-face-uncertainty-over-parallel-updates-to-lng-rules/"
+   }
+  },
+  {
+   "agency": "India DGH",
+   "action": "Revised terms for 18 deepwater and ultra deepwater blocks",
+   "date": "Issued Nov 26, 2026",
+   "status": "Bids due Dec 17",
+   "means": "Revenue share holiday in seven blocks and up to 50% drilling cost support.",
+   "source": {
+    "name": "Business Today",
+    "url": "https://businesstoday.in/latest/corporate/story/eight-deadline-extensions-150-million-per-well-why-india-is-sweetening-offshore-oil-exploration-deals-570150-2026-11-30"
+   }
+  }
+ ],
+ "basins": [
+  {
+   "name": "US Lower 48",
+   "setting": "Onshore unconventional",
+   "line": "Crude output a record 14.09 million b/d in the week to Nov 27.",
+   "source": {
+    "name": "The Nation (Thailand)",
+    "url": "https://www.nationthailand.com/news/world/40074244"
+   }
+  },
+  {
+   "name": "Strait of Hormuz",
+   "setting": "Shipping",
+   "line": "Iran claims three tankers hit mines; claims unverified.",
+   "source": {
+    "name": "AP via News4JAX",
+    "url": "https://www.news4jax.com/news/world/2026/12/04/iran-says-3-tankers-have-struck-mines-in-strait-of-hormuz-and-other-mideast-news/"
+   }
+  },
+  {
+   "name": "Western Canada",
+   "setting": "Oil sands",
+   "line": "WCS $23 under WTI on Dec 3; export pipes near full.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/03/discount-on-western-canada-select-oil-widens-2/"
+   }
+  },
+  {
+   "name": "Gulf of America",
+   "setting": "Offshore",
+   "line": "BP moves $6.1 billion into a Deepwater Horizon trust.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/03/bp-sets-up-6-billion-fund-to-draw-line-under-deepwater-horizon-oil-spill-liabilities/"
+   }
+  },
+  {
+   "name": "Alberta power",
+   "setting": "Gas to power",
+   "line": "Capital Power's Genesee site pitched for data centers.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/03/apollo-funds-cpp-investments-to-buy-capital-power-in-9-8-billion-deal/"
+   }
+  },
+  {
+   "name": "Suriname Block 52",
+   "setting": "Offshore gas",
+   "line": "Sloanea FLNG FID; 1.5 Mtpa from mid 2030.",
+   "source": {
+    "name": "Energy Capital & Power",
+    "url": "https://energycapitalandpower.africa-newsroom.com/press/guyana-suriname-unlock-141b-in-offshore-gas-investment-with-sloanea-longtail-final-investment-decision-fid?lang=en"
+   }
+  }
+ ],
+ "leader": {
+  "week_of": "Week of November 30, 2026",
+  "name": "Horacio Marín",
+  "role": "Chairman and chief executive, YPF",
+  "summary": "Marín signed the final investment decision on November 30 on Argentina LNG, a $50.75 billion export project YPF owns 36% of with Eni and XRG. YPF says the project is three times the size of its 2013 shale alliance with Chevron. He also leads the company's 4x4 Plan.",
+  "path": "A chemical engineer from the National University of La Plata, he earned a master's in petroleum engineering at the University of Texas at Austin in 1994 and attended Stanford's executive program in 2009. He spent about 35 years at Techint's Tecpetrol, working in reservoir engineering in Venezuela and rising to president of exploration and production in 2022, and led development of the Fortín de Piedra gas field in Vaca Muerta. President-elect Javier Milei named him to run YPF in November 2023.",
+  "why": "If Argentina LNG is built on schedule, Vaca Muerta gas reaches world markets from 2030, and YPF becomes an LNG seller competing for the same buyers as US Gulf Coast plants.",
+  "sources": [
+   {
+    "name": "YPF",
+    "url": "https://english.ypf.com/thecompany/horacio-daniel-marin.html"
+   },
+   {
+    "name": "S&P Global Commodity Insights",
+    "url": "https://spglobal.com/commodity-insights/en/news-research/latest-news/crude-oil/112423-argentina-president-elect-picks-horacio-marn-to-run-ypf-in-run-up-to-selling-state-shares"
+   },
+   {
+    "name": "Chequeado",
+    "url": "https://chequeado.com/personajes/quien-es-horacio-marin/"
+   },
+   {
+    "name": "UT Austin Petroleum and Geosystems Engineering",
+    "url": "https://www.pge.utexas.edu/?p=4301"
+   },
+   {
+    "name": "elDiarioAR",
+    "url": "https://www.eldiarioar.com/economia/ypf-firma-inversion-final-us-50-750-millones-proyecto-argentina-lng-capitales-italianos-arabes_1_13704925.html"
+   }
+  ]
+ },
+ "events": [
+  {
+   "when": "Feb 2 to 4, 2027",
+   "name": "SPE Hydraulic Fracturing Technology Conference",
+   "where": "The Woodlands, Texas",
+   "note": "Completions and frac technology",
+   "url": "https://www.spe-events.org/hydraulicfracturing/about-the-conference"
+  },
+  {
+   "when": "Feb 3 to 5, 2027",
+   "name": "NAPE Summit",
+   "where": "Houston",
+   "note": "The upstream deal floor",
+   "url": "https://napeexpo.com/summit/exhibit"
+  },
+  {
+   "when": "Feb 8 to 11, 2027",
+   "name": "Produced Water Society 37th Annual Conference",
+   "where": "Sugar Land, Texas",
+   "note": "Water handling, disposal, reuse and minerals",
+   "url": "https://producedwatersociety.com/"
+  },
+  {
+   "when": "Mar 8 to 12, 2027",
+   "name": "CERAWeek by S&P Global",
+   "where": "Houston",
+   "note": "Executive conference; dates as listed by the organizer",
+   "url": "https://baxtel.com/events/ceraweek-2027"
+  },
+  {
+   "when": "May 3 to 5, 2027",
+   "name": "OTC with URTeC",
+   "where": "NRG Park, Houston",
+   "note": "Offshore and unconventional technology, co-located",
+   "url": "https://otcnet.org/"
+  },
+  {
+   "when": "Jun 6, 2027",
+   "name": "43rd OPEC and non-OPEC Ministerial Meeting",
+   "where": "OPEC+ ministers",
+   "note": "Decision on 2027 production levels, or earlier",
+   "url": "https://upstox.com/news/business-news/latest-updates/opec-fails-to-agree-on-2027-output-levels-defers-decision-to-june/article-204138"
+  },
+  {
+   "when": "Aug 3 to 5, 2027",
+   "name": "PWS Permian Basin Conference",
+   "where": "Bush Convention Center, Midland",
+   "note": "Produced water in the Permian",
+   "url": "https://producedwatersociety.com/"
+  },
+  {
+   "when": "Sep 14 to 17, 2027",
+   "name": "Gastech",
+   "where": "George R. Brown Convention Center, Houston",
+   "note": "Gas, LNG and hydrogen",
+   "url": "https://chemxplore.com/events/2027-gastech"
+  }
+ ],
+ "social": {
+  "kicker": "Morning: the flow",
+  "headline": "Pipeline permits just got faster and harder to undo",
+  "points": [
+   "Signed into law on Dec 3",
+   "150 day window for lawsuits",
+   "Gas work in old rights of way"
+  ],
+  "watch": "Whether the House passes the tribal amendment.",
+  "caption": "Pipeline builders got the permitting law they have chased for four years. President Trump signed the Bipartisan American Affordability and Jobs Act on Thursday, after a 62 to 33 Senate vote and 249 to 176 in the House.\n\nGas work inside existing rights of way can skip NEPA review, many lawsuits must be filed within 150 days, and issued permits are harder to revoke. Critics say environmental and tribal protections lose ground.\n\nHow it reaches the wellhead: uticamidstream.com\n\n#Pipelines #NaturalGas #Permitting #Midstream #EnergyPolicy"
+ },
+ "social_slots": {
+  "midday": {
+   "kicker": "Midday: the money",
+   "headline": "Private capital buys a gas fleet built for data centers",
+   "points": [
+    "Apollo and CPP Investments",
+    "23% premium in cash",
+    "Close due in late 2027"
+   ],
+   "watch": "The Capital Power shareholder vote.",
+   "stat": {
+    "value": "C$85",
+    "label": "Cash per Capital Power share, a 23% premium"
+   },
+   "caption": "Edmonton's Capital Power is going private. Apollo Funds and CPP Investments will pay C$85 a share in cash, about C$21 billion including debt, for a generator that wants its gas plants to power data centers in Canada and the US.\n\nuticamidstream.com\n\n#CapitalPower #DataCenters #NaturalGas #Alberta #PrivateEquity"
+  },
+  "evening": {
+   "kicker": "Evening: the world",
+   "headline": "Mines in Hormuz, and oil still falls",
+   "points": [
+    "Iran claims three tankers hit",
+    "Brent near $91 on Friday",
+    "Gulf loadings above 80%"
+   ],
+   "watch": "Whether any shipping authority confirms the hits.",
+   "caption": "Why is oil falling while Iran says tankers are hitting mines in the Strait of Hormuz? Its Revolutionary Guard claimed three more strikes overnight, which no one has verified. Brent still slid toward $91, set for a weekly drop of almost 5%.\n\nGulf loadings held above 80% of prewar levels in November, and US output keeps setting records. Traders are looking past the war to a 2027 surplus.\n\nWatch next week's EIA report on December 9.\n\nPrices and the full read: uticamidstream.com\n\n#OilPrices #Hormuz #Brent #Shipping #Iran"
+  }
+ }
+}
