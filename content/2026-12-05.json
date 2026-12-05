@@ -1,0 +1,843 @@
+{
+ "date": "2026-12-05",
+ "date_long": "December 5, 2026",
+ "edition": 18,
+ "prices": {
+  "asof": "Quotes as shown on OilPrice.com's price charts page in a copy retrieved at 17:38 Central on Friday, December 4, 2026, after the US session. Markets are closed for the weekend, so these are the last quotes of the week. The page gives delay labels but no clock times. Changes are against Thursday's settlement, when WTI closed at $84.36 and Brent at $92.94. WTI Midland carried a four hour delay, Murban was last updated December 4 and the OPEC basket has a one day delay.",
+  "rows": [
+   {
+    "group": "Crude",
+    "name": "WTI (NYMEX)",
+    "value": "83.15",
+    "unit": "$/bbl",
+    "change": "-1.21",
+    "pct": "-1.43%",
+    "note": "January contract; Friday, 1 hour delay label",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "Brent (ICE)",
+    "value": "90.86",
+    "unit": "$/bbl",
+    "change": "-2.08",
+    "pct": "-2.24%",
+    "note": "February contract; Friday, 36 minute delay label",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "WTI Midland",
+    "value": "84.50",
+    "unit": "$/bbl",
+    "change": "-1.08",
+    "pct": "-1.26%",
+    "note": "4 hour delay label",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "Murban",
+    "value": "86.61",
+    "unit": "$/bbl",
+    "change": "-3.31",
+    "pct": "-3.68%",
+    "note": "Platts; last updated December 4",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "OPEC basket",
+    "value": "85.79",
+    "unit": "$/bbl",
+    "change": "-1.38",
+    "pct": "-1.58%",
+    "note": "Stale: one day delay",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Gas",
+    "name": "Henry Hub (NYMEX)",
+    "value": "3.584",
+    "unit": "$/MMBtu",
+    "change": "-0.075",
+    "pct": "-2.05%",
+    "note": "Friday, 1 hour delay label",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Products",
+    "name": "RBOB gasoline (NYMEX)",
+    "value": "2.464",
+    "unit": "$/gal",
+    "change": "-0.048",
+    "pct": "-1.93%",
+    "note": "Friday, 1 hour delay label",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Products",
+    "name": "ULSD heating oil (NYMEX)",
+    "value": "3.460",
+    "unit": "$/gal",
+    "change": "-0.130",
+    "pct": "-3.62%",
+    "note": "Friday, 1 hour delay label",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   }
+  ],
+  "spreads": [
+   {
+    "name": "Brent over WTI",
+    "value": "$7.71/bbl",
+    "note": "Calculated from the two crude quotes above."
+   },
+   {
+    "name": "Diesel over gasoline",
+    "value": "$41.83/bbl",
+    "note": "ULSD less RBOB, times 42 gallons. Calculated."
+   },
+   {
+    "name": "NYMEX 3-2-1 crack",
+    "value": "$34.28/bbl",
+    "note": "Two barrels of gasoline plus one of diesel, less three of WTI, per barrel. Calculated from the quotes above."
+   }
+  ]
+ },
+ "markets": {
+  "asof": "Close, Friday, December 4, 2026, the last US session before this edition.",
+  "indexes": [
+   {
+    "name": "S&P 500",
+    "value": "7,297.07",
+    "change": "-108.91",
+    "pct": "-1.5%"
+   },
+   {
+    "name": "Dow Jones Industrial Average",
+    "value": "50,760.79",
+    "change": "-396.08",
+    "pct": "-0.8%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "value": "24,186.78",
+    "change": "-586.24",
+    "pct": "-2.4%"
+   },
+   {
+    "name": "Russell 2000",
+    "value": "2,772.90",
+    "change": "-5.79",
+    "pct": "-0.2%"
+   }
+  ],
+  "index_source": {
+   "name": "AP via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-211829885.html"
+  },
+  "read": "A selloff in AI stocks erased the week's gains on Friday, with Nvidia the biggest drag, AP said; bond yields eased after a weak jobs report and oil fell. The Labor Department said payrolls fell by 6,000 in November, Eurasia Business News reported. WTI ended near $83.15 and Brent near $90.86 on OilPrice.com, after Thursday's drop on a fourth weekly US crude build. The US rig count held at 607 for a second week, Baker Hughes said.",
+  "read_source": {
+   "name": "Eurasia Business News",
+   "url": "https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-4-2026-openai-slowdown-hits-tech-as-jobs-report-lowers-yields/"
+  },
+  "stocks": [
+   {
+    "ticker": "ET",
+    "name": "Energy Transfer",
+    "segment": "Midstream",
+    "note": "Asked FERC on December 3 to approve its 17.8 mile Green Chile gas lateral to Oracle's Project Jupiter campus quickly, targeting service on February 1.",
+    "source": {
+     "name": "Transport Topics (Bloomberg)",
+     "url": "https://www.ttnews.com/articles/energy-transfer-seeks-approval"
+    }
+   },
+   {
+    "ticker": "BTE",
+    "name": "Baytex Energy",
+    "segment": "Upstream",
+    "note": "Selling non-core Viking assets to Saturn for C$253 million cash and adding C$125 million to 2027 buybacks.",
+    "source": {
+     "name": "BOE Report",
+     "url": "https://boereport.com/2026/12/04/baytex-energy-selling-non-core-viking-assets-for-253-million/"
+    }
+   },
+   {
+    "ticker": "EQNR",
+    "name": "Equinor",
+    "segment": "Integrated",
+    "note": "Signed a deal for Petronas to take 30% of the Bay du Nord project off Newfoundland; Equinor keeps 40% and operatorship.",
+    "source": {
+     "name": "Reuters via BOE Report",
+     "url": "https://boereport.com/2026/12/04/petronas-takes-30-stake-in-canadas-bay-du-nord-oil-project-equinor-says/amp/"
+    }
+   },
+   {
+    "ticker": "ALA",
+    "name": "AltaGas",
+    "segment": "Midstream",
+    "note": "Its Ridley Island propane terminal is running at 30,000 to 40,000 b/d, against a normal 85,000, during a port strike, the CEO said.",
+    "source": {
+     "name": "Canadian Press via BOE Report",
+     "url": "https://boereport.com/2026/12/04/effects-of-strike-at-prince-rupert-port-rippling-across-energy-sector-ceos/"
+    }
+   }
+  ]
+ },
+ "lead": {
+  "kicker": "Midstream: data center gas",
+  "chain": [
+   "midstream",
+   "downstream",
+   "market"
+  ],
+  "headline": "Energy Transfer presses FERC to clear an 18 mile gas line for Oracle's New Mexico AI campus",
+  "dek": "The Green Chile lateral would carry up to 400 MMcf/d to Project Jupiter. Energy Transfer says it holds every state and local approval and only the federal certificate is missing.",
+  "body": [
+   "Energy Transfer asked the Federal Energy Regulatory Commission in a December 3 letter to approve its Green Chile Project quickly, saying \"time is of the essence,\" Bloomberg reported via Transport Topics. The 17.8 mile lateral off the Transwestern system in Doña Ana County, New Mexico, would carry up to 400 million cubic feet of gas a day to power Oracle's Project Jupiter campus, which is being built to serve OpenAI. The company now expects service on February 1, 2027, months later than first planned.",
+   "Energy Transfer says it has all state and local approvals and that the Bureau of Land Management is ready to issue its right of way grant once FERC acts, the Daily Caller reported from the filing. FERC staff published an environmental assessment on September 4 that found effects would not be significant. New Mexico's land commissioner blocked a crossing of state trust land in March and refused to reconsider in July, forcing a new route, and the state attorney general told FERC in October the assessment was inadequate and asked for a full environmental impact statement.",
+   "Attorneys general from 12 states, led by West Virginia, urged FERC in October to authorize the line. The campus is valued at $165 billion, according to Bloomberg, and plans up to 2.45 GW of Bloom Energy fuel cells that also run on gas, The Inference reported. The permitting law signed this week does not directly speed this case, the Daily Caller noted, because the project already went through an environmental assessment."
+  ],
+  "flow": {
+   "upstream": "Gas moving on the Transwestern system gains a new outlet of up to 400 MMcf/d once the lateral runs.",
+   "midstream": "A short lateral with every state permit in hand still waits on one federal certificate, showing where data center gas projects get stuck.",
+   "downstream": "Oracle's 2.5 GW campus depends on gas fired fuel cells; delay pushes it toward trucked gas or grid backup.",
+   "market": "Investors in data center gas deals now price permitting time on short laterals, not just long haul pipe."
+  },
+  "use": [
+   {
+    "who": "Pipeline developers",
+    "text": "A clean environmental assessment is not the finish line; state land access and federal timing can still slip a start date."
+   },
+   {
+    "who": "Producers",
+    "text": "Data center laterals add steady in-basin demand on systems such as Transwestern, but the volumes arrive on the customer's schedule."
+   },
+   {
+    "who": "Power and data centers",
+    "text": "Plan a backup fuel or grid path while waiting on federal gas approvals, as Oracle has done."
+   },
+   {
+    "who": "Regulators and states",
+    "text": "New Mexico's push for a full impact statement is the test of how far FERC will go to speed single customer laterals."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Transport Topics (Bloomberg)",
+    "url": "https://www.ttnews.com/articles/energy-transfer-seeks-approval"
+   },
+   {
+    "name": "Daily Caller",
+    "url": "https://dailycaller.com/2026/12/04/oracle-project-jupiter-green-chile-pipeline-energy-transfer-ferc-approval/"
+   },
+   {
+    "name": "Transport Topics",
+    "url": "https://www.ttnews.com/articles/12-states-oracle-gas-pipeline"
+   },
+   {
+    "name": "The Inference",
+    "url": "https://theinference.org/article/energy-transfer-tells-ferc-a-17-8-mile-gas-pipeline-is-the-last-gate-on-oracle-s-165-billion-ai-campus"
+   }
+  ]
+ },
+ "briefs": [
+  {
+   "id": "money",
+   "segment": "Upstream",
+   "setting": "Onshore",
+   "region": "Western Canada",
+   "headline": "Saturn buys Baytex's Viking light oil assets for C$253 million",
+   "text": "Saturn Oil & Gas agreed on December 4 to buy Baytex Energy's non-core Viking assets for C$253 million in cash, BOE Report said. The assets produce about 9,600 boe/d, 85% oil and liquids, a price of roughly C$26,400 per flowing barrel, and averaged 9,577 boe/d in the third quarter, according to the Canadian Press. Saturn expects to close around December 18 with its earlier Corex purchase and guides to 60,000 to 62,000 boe/d in 2027 on C$540 million to C$580 million of development capital. Baytex will add C$125 million to 2027 buybacks and raised its fourth quarter guidance to about 73,000 boe/d.",
+   "why": "Mid sized Canadian producers keep trading shallow light oil acreage, with buyers paying for flowing barrels and sellers returning the cash to shareholders.",
+   "sources": [
+    {
+     "name": "BOE Report",
+     "url": "https://boereport.com/2026/12/04/boe-report-daily-wrap-saturns-253-million-viking-acquisition-bps-oil-sands-exit-and-major-canadian-lng-developments/"
+    },
+    {
+     "name": "Canadian Press via BOE Report",
+     "url": "https://boereport.com/2026/12/04/baytex-energy-selling-non-core-viking-assets-for-253-million/"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "segment": "Midstream",
+   "setting": "Shipping",
+   "region": "Gulf of Oman and Saudi Arabia",
+   "headline": "Tankers hit off Fujairah two days running as Houthi missiles target Riyadh",
+   "text": "An unknown projectile struck a tanker about 18 nautical miles east of Fujairah early on December 5, starting a fire that was put out with all crew safe, UKMTO said, Gulf News reported. India said the Indian flagged crude tanker Desh Viraat, with 33 Indian crew, was targeted at Fujairah anchorage; nobody was hurt, Siasat reported. A day earlier a projectile caused an engine room fire on a tanker 9 nautical miles east of Fujairah, according to UKMTO. Saudi air defenses intercepted a Houthi ballistic missile aimed at Riyadh early Saturday, the third night in a row, and US Central Command said it rescued an F-16 pilot who ejected near Oman on December 4.",
+   "why": "Attacks are now reaching the anchorages outside Hormuz that Gulf exporters use as a bypass, which keeps freight and insurance costs high even as crude prices fall.",
+   "sources": [
+    {
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/gulf/saudi/middle-east-war-riyadh-targeted-for-third-straight-night-us-fighter-jet-crashes-near-iran-1.500771926"
+    },
+    {
+     "name": "Siasat Daily",
+     "url": "https://www.siasat.com/indian-tanker-targeted-off-uaes-fujairah-all-33-crew-safe-3593841/"
+    }
+   ]
+  },
+  {
+   "id": "baydunord",
+   "segment": "Upstream",
+   "setting": "Offshore",
+   "region": "Newfoundland and Labrador, Canada",
+   "headline": "Petronas takes 30% of Equinor's Bay du Nord oil project off Newfoundland",
+   "text": "Equinor said on December 4 it signed an agreement for Malaysia's Petronas to acquire a 30% interest in Bay du Nord, Reuters reported. Equinor keeps 40% and stays operator, and Shell took a 30% non-operating stake in October. The project sits in the Flemish Pass basin about 500 km offshore, and the partners are targeting a final investment decision in early 2027. No price was disclosed.",
+   "why": "With all three partner slots filled, the remaining step before a 2027 decision is the investment call itself.",
+   "sources": [
+    {
+     "name": "Reuters via BOE Report",
+     "url": "https://boereport.com/2026/12/04/petronas-takes-30-stake-in-canadas-bay-du-nord-oil-project-equinor-says/amp/"
+    }
+   ]
+  },
+  {
+   "id": "propane",
+   "segment": "Midstream",
+   "setting": "Exports",
+   "region": "British Columbia, Canada",
+   "headline": "Prince Rupert port strike cuts AltaGas propane exports by more than half",
+   "text": "About 100 longshore workers at Trigon Pacific Terminals in Prince Rupert have been off the job since early October, and AltaGas's Ridley Island propane terminal has run at 30,000 to 40,000 b/d for about a month against a normal 85,000 b/d, chief executive Vern Yu said, the Canadian Press reported on December 4. Yu put lost trade at about C$300 million and said storage is filling and local propane prices have fallen. Keyera's chief executive said returning railcars to their normal cycle could take 30 to 60 days after a deal, and Alberta fractionators could curtail if storage runs out.",
+   "why": "Western Canadian NGL producers depend on Pacific export routes to Asia, so a long stoppage backs up liquids into Alberta plants and pricing.",
+   "sources": [
+    {
+     "name": "Canadian Press via BOE Report",
+     "url": "https://boereport.com/2026/12/04/effects-of-strike-at-prince-rupert-port-rippling-across-energy-sector-ceos/"
+    }
+   ]
+  },
+  {
+   "id": "russia",
+   "segment": "Downstream",
+   "setting": "Refining",
+   "region": "Russia",
+   "headline": "Ukraine says Russia shut nearly 20,000 oil wells this year as refinery runs slump",
+   "text": "Ukrainian Foreign Minister Andrii Sybiha said at a Paris conference on December 4 that Russian companies shut nearly 20,000 oil wells from January through November, about 12% of the January count, after strikes on refineries and tankers, Kyiv Post reported. Kpler estimates reported by Bloomberg put Russian refinery runs at about 3.2 million b/d in November, from 4.2 million in October, the lowest since the late 1990s. Russia has extended its jet fuel export ban into 2027. Sybiha said sanctioned tankers carried 58% of Russian crude shipments in October.",
+   "why": "Lower Russian product exports keep diesel markets in Europe and elsewhere tighter, which can support margins for US Gulf Coast refiners.",
+   "sources": [
+    {
+     "name": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/92091"
+    }
+   ]
+  },
+  {
+   "id": "alaska",
+   "segment": "Gas and LNG",
+   "setting": "Imports",
+   "region": "Alaska, United States",
+   "headline": "Chugach Electric signs for LNG imports through Harvest's Kenai terminal",
+   "text": "Harvest Midstream and Chugach Electric Association signed a terminal services agreement for LNG import and regasification at Harvest's Kenai LNG facility in Nikiski, Must Read Alaska reported on December 4. The primary term is ten years with an option to extend, and first gas is expected in early 2029. Harvest bought the former export plant in November 2025 and also owns 49% of the Trans Alaska Pipeline System. Separately, Baker Hughes counted 607 US rigs for a second week, with 470 oil and 127 gas rigs.",
+   "why": "Southcentral Alaska is lining up imported LNG for new supply, a rare US market where a former export terminal is being used to bring gas in.",
+   "sources": [
+    {
+     "name": "Must Read Alaska",
+     "url": "https://mustreadalaska.com/new-agreement-between-harvest-midstream-and-chugach-electric-to-advance-lng-import-at-kenai-facility/"
+    },
+    {
+     "name": "BOE Report",
+     "url": "https://boereport.com/2026/12/04/us-energy-firms-leave-total-rig-count-unchanged-for-second-week-says-baker-hughes/"
+    }
+   ]
+  }
+ ],
+ "docket": [
+  {
+   "agency": "FERC",
+   "action": "Certificate for Energy Transfer's 17.8 mile Green Chile lateral to Oracle's Project Jupiter",
+   "date": "Expedited approval requested Dec 3, 2026",
+   "status": "Pending; EA issued Sep 4",
+   "means": "Up to 400 MMcf/d; target service Feb 1, 2027. New Mexico's attorney general seeks a full EIS.",
+   "source": {
+    "name": "Transport Topics (Bloomberg)",
+    "url": "https://www.ttnews.com/articles/energy-transfer-seeks-approval"
+   }
+  },
+  {
+   "agency": "Saturn Oil & Gas and Baytex Energy",
+   "action": "Sale of Baytex's Viking assets to Saturn for C$253 million",
+   "date": "Announced Dec 4, 2026",
+   "status": "Pending; close expected around Dec 18",
+   "means": "About 9,600 boe/d changes hands; Baytex adds C$125 million to 2027 buybacks.",
+   "source": {
+    "name": "BOE Report",
+    "url": "https://boereport.com/2026/12/04/boe-report-daily-wrap-saturns-253-million-viking-acquisition-bps-oil-sands-exit-and-major-canadian-lng-developments/"
+   }
+  },
+  {
+   "agency": "Equinor, Shell and Petronas",
+   "action": "Petronas acquisition of 30% of Bay du Nord",
+   "date": "Signed Dec 4, 2026",
+   "status": "Agreement signed; FID targeted early 2027",
+   "means": "Equinor keeps 40% as operator; Shell holds 30%.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/04/petronas-takes-30-stake-in-canadas-bay-du-nord-oil-project-equinor-says/amp/"
+   }
+  },
+  {
+   "agency": "Tidewater Midstream shareholders",
+   "action": "Share issuance to buy the rest of Tidewater Renewables, 0.88 shares each",
+   "date": "Meeting Dec 14, 2026",
+   "status": "Proxy advisers recommend approval",
+   "means": "Consolidates the renewable diesel unit into the midstream parent.",
+   "source": {
+    "name": "BOE Report",
+    "url": "https://boereport.com/2026/12/04/boe-report-daily-wrap-saturns-253-million-viking-acquisition-bps-oil-sands-exit-and-major-canadian-lng-developments/"
+   }
+  },
+  {
+   "agency": "US Congress and White House",
+   "action": "Bipartisan American Affordability and Jobs Act, federal permitting overhaul",
+   "date": "Signed Dec 3, 2026",
+   "status": "Law",
+   "means": "Tighter review deadlines, 150 day lawsuit window for many projects, NEPA exemptions for gas work in existing rights of way.",
+   "source": {
+    "name": "S&P Global",
+    "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/120326-trump-signs-bipartisan-permitting-reform-bill-into-law"
+   }
+  },
+  {
+   "agency": "US House",
+   "action": "Senate passed manager's amendment revising the permitting law's National Historic Preservation Act changes",
+   "date": "Senate passed Dec 3, 2026",
+   "status": "Awaiting House action",
+   "means": "Addresses tribal concerns; the law's historic preservation terms could change.",
+   "source": {
+    "name": "S&P Global",
+    "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/120326-trump-signs-bipartisan-permitting-reform-bill-into-law"
+   }
+  },
+  {
+   "agency": "Capital Power shareholders and regulators",
+   "action": "Apollo Funds and CPP Investments acquisition of Capital Power, C$85 a share",
+   "date": "Announced Dec 3, 2026",
+   "status": "Pending",
+   "means": "Expected to close in the second half of 2027.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/03/apollo-funds-cpp-investments-to-buy-capital-power-in-9-8-billion-deal/"
+   }
+  },
+  {
+   "agency": "TSX",
+   "action": "Delisting of Athabasca Oil after Cenovus closed its acquisition",
+   "date": "Dec 7, 2026",
+   "status": "Scheduled",
+   "means": "Deal closed Dec 3 for $4.3 billion cash plus 31.7 million Cenovus shares.",
+   "source": {
+    "name": "BOE Report",
+    "url": "https://boereport.com/2026/12/03/boe-report-daily-wrap-cenovus-closes-athabasca-acquisition-capital-power-takeover-and-u-s-permitting-reform/"
+   }
+  },
+  {
+   "agency": "ERCOT",
+   "action": "Batch Zero large load study for the Bryant Ranch data center grid link, up to 800 MW",
+   "date": "Connection as early as 2029",
+   "status": "Pending study",
+   "means": "The campus runs on its own 486 MW of gas generation until the grid link is approved.",
+   "source": {
+    "name": "World Oil",
+    "url": "https://worldoil.com/news/2026/12/2/diamondback-vistra-helix-to-power-west-texas-ai-data-center-with-permian-gas/"
+   }
+  },
+  {
+   "agency": "Kurdistan Regional Government",
+   "action": "Investigation of the Nov 8 drone strike on the Khor Mor gas field",
+   "date": "Reported Dec 3, 2026",
+   "status": "Pending; no restart date",
+   "means": "Operators want the inquiry and protective steps before restarting.",
+   "source": {
+    "name": "Bloomberg via Rigzone",
+    "url": "https://rigzone.com/news/restart_of_khor_mor_gas_field_uncertain_following_drone_strikes-03-dec-2026-185226-article"
+   }
+  },
+  {
+   "agency": "Petronas (Malaysia LNG PSC and SK408)",
+   "action": "Final investment decision on the Teja, Pepulut, Temu and Inai gas fields",
+   "date": "Dec 3, 2026",
+   "status": "FID taken",
+   "means": "First gas expected in 2029, about 320 MMcf/d at peak, for Bintulu LNG.",
+   "source": {
+    "name": "Bernama via DayakDaily",
+    "url": "https://dayakdaily.com/shell-invests-in-four-offshore-sarawak-gas-fields/"
+   }
+  },
+  {
+   "agency": "European Union",
+   "action": "Ban on Russian LNG under existing long term contracts",
+   "date": "From Jan 1, 2027",
+   "status": "Scheduled",
+   "means": "EU ports took about 81% of Yamal deliveries by volume this year; buyers must replace them.",
+   "source": {
+    "name": "Euronews",
+    "url": "https://euronews.com/2026/12/02/eus-russian-lng-bill-hits-10bn-as-import-ban-looms"
+   }
+  },
+  {
+   "agency": "Papua New Guinea government and partners",
+   "action": "Final investment decision on the $14.5 billion Papua LNG project",
+   "date": "Target Dec 15, 2026",
+   "status": "Fiscal Stability Agreement signed Nov 16; FID not yet announced",
+   "means": "Exxon Mobil is taking over as operator; TotalEnergies and Santos are partners.",
+   "source": {
+    "name": "Global Flow Control",
+    "url": "https://globalflowcontrol.com/newsroom/papua-lng-fiscal-agreement-december-2026-fid/"
+   }
+  },
+  {
+   "agency": "BLM California",
+   "action": "Oil and gas lease sale, 43 parcels on about 35,000 acres in Kern, Kings, San Luis Obispo and Fresno counties",
+   "date": "Dec 1, 2026",
+   "status": "Held Dec 1; results to be posted by BLM",
+   "means": "Parcels are in or near existing fields; protests are handled through the National NEPA Register.",
+   "source": {
+    "name": "blm.gov",
+    "url": "https://www.blm.gov/press-release/blm-announces-december-2026-sale-oil-and-gas-leases-california"
+   }
+  },
+  {
+   "agency": "FTC/DOJ (HSR) and Kinetik shareholders",
+   "action": "Targa Resources' $13.3 billion acquisition of Kinetik",
+   "date": "Announced Nov 30, 2026",
+   "status": "Pending",
+   "means": "Needs the HSR waiting period to end and a Kinetik vote; close expected in Q1 2027.",
+   "source": {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/company-news/targa-resources-to-acquire-kinetik-in-133b-cashstock-deal-93CH-5055353"
+   }
+  },
+  {
+   "agency": "NGX Regulation",
+   "action": "First day price limit suspended for the Dangote refinery listing",
+   "date": "Nov 30, 2026",
+   "status": "Effective; trading began Dec 1",
+   "means": "The 10% daily limit applies again from the second trading day.",
+   "source": {
+    "name": "Premium Times",
+    "url": "https://www.premiumtimesng.com/business/business-news/929219-ngx-suspends-first-day-ipo-price-movement-limit-as-dangote-refinery-lists-shares.html"
+   }
+  },
+  {
+   "agency": "OPEC+",
+   "action": "2027 production levels and capacity baselines",
+   "date": "Nov 29, 2026",
+   "status": "Deferred to June 6, 2027",
+   "means": "Capacity assessment endorsed as the reference; further consultant work due by end of March 2027.",
+   "source": {
+    "name": "Upstox",
+    "url": "https://upstox.com/news/business-news/latest-updates/opec-fails-to-agree-on-2027-output-levels-defers-decision-to-june/article-204138"
+   }
+  },
+  {
+   "agency": "Argentina government (RIGI)",
+   "action": "Final investment decision on the $50.75 billion Argentina LNG project",
+   "date": "Nov 30, 2026",
+   "status": "FID taken Nov 30",
+   "means": "Production targeted for 2030; YPF 36%, Eni and XRG 32% each.",
+   "source": {
+    "name": "elDiarioAR",
+    "url": "https://www.eldiarioar.com/economia/ypf-firma-inversion-final-us-50-750-millones-proyecto-argentina-lng-capitales-italianos-arabes_1_13704925.html"
+   }
+  },
+  {
+   "agency": "Railroad Commission of Texas",
+   "action": "Investigation of Atmos Energy's distribution integrity management program",
+   "date": "Reported Nov 25, 2026",
+   "status": "Under investigation; revised plans were due Dec 2",
+   "means": "Seven alleged violations and possible fines up to $2 million.",
+   "source": {
+    "name": "Texas Tribune",
+    "url": "https://www.texastribune.org/2026/11/25/texas-railroad-commission-investigates-atmos-energy/"
+   }
+  },
+  {
+   "agency": "US Treasury",
+   "action": "Sale of Lukoil International to a consortium led by Eldridge",
+   "date": "Agreed Nov 25, 2026",
+   "status": "Agreement reached; needs OFAC approval",
+   "means": "Share swap; proceeds held in a restricted account for five years or until sanctions lift. OFAC's authorization for talks on the Kazakh assets runs to Dec 19; the sale deadline is Feb 28.",
+   "source": {
+    "name": "Rigzone",
+    "url": "https://www.rigzone.com/news/eldridge_consortium_pens_deal_to_acquire_lukoil_international-26-nov-2026-185176-article/"
+   }
+  },
+  {
+   "agency": "Norway Ministry of Energy",
+   "action": "Approval of Vår Energi's purchase of ConocoPhillips Skandinavia and the Teesside operator",
+   "date": "Agreed Nov 23, 2026",
+   "status": "Pending approval",
+   "means": "Closing expected by the end of the first quarter of 2027.",
+   "source": {
+    "name": "ConocoPhillips release",
+    "url": "https://www.conocophillips.com/news-media/story/conocophillips-announces-agreement-to-sell-norway-business-and-teesside-asset-to-var-energi-2/"
+   }
+  },
+  {
+   "agency": "NUPRC (Nigeria)",
+   "action": "2026 licensing round, 40 blocks",
+   "date": "Registration until Jan 15, 2027",
+   "status": "Open",
+   "means": "Pre-bid conference in Lagos on December 16.",
+   "source": {
+    "name": "BusinessDay",
+    "url": "https://businessday.ng/energy/article/nuprc-opens-portal-for-2026-oil-bid-round-as-40-blocks-go-on-offer/"
+   }
+  },
+  {
+   "agency": "BOEM",
+   "action": "Next Gulf of America lease sale required under the One Big Beautiful Bill Act",
+   "date": "By Mar 15, 2027",
+   "status": "Required by statute",
+   "means": "The law calls for at least two Gulf sales a year through 2039, by March 15 and August 15.",
+   "source": {
+    "name": "boem.gov",
+    "url": "https://www.boem.gov/oil-gas-energy/leasing/proposed-nos-bbg-3"
+   }
+  },
+  {
+   "agency": "FERC",
+   "action": "Blanket authorization program for LNG plants (RM26-2-001)",
+   "date": "Proposed Oct 15, 2026",
+   "status": "Comments due Dec 21",
+   "means": "60 or 90 day prior notice for in footprint growth and new trains, tanks or berths.",
+   "source": {
+    "name": "Beatty & Wozniak",
+    "url": "https://www.bwenergylaw.com/blog/2026/11/cos-face-uncertainty-over-parallel-updates-to-lng-rules/"
+   }
+  },
+  {
+   "agency": "PHMSA",
+   "action": "Revision of LNG safety rules, 49 CFR Part 193 (PHMSA-2019-0091)",
+   "date": "Proposed Oct 28, 2026",
+   "status": "Comments due Jan 4, 2027",
+   "means": "Adopts NFPA 59A (2026); siting provisions apply five years after publication.",
+   "source": {
+    "name": "Beatty & Wozniak",
+    "url": "https://www.bwenergylaw.com/blog/2026/11/cos-face-uncertainty-over-parallel-updates-to-lng-rules/"
+   }
+  },
+  {
+   "agency": "India DGH",
+   "action": "Revised terms for 18 deepwater and ultra deepwater blocks",
+   "date": "Issued Nov 26, 2026",
+   "status": "Bids due Dec 17",
+   "means": "Revenue share holiday in seven blocks and up to 50% drilling cost support.",
+   "source": {
+    "name": "Business Today",
+    "url": "https://businesstoday.in/latest/corporate/story/eight-deadline-extensions-150-million-per-well-why-india-is-sweetening-offshore-oil-exploration-deals-570150-2026-11-30"
+   }
+  }
+ ],
+ "basins": [
+  {
+   "name": "US Lower 48",
+   "setting": "Onshore",
+   "line": "607 rigs for a second week: 470 oil, 127 gas.",
+   "source": {
+    "name": "BOE Report",
+    "url": "https://boereport.com/2026/12/04/us-energy-firms-leave-total-rig-count-unchanged-for-second-week-says-baker-hughes/"
+   }
+  },
+  {
+   "name": "Southern New Mexico",
+   "setting": "Gas to power",
+   "line": "Green Chile lateral, up to 400 MMcf/d, awaits FERC.",
+   "source": {
+    "name": "Transport Topics (Bloomberg)",
+    "url": "https://www.ttnews.com/articles/energy-transfer-seeks-approval"
+   }
+  },
+  {
+   "name": "Gulf of Oman",
+   "setting": "Shipping",
+   "line": "Tankers struck off Fujairah on Dec 4 and Dec 5.",
+   "source": {
+    "name": "Siasat Daily",
+    "url": "https://www.siasat.com/indian-tanker-targeted-off-uaes-fujairah-all-33-crew-safe-3593841/"
+   }
+  },
+  {
+   "name": "Flemish Pass",
+   "setting": "Offshore",
+   "line": "Petronas takes 30% of Bay du Nord; FID early 2027.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/04/petronas-takes-30-stake-in-canadas-bay-du-nord-oil-project-equinor-says/amp/"
+   }
+  },
+  {
+   "name": "Western Canada",
+   "setting": "NGL exports",
+   "line": "Ridley propane exports at 30,000 to 40,000 b/d in a strike.",
+   "source": {
+    "name": "Canadian Press via BOE Report",
+    "url": "https://boereport.com/2026/12/04/effects-of-strike-at-prince-rupert-port-rippling-across-energy-sector-ceos/"
+   }
+  },
+  {
+   "name": "Cook Inlet, Alaska",
+   "setting": "LNG imports",
+   "line": "Chugach signs 10 years at Kenai; first gas early 2029.",
+   "source": {
+    "name": "Must Read Alaska",
+    "url": "https://mustreadalaska.com/new-agreement-between-harvest-midstream-and-chugach-electric-to-advance-lng-import-at-kenai-facility/"
+   }
+  }
+ ],
+ "leader": {
+  "week_of": "Week of November 30, 2026",
+  "name": "Horacio Marín",
+  "role": "Chairman and chief executive, YPF",
+  "summary": "Marín signed the final investment decision on November 30 on Argentina LNG, a $50.75 billion export project YPF owns 36% of with Eni and XRG. YPF says the project is three times the size of its 2013 shale alliance with Chevron. He also leads the company's 4x4 Plan.",
+  "path": "A chemical engineer from the National University of La Plata, he earned a master's in petroleum engineering at the University of Texas at Austin in 1994 and attended Stanford's executive program in 2009. He spent about 35 years at Techint's Tecpetrol, working in reservoir engineering in Venezuela and rising to president of exploration and production in 2022, and led development of the Fortín de Piedra gas field in Vaca Muerta. President-elect Javier Milei named him to run YPF in November 2023.",
+  "why": "If Argentina LNG is built on schedule, Vaca Muerta gas reaches world markets from 2030, and YPF becomes an LNG seller competing for the same buyers as US Gulf Coast plants.",
+  "sources": [
+   {
+    "name": "YPF",
+    "url": "https://english.ypf.com/thecompany/horacio-daniel-marin.html"
+   },
+   {
+    "name": "S&P Global Commodity Insights",
+    "url": "https://spglobal.com/commodity-insights/en/news-research/latest-news/crude-oil/112423-argentina-president-elect-picks-horacio-marn-to-run-ypf-in-run-up-to-selling-state-shares"
+   },
+   {
+    "name": "Chequeado",
+    "url": "https://chequeado.com/personajes/quien-es-horacio-marin/"
+   },
+   {
+    "name": "UT Austin Petroleum and Geosystems Engineering",
+    "url": "https://www.pge.utexas.edu/?p=4301"
+   },
+   {
+    "name": "elDiarioAR",
+    "url": "https://www.eldiarioar.com/economia/ypf-firma-inversion-final-us-50-750-millones-proyecto-argentina-lng-capitales-italianos-arabes_1_13704925.html"
+   }
+  ]
+ },
+ "events": [
+  {
+   "when": "Feb 2 to 4, 2027",
+   "name": "SPE Hydraulic Fracturing Technology Conference",
+   "where": "The Woodlands, Texas",
+   "note": "Completions and frac technology",
+   "url": "https://www.spe-events.org/hydraulicfracturing/about-the-conference"
+  },
+  {
+   "when": "Feb 3 to 5, 2027",
+   "name": "NAPE Summit",
+   "where": "Houston",
+   "note": "The upstream deal floor",
+   "url": "https://napeexpo.com/summit/exhibit"
+  },
+  {
+   "when": "Feb 8 to 11, 2027",
+   "name": "Produced Water Society 37th Annual Conference",
+   "where": "Sugar Land, Texas",
+   "note": "Water handling, disposal, reuse and minerals",
+   "url": "https://producedwatersociety.com/"
+  },
+  {
+   "when": "Mar 8 to 12, 2027",
+   "name": "CERAWeek by S&P Global",
+   "where": "Houston",
+   "note": "Executive conference; dates as listed by the organizer",
+   "url": "https://baxtel.com/events/ceraweek-2027"
+  },
+  {
+   "when": "May 3 to 5, 2027",
+   "name": "OTC with URTeC",
+   "where": "NRG Park, Houston",
+   "note": "Offshore and unconventional technology, co-located",
+   "url": "https://otcnet.org/"
+  },
+  {
+   "when": "Jun 6, 2027",
+   "name": "43rd OPEC and non-OPEC Ministerial Meeting",
+   "where": "OPEC+ ministers",
+   "note": "Decision on 2027 production levels, or earlier",
+   "url": "https://upstox.com/news/business-news/latest-updates/opec-fails-to-agree-on-2027-output-levels-defers-decision-to-june/article-204138"
+  },
+  {
+   "when": "Aug 3 to 5, 2027",
+   "name": "PWS Permian Basin Conference",
+   "where": "Bush Convention Center, Midland",
+   "note": "Produced water in the Permian",
+   "url": "https://producedwatersociety.com/"
+  },
+  {
+   "when": "Sep 14 to 17, 2027",
+   "name": "Gastech",
+   "where": "George R. Brown Convention Center, Houston",
+   "note": "Gas, LNG and hydrogen",
+   "url": "https://chemxplore.com/events/2027-gastech"
+  }
+ ],
+ "social": {
+  "kicker": "Morning: the flow",
+  "headline": "One federal permit stands between gas and an AI campus",
+  "points": [
+   "17.8 mile lateral",
+   "Up to 400 MMcf/d",
+   "Service target Feb 1"
+  ],
+  "watch": "Whether FERC issues the certificate this month.",
+  "caption": "Doña Ana County, New Mexico, is where a short gas line now carries a big load. Energy Transfer asked FERC on December 3 to quickly approve its Green Chile lateral, which would feed Oracle's Project Jupiter AI campus with up to 400 MMcf/d.\n\nIt says every state and local permit is in hand. The state's attorney general still wants a full environmental impact statement.\n\nThe company's target date is February 1.\n\nDetails and sources: uticamidstream.com\n\n#NaturalGas #Pipelines #DataCenters #NewMexico #FERC"
+ },
+ "social_slots": {
+  "midday": {
+   "kicker": "Midday: the money",
+   "headline": "Saturn buys Baytex's Viking barrels",
+   "points": [
+    "About 9,600 boe/d",
+    "Close near Dec 18",
+    "Baytex lifts buybacks"
+   ],
+   "watch": "Saturn guides to 60,000 to 62,000 boe/d in 2027.",
+   "stat": {
+    "value": "C$253M",
+    "label": "Cash Saturn will pay for Baytex's Viking assets"
+   },
+   "caption": "Baytex Energy is selling its Viking light oil assets in Western Canada to Saturn Oil & Gas for C$253 million in cash, about C$26,400 per flowing barrel.\n\nBaytex sends C$125 million of the proceeds to 2027 buybacks. Saturn expects to close around December 18 and produce 60,000 to 62,000 boe/d next year.\n\nFull edition at uticamidstream.com\n\n#Saturn #Baytex #OilAndGas #Canada #MergersAndAcquisitions"
+  },
+  "evening": {
+   "kicker": "Evening: the world",
+   "headline": "The Hormuz bypass is now under fire too",
+   "points": [
+    "Two Fujairah hits in two days",
+    "33 Indian crew unhurt",
+    "Riyadh targeted a third night"
+   ],
+   "watch": "Whether anchorages outside Hormuz stay usable.",
+   "caption": "Two tankers were struck off Fujairah in two days, the UAE port Gulf exporters use to avoid Hormuz. On Saturday it was the Indian flagged Desh Viraat, whose 33 crew are safe, India said.\n\nHouthi missiles were aimed at Riyadh for a third straight night, and a US F-16 pilot was rescued after ejecting near Oman.\n\nShipowners, insurers and Asian refiners carry the cost first.\n\nuticamidstream.com\n\n#Shipping #Tankers #Fujairah #MiddleEast #Oil"
+  }
+ }
+}

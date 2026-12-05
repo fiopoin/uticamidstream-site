@@ -3,12 +3,13 @@
 > A free daily read on oil and gas from wellhead to market: prices, stocks, pipelines, policy, projects and people, with every fact sourced and dated. Each edition has a price board (crude, gas, products and calculated spreads), market and stock notes, a lead story traced through upstream, midstream, downstream and the market, briefs by segment, a regulatory docket, basin watch, a weekly leader profile and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [Trump signs a bipartisan permitting law that speeds gas pipeline and power line approvals](https://uticamidstream.com/): December 4, 2026. Pipeline builders got the permitting law they have chased for four years. President Trump signed the Bipartisan American Affordability and Jobs Act on Thursday, after a 62 to 33 Senate vote and 249 to 176 in the House.
-- [Cross-industry: Apollo and CPP Investments agree to buy Capital Power for C$85 a share](https://uticamidstream.com/news/2026-12-04/apollo-and-cpp-investments-agree-to-buy-capital-power-for-c85-a-share.html)
-- [Midstream: Iran says more tankers hit mines in Hormuz, but oil keeps falling](https://uticamidstream.com/news/2026-12-04/iran-says-more-tankers-hit-mines-in-hormuz-but-oil-keeps-falling.html)
-- [Upstream: BP sets up a $6.1 billion trust for remaining Deepwater Horizon costs](https://uticamidstream.com/news/2026-12-04/bp-sets-up-a-6-1-billion-trust-for-remaining-deepwater-horizon-costs.html)
-- [Upstream: Cenovus closes its Athabasca Oil purchase as the WCS discount widens](https://uticamidstream.com/news/2026-12-04/cenovus-closes-its-athabasca-oil-purchase-as-the-wcs-discount-widens.html)
-- [Gas and LNG: US LNG plants ship 37 cargoes in the week to December 2](https://uticamidstream.com/news/2026-12-04/us-lng-plants-ship-37-cargoes-in-the-week-to-december-2.html)
+- [Energy Transfer presses FERC to clear an 18 mile gas line for Oracle's New Mexico AI campus](https://uticamidstream.com/): December 5, 2026. Doña Ana County, New Mexico, is where a short gas line now carries a big load. Energy Transfer asked FERC on December 3 to quickly approve its Green Chile lateral, which would feed Oracle's Project Jupiter AI campus with up to 400 MMcf/d.
+- [Upstream: Saturn buys Baytex's Viking light oil assets for C$253 million](https://uticamidstream.com/news/2026-12-05/saturn-buys-baytex-s-viking-light-oil-assets-for-c253-million.html)
+- [Midstream: Tankers hit off Fujairah two days running as Houthi missiles target Riyadh](https://uticamidstream.com/news/2026-12-05/tankers-hit-off-fujairah-two-days-running-as-houthi-missiles-target.html)
+- [Upstream: Petronas takes 30% of Equinor's Bay du Nord oil project off Newfoundland](https://uticamidstream.com/news/2026-12-05/petronas-takes-30-percent-of-equinor-s-bay-du-nord-oil-project-off.html)
+- [Midstream: Prince Rupert port strike cuts AltaGas propane exports by more than half](https://uticamidstream.com/news/2026-12-05/prince-rupert-port-strike-cuts-altagas-propane-exports-by-more-than-half.html)
+- [Downstream: Ukraine says Russia shut nearly 20,000 oil wells this year as refinery runs slump](https://uticamidstream.com/news/2026-12-05/ukraine-says-russia-shut-nearly-20-000-oil-wells-this-year-as-refinery.html)
+- [Gas and LNG: Chugach Electric signs for LNG imports through Harvest's Kenai terminal](https://uticamidstream.com/news/2026-12-05/chugach-electric-signs-for-lng-imports-through-harvest-s-kenai-terminal.html)
 
 ## About
 - [How we work](https://uticamidstream.com/method.html)
@@ -17,6 +18,7 @@
 - [Sitemap](https://uticamidstream.com/sitemap.xml)
 
 ## Recent editions
+- [December 5, 2026: Energy Transfer presses FERC to clear an 18 mile gas line for Oracle's New Mexico AI campus](https://uticamidstream.com/archive/2026-12-05.html)
 - [December 4, 2026: Trump signs a bipartisan permitting law that speeds gas pipeline and power line approvals](https://uticamidstream.com/archive/2026-12-04.html)
 - [December 3, 2026: Diamondback, Vistra and Helix plan a $2.3 billion gas powered AI data center on a Permian ranch](https://uticamidstream.com/archive/2026-12-03.html)
 - [December 2, 2026: Exxon plans a 10% output rise in 2027 to about 5 million barrels a day, led by the Permian and Guyana](https://uticamidstream.com/archive/2026-12-02.html)
