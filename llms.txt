@@ -3,13 +3,12 @@
 > A free daily read on oil and gas from wellhead to market: prices, stocks, pipelines, policy, projects and people, with every fact sourced and dated. Each edition has a price board (crude, gas, products and calculated spreads), market and stock notes, a lead story traced through upstream, midstream, downstream and the market, briefs by segment, a regulatory docket, basin watch, a weekly leader profile and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [Energy Transfer presses FERC to clear an 18 mile gas line for Oracle's New Mexico AI campus](https://uticamidstream.com/): December 5, 2026. Doña Ana County, New Mexico, is where a short gas line now carries a big load. Energy Transfer asked FERC on December 3 to quickly approve its Green Chile lateral, which would feed Oracle's Project Jupiter AI campus with up to 400 MMcf/d.
-- [Upstream: Saturn buys Baytex's Viking light oil assets for C$253 million](https://uticamidstream.com/news/2026-12-05/saturn-buys-baytex-s-viking-light-oil-assets-for-c253-million.html)
-- [Midstream: Tankers hit off Fujairah two days running as Houthi missiles target Riyadh](https://uticamidstream.com/news/2026-12-05/tankers-hit-off-fujairah-two-days-running-as-houthi-missiles-target.html)
-- [Upstream: Petronas takes 30% of Equinor's Bay du Nord oil project off Newfoundland](https://uticamidstream.com/news/2026-12-05/petronas-takes-30-percent-of-equinor-s-bay-du-nord-oil-project-off.html)
-- [Midstream: Prince Rupert port strike cuts AltaGas propane exports by more than half](https://uticamidstream.com/news/2026-12-05/prince-rupert-port-strike-cuts-altagas-propane-exports-by-more-than-half.html)
-- [Downstream: Ukraine says Russia shut nearly 20,000 oil wells this year as refinery runs slump](https://uticamidstream.com/news/2026-12-05/ukraine-says-russia-shut-nearly-20-000-oil-wells-this-year-as-refinery.html)
-- [Gas and LNG: Chugach Electric signs for LNG imports through Harvest's Kenai terminal](https://uticamidstream.com/news/2026-12-05/chugach-electric-signs-for-lng-imports-through-harvest-s-kenai-terminal.html)
+- [Iran's Guards say five tankers burned east of Hormuz as strikes reach UAE anchorages](https://uticamidstream.com/): December 6, 2026. Oil reopens tonight with a fresh claim from Tehran to price. Iran's Revolutionary Guards say five tankers caught fire east of Hormuz during ship to ship transfers. Nobody has confirmed that count, but UKMTO did confirm a ship hit off Fujairah on Saturday.
+- [Regulation: US officials say the Lukoil asset swap could bring Washington more than $3.5 billion](https://uticamidstream.com/news/2026-12-06/us-officials-say-the-lukoil-asset-swap-could-bring-washington-more-than.html)
+- [Gas and LNG: Russia's second gas route to China is 98.5% built, with flows targeted for January](https://uticamidstream.com/news/2026-12-06/russia-s-second-gas-route-to-china-is-98-5-percent-built-with-flows.html)
+- [Gas and LNG: FERC gives Delfin LNG until 2030 to finish its onshore Louisiana gas facilities](https://uticamidstream.com/news/2026-12-06/ferc-gives-delfin-lng-until-2030-to-finish-its-onshore-louisiana-gas.html)
+- [Cross-industry: Texas Tech grows lettuce on treated Permian produced water as disposal costs climb](https://uticamidstream.com/news/2026-12-06/texas-tech-grows-lettuce-on-treated-permian-produced-water-as-disposal.html)
+- [Gas and LNG: EU gas storage falls to 63% at the fastest pace in a decade](https://uticamidstream.com/news/2026-12-06/eu-gas-storage-falls-to-63-percent-at-the-fastest-pace-in-a-decade.html)
 
 ## About
 - [How we work](https://uticamidstream.com/method.html)
@@ -18,6 +17,7 @@
 - [Sitemap](https://uticamidstream.com/sitemap.xml)
 
 ## Recent editions
+- [December 6, 2026: Iran's Guards say five tankers burned east of Hormuz as strikes reach UAE anchorages](https://uticamidstream.com/archive/2026-12-06.html)
 - [December 5, 2026: Energy Transfer presses FERC to clear an 18 mile gas line for Oracle's New Mexico AI campus](https://uticamidstream.com/archive/2026-12-05.html)
 - [December 4, 2026: Trump signs a bipartisan permitting law that speeds gas pipeline and power line approvals](https://uticamidstream.com/archive/2026-12-04.html)
 - [December 3, 2026: Diamondback, Vistra and Helix plan a $2.3 billion gas powered AI data center on a Permian ranch](https://uticamidstream.com/archive/2026-12-03.html)
