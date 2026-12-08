@@ -414,7 +414,17 @@ def theme(d, slot):
         return dict(base, bg=P["NAVY"], fg=WHITE, mute=MUTE, acc=AMB, acc2=GAS, line=P["LINE"])
     return dict(base, bg=P["PAPER"], fg=P["NAVY"], mute=INK2, acc=AMBINK, acc2=WATER, line=(214, 210, 198))
 
+from cards import utica as BRAND  # "The Drawing" card system (Raj approved Dec 7, 2026)
+from cards.common import BRAND_FORMATS, prepare
+
 def render_slot(d, s, base, slot="morning", fmt="classic"):
+    if fmt in BRAND_FORMATS:
+        bs = prepare(s, FX.stat_of)
+        feed = BRAND.card(fmt, d, bs, slot, 1080, 1350)
+        story = BRAND.card(fmt, d, bs, slot, 1080, 1920)
+        if feed and story:
+            feed.save(f"social/{base}.png", optimize=True); story.save(f"social/{base}-story.png", optimize=True)
+            return fmt
     if fmt != "classic":
         T = theme(d, slot)
         if FX.render(fmt, d, s, T, 1080, 1350, f"social/{base}.png"):
