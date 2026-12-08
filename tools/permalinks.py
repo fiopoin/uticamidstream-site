@@ -7,6 +7,8 @@ rank and cite individual stories instead of only the front page.
 Shared by fiopoin.com, carbonenergynexus.com, uticamidstream.com and watercapitalwire.com.
 Each build.py supplies an extract(d) function that turns one edition into a list of story dicts:
   {key, section, region?, headline, dek?, paras[], blocks[]{title, items[] or text}, sources[]{name,url}}
+The raw content object (obj) may carry deep{sections[]{title, paras[]}, sources[]{name,url}}: the original
+analysis printed only on the story page (Raj, Dec 7, 2026), so each page carries 300 to 500 words of its own.
 key is the story id (used to link the edition page to the permalink). Slugs come from the date
 and headline, so a published URL never changes when the build reruns.
 """
@@ -79,7 +81,13 @@ def write(data, stories, *, site, name, me, org, published, shell, desk_url, ima
         edition_url = f"{site}archive/{date}.html"
         for s in items:
             url = site + s["rel"]
-            text_all = " ".join([s["headline"], s.get("dek", "")] + s["paras"])
+            deep = (s.get("obj") or {}).get("deep") or {}
+            deep_secs = [x for x in deep.get("sections", []) if x.get("title") and any(x.get("paras", []))]
+            srcs, seen_urls = [], set()
+            for x in list(s.get("sources", [])) + list(deep.get("sources", [])):
+                if x.get("url") and x["url"] not in seen_urls:
+                    seen_urls.add(x["url"]); srcs.append(x)
+            text_all = " ".join([s["headline"], s.get("dek", "")] + s["paras"] + [p for x in deep_secs for p in x.get("paras", [])])
             desc = (s.get("dek") or s["paras"][0] if s["paras"] else s["headline"]).strip()
             if len(desc) > 300:
                 desc = desc[:300].rsplit(" ", 1)[0].rstrip(",;:") + "..."
@@ -113,14 +121,16 @@ def write(data, stories, *, site, name, me, org, published, shell, desk_url, ima
                 body.append(f'<p class="sp-dek">{_e(s["dek"])}</p>')
             body.append(f'<p class="sp-by">By the <a href="{desk_url}">{_e(name)} news desk</a> · <time datetime="{pub}">{_e(d["date_long"])}</time></p>')
             body += [f"<p>{_e(p)}</p>" for p in s["paras"] if p]
+            for x in deep_secs:
+                body.append(f'<section class="sp-deep"><h2>{_e(x["title"])}</h2>' + "".join(f"<p>{_e(p)}</p>" for p in x["paras"] if p) + "</section>")
             for b in s.get("blocks", []):
                 if b.get("items"):
                     lis = "".join(f"<li>{('<b>' + _e(i[0]) + '.</b> ' + _e(i[1])) if isinstance(i, (list, tuple)) else _e(i)}</li>" for i in b["items"])
                     body.append(f'<section class="sp-box"><h2>{_e(b["title"])}</h2><ul>{lis}</ul></section>')
                 elif b.get("text"):
                     body.append(f'<section class="sp-box"><h2>{_e(b["title"])}</h2><p>{_e(b["text"])}</p></section>')
-            if s.get("sources"):
-                src = "".join(f'<li><a href="{_e(x["url"])}" rel="noopener">{_e(x["name"])}</a></li>' for x in s["sources"] if x.get("url"))
+            if srcs:
+                src = "".join(f'<li><a href="{_e(x["url"])}" rel="noopener">{_e(x["name"])}</a></li>' for x in srcs)
                 body.append(f'<section class="sp-src"><h2>Sources</h2><ul>{src}</ul></section>')
             body.append(f'<p class="sp-full"><a href="../../archive/{date}.html">Read the full {_e(d["date_long"])} edition</a></p>')
             if others:
@@ -158,6 +168,7 @@ CSS = """
 .sp-dek{font-size:20px;opacity:.85;margin:0 0 14px}
 .sp-by{font-size:14px;opacity:.75;border-bottom:1px solid rgba(127,127,127,.3);padding-bottom:14px;margin-bottom:22px}.sp-by a{color:inherit}
 .sp p{margin:0 0 16px}
+.sp-deep{margin:22px 0 0}.sp-deep h2{color:var(--sp-accent)}
 .sp h2{font-size:15px;text-transform:uppercase;letter-spacing:.06em;margin:0 0 10px}
 .sp-box,.sp-src,.sp-more,.sp-sister{border-top:1px solid rgba(127,127,127,.3);padding-top:18px;margin-top:26px}
 .sp-box{border-left:4px solid var(--sp-accent);border-top:0;padding:4px 0 4px 18px}
