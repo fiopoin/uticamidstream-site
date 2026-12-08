@@ -92,7 +92,9 @@ def _card(fmt, d, s, slot, W, H, pad):
             # tag bubble with value
             bx = W - M - 120
             dr.line((px1, cy, bx - 100, cy), fill=line, width=2)
-            dr.text((W - M, cy - 18), it["value"], font=font(HEAD, 92), fill=acc if side == "b" else ink, anchor="rm")
+            vs = 92  # shrink long values so they never run into the pipe
+            while vs > 52 and dr.textlength(it["value"], font=font(HEAD, vs)) > (W - M) - px1 - 16: vs -= 4
+            dr.text((W - M, cy - 18), it["value"], font=font(HEAD, vs), fill=acc if side == "b" else ink, anchor="rm")
             y += maxd + 40
         if v.get("note"): y = block(dr, M, y, v["note"], font(SANS, 34), mute, IW, 1.3, 3)
     elif fmt == "timeline":

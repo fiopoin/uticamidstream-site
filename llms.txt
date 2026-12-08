@@ -3,11 +3,12 @@
 > A free daily read on oil and gas from wellhead to market: prices, stocks, pipelines, policy, projects and people, with every fact sourced and dated. Each edition has a price board (crude, gas, products and calculated spreads), market and stock notes, a lead story traced through upstream, midstream, downstream and the market, briefs by segment, a regulatory docket, basin watch, a weekly leader profile and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [Qatar says Hormuz is holding up the South and West phases of its North Field LNG expansion](https://uticamidstream.com/): December 7, 2026. 142 million tons a year is where Qatar wants its LNG capacity, up from 77. Its energy minister said Saturday that the South and West phases are late because equipment can't get through Hormuz.
-- [Upstream: Saudi Aramco cuts January crude for Asia to its deepest discount since at least 2003](https://uticamidstream.com/news/2026-12-07/saudi-aramco-cuts-january-crude-for-asia-to-its-deepest-discount-since.html)
-- [Midstream: UKMTO says five tankers at Gulf of Oman anchorages were attacked since Friday](https://uticamidstream.com/news/2026-12-07/ukmto-says-five-tankers-at-gulf-of-oman-anchorages-were-attacked-since.html)
-- [Upstream: Eni drills the first Junín-5 well in nearly a decade and targets 200,000 b/d by 2028](https://uticamidstream.com/news/2026-12-07/eni-drills-the-first-jun-n-5-well-in-nearly-a-decade-and-targets-200.html)
-- [Gas and LNG: Asia's LNG imports slip as Japan turns to coal, leaving Europe the main buyer](https://uticamidstream.com/news/2026-12-07/asia-s-lng-imports-slip-as-japan-turns-to-coal-leaving-europe-the-main.html)
+- [Ovintiv buys the Montney gas plants it already fills, paying Northleaf US$1.2 billion](https://uticamidstream.com/): December 8, 2026. Ovintiv is paying US$1.2 billion for Montney gas plants that already run mostly on its own gas. Northleaf Capital is the seller, the company said Monday.
+- [Upstream: SM Energy sells its last South Texas assets to BKV for $2 billion, and BKV stock drops as much as 28%](https://uticamidstream.com/news/2026-12-08/sm-energy-sells-its-last-south-texas-assets-to-bkv-for-2-billion-and.html)
+- [Cross-industry: Brent settles at $89.89, a third straight loss, as surplus forecasts outweigh another Hormuz tanker strike](https://uticamidstream.com/news/2026-12-08/brent-settles-at-89-89-a-third-straight-loss-as-surplus-forecasts.html)
+- [Midstream: National Petroleum Council warns Permian output could face cuts within five years unless produced water is fixed](https://uticamidstream.com/news/2026-12-08/national-petroleum-council-warns-permian-output-could-face-cuts-within.html)
+- [Regulation: US Strategic Petroleum Reserve falls to 267.1 million barrels, the lowest in records back to 1982](https://uticamidstream.com/news/2026-12-08/us-strategic-petroleum-reserve-falls-to-267-1-million-barrels-the.html)
+- [Upstream: Carlyle backed Avenrock buys Artis Exploration to become the largest private Duvernay operator](https://uticamidstream.com/news/2026-12-08/carlyle-backed-avenrock-buys-artis-exploration-to-become-the-largest.html)
 
 ## About
 - [How we work](https://uticamidstream.com/method.html)
@@ -16,6 +17,7 @@
 - [Sitemap](https://uticamidstream.com/sitemap.xml)
 
 ## Recent editions
+- [December 8, 2026: Ovintiv buys the Montney gas plants it already fills, paying Northleaf US$1.2 billion](https://uticamidstream.com/archive/2026-12-08.html)
 - [December 7, 2026: Qatar says Hormuz is holding up the South and West phases of its North Field LNG expansion](https://uticamidstream.com/archive/2026-12-07.html)
 - [December 6, 2026: Iran's Guards say five tankers burned east of Hormuz as strikes reach UAE anchorages](https://uticamidstream.com/archive/2026-12-06.html)
 - [December 5, 2026: Energy Transfer presses FERC to clear an 18 mile gas line for Oracle's New Mexico AI campus](https://uticamidstream.com/archive/2026-12-05.html)
