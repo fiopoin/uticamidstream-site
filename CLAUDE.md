@@ -52,3 +52,18 @@ Commit as user "fiopoin" (noreply@fiopoin.com) and push to main. Verify the live
 - build.py calls tools/permalinks.py, which writes one page per story at news/<date>/<slug>.html (the lead and every brief; on fiopoin the four stories), with NewsArticle and BreadcrumbList schema, a news desk byline, sources, links to the rest of the edition and contextual links to the sister publications. Headlines on the edition pages link to these pages. Never hand edit news/; never rename a published slug (slugs come from the date and headline, so do not edit a headline after the edition is published).
 - The build also writes news-sitemap.xml (Google News format, last two days) and adds every story URL to sitemap.xml; robots.txt lists both sitemaps.
 - IndexNow after each verified publish: besides the homepage and archive URL, WebFetch https://api.indexnow.org/indexnow?url=<story URL>&key=85451c8b7550b63f7aad1cfd0189034c for each of today's news/<date>/*.html pages on https://uticamidstream.com/.
+
+## Social formats and reach (Raj, Dec 7, 2026: "they look copy paste each day; try new ways and be creative")
+What the numbers said on Dec 7 (FIOPO Intelligence, the oldest of the brand pages): LinkedIn averaged about 40 impressions a post and zero comments ever; Instagram has 14 followers and under one like a post. Posts led by a named company or a deal (Tesla and SpaceX, Sanofi and Insmed, Nvidia's CEO at the Senate) drew 3 to 4 times the impressions of the rest. Tanker attack posts drew almost none on LinkedIn. Every card used the same skeleton (kicker, headline, three bullets, watch), so the feed looked like one post repeated.
+- Formats (tools/formats.py): the card's shape now changes with the story. Set "format" on social and on each social_slots entry, and fill that format's data from facts already sourced in the edition:
+  - "number": one figure fills the card. Uses stat{value,label}; label is one plain sentence saying what the number is.
+  - "versus": two values head to head with bars. "versus": {"title", "a": {"label","value","n"}, "b": {"label","value","n"}, "note"}; value is the text shown, n the plain number for the bar; note is one or two sentences of context.
+  - "timeline": three or four dated steps. "timeline": [{"when","what"}], when short ("Dec 9", "Q1 2027", "2029"), what under 60 characters.
+  - "question": a real question to the reader with two answers, built to get comments. "question": {"ask" (under 80 characters), "a", "b" (each under 45 characters, both fair, neither a strawman), "fact" (one sourced line)}. Never on deaths, injuries or attacks; politically neutral; no investment calls.
+  - "quote": one short attributed line. "quote": {"text" (under 120 characters, exact words from the cited source), "who", "role"}. At most one per day.
+  - "classic": the older layouts. Use it only when nothing else fits.
+- The three slots of a day must use three different formats, and a slot should not repeat yesterday's format. If "format" is missing, the builder rotates among the formats whose data exists.
+- Lead the social slots with companies, deals, prices and decisions people can act on. Use conflict news as the reason something moved, not as the hook.
+- Captions, first line: the first 125 characters carry the number or the stake and who it hits; attribution goes in the second sentence. Example shape: "Brent hit $93.05 Monday after Iran said two tankers struck mines near Hormuz." not "Iran's Revolutionary Guards said...".
+- When the slot's format is "question", the caption ends with the same question and "A or B?" so the comment prompt matches the card.
+- Check the card with Read after every build: nothing clipped, numbers right, the format looks like itself.

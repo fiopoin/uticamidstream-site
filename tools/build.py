@@ -398,21 +398,48 @@ def card(d, s, slot, W, H, path, pad=0):
     im.save(path, optimize=True)
     return end
 
-def render_slot(d, s, base, slot="morning"):
+import formats as FX  # story formats (Raj, Dec 7, 2026): number, versus, timeline, question, quote, classic
+
+def theme(d, slot):
+    # light and dark alternate across the day's slots and flip each day; the palette shift above still applies
+    n = datetime.strptime(d["date"], "%Y-%m-%d").toordinal()
+    pal = PAL_ORDER[(n + n // 4 + SLOT_K[slot]) % len(PAL_ORDER)]
+    P = PALETTES[pal]
+    dark = (n + SLOT_K[slot]) % 2 == 0
+    def logo(im, x, y, w): return paste(im, LOCK_W if dark else LOCK_N, x, y, w)
+    def foot(im, dr, dd, W, H):
+        globals().update(P); footer(im, dr, dd, W, H, dark)
+    base = dict(F=F, head=HEAD, quote=HEAD, label=HEAD, body=SANS, bodyM=SANSM, bodyB=SANSB, mono=MONO, logo=logo, footer=foot)
+    if dark:
+        return dict(base, bg=P["NAVY"], fg=WHITE, mute=MUTE, acc=AMB, acc2=GAS, line=P["LINE"])
+    return dict(base, bg=P["PAPER"], fg=P["NAVY"], mute=INK2, acc=AMBINK, acc2=WATER, line=(214, 210, 198))
+
+def render_slot(d, s, base, slot="morning", fmt="classic"):
+    if fmt != "classic":
+        T = theme(d, slot)
+        if FX.render(fmt, d, s, T, 1080, 1350, f"social/{base}.png"):
+            end = FX.render(fmt, d, s, T, 1080, 1920, f"social/{base}-story.png")
+            free = (1920 - 84 - 300) - (end or 0)
+            if end and free > 80: FX.render(fmt, d, s, T, 1080, 1920, f"social/{base}-story.png", pad=free // 2)
+            if end: return fmt
     card(d, s, slot, 1080, 1350, f"social/{base}.png")
     end = card(d, s, slot, 1080, 1920, f"social/{base}-story.png")
     free = (1920 - 84 - 300) - end
     if free > 80:
         card(d, s, slot, 1080, 1920, f"social/{base}-story.png", pad=free // 2)
+    return "classic"
 
 for d in data:
     if "social" not in d: continue
     if d is latest or not os.path.exists(f"social/{d['date']}.png"):
-        render_slot(d, d["social"], d["date"])
+        allslots = {"morning": d["social"], **d.get("social_slots", {})}
+        fm = FX.pick_formats(d, allslots) if d["date"] >= "2026-12-08" else {k: "classic" for k in allslots}
+        got = {"morning": render_slot(d, d["social"], d["date"], "morning", fm["morning"])}
         open(f"social/{d['date']}.txt", "w").write(d["social"]["caption"] + "\n")
         for slot, ss in d.get("social_slots", {}).items():
-            render_slot(d, ss, f"{d['date']}-{slot}", slot)
+            got[slot] = render_slot(d, ss, f"{d['date']}-{slot}", slot, fm[slot])
             open(f"social/{d['date']}-{slot}.txt", "w").write(ss["caption"] + "\n")
+        if d is latest: print("formats", got)
 
 slots = {"morning": {"image": f"{SITE}social/{latest['date']}.png", "story": f"{SITE}social/{latest['date']}-story.png", "caption": latest["social"]["caption"]}}
 for slot, ss in latest.get("social_slots", {}).items():
