@@ -29,7 +29,7 @@
 <link rel="alternate" type="application/rss+xml" title="Utica Midstream" href="{{ root }}feed.xml">
 <link rel="preload" href="{{ root }}assets/fonts/barlow-semi-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ root }}assets/style.css?v={{ v }}">
-{% if cfg.ga_id %}<script async src="https://www.googletagmanager.com/gtag/js?id={{ cfg.ga_id }}"></script><script src="{{ root }}assets/ga.js?v={{ v }}" data-id="{{ cfg.ga_id }}"></script>{% endif %}
+{% if cfg.ga_id %}<script async src="https://www.googletagmanager.com/gtag/js?id={{ cfg.ga_id }}"></script><script src="{{ root }}assets/ga.js?v={{ v }}" data-id="{{ cfg.ga_id }}"></script>{% endif %}{% if cfg.goatcounter %}<script data-goatcounter="https://{{ cfg.goatcounter }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>{% endif %}
 <script type="application/ld+json">{{ ld|safe }}</script>
 </head>
 <body>

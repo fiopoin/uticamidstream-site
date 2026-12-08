@@ -1,0 +1,67 @@
+name: IndexNow
+# Tells Bing, Yandex, Seznam, Naver and other IndexNow engines about new or changed pages
+# after GitHub Pages deploys. Manual run (workflow_dispatch) submits every URL in sitemap.xml.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            site.json
+            CNAME
+            sitemap.xml
+          sparse-checkout-cone-mode: false
+      - name: Wait for Pages deploy
+        run: sleep 150
+      - name: Submit URLs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re, urllib.request
+          cfg = json.load(open("site.json"))
+          key = cfg["indexnow_key"]
+          host = open("CNAME").read().strip()
+          base = f"https://{host}/"
+          urls = []
+          before = os.environ.get("BEFORE", "")
+          if os.environ["EVENT"] == "push" and before and set(before) != {"0"}:
+              req = urllib.request.Request(
+                  f"https://api.github.com/repos/{os.environ['REPO']}/compare/{before}...{os.environ['AFTER']}",
+                  headers={"Authorization": f"Bearer {os.environ['GH_TOKEN']}", "Accept": "application/vnd.github+json"})
+              files = json.load(urllib.request.urlopen(req)).get("files", [])
+              for f in files:
+                  n = f["filename"]
+                  if f["status"] == "removed" or not n.endswith(".html") or n.startswith(("templates/", "tools/", "brand/")) or n == "404.html":
+                      continue
+                  if n == "index.html":
+                      urls.append(base)
+                  elif n.endswith("/index.html"):
+                      urls.append(base + n[:-10])
+                  else:
+                      urls.append(base + n)
+          else:
+              urls = re.findall(r"<loc>([^<]+)</loc>", open("sitemap.xml").read())
+          urls = sorted(set(u for u in urls if u.startswith(base)))[:10000]
+          if not urls:
+              print("No page changes to submit."); raise SystemExit(0)
+          body = json.dumps({"host": host, "key": key, "keyLocation": f"{base}{key}.txt", "urlList": urls}).encode()
+          r = urllib.request.urlopen(urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
+                  headers={"Content-Type": "application/json; charset=utf-8"}), timeout=60)
+          print("IndexNow", r.status, "for", len(urls), "URLs")
+          for u in urls[:20]: print(" ", u)
+          PY
