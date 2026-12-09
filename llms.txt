@@ -3,12 +3,12 @@
 > A free daily read on oil and gas from wellhead to market: prices, stocks, pipelines, policy, projects and people, with every fact sourced and dated. Each edition has a price board (crude, gas, products and calculated spreads), market and stock notes, a lead story traced through upstream, midstream, downstream and the market, briefs by segment, a regulatory docket, basin watch, a weekly leader profile and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [Ovintiv buys the Montney gas plants it already fills, paying Northleaf US$1.2 billion](https://uticamidstream.com/): December 8, 2026. Ovintiv is paying US$1.2 billion for Montney gas plants that already run mostly on its own gas. Northleaf Capital is the seller, the company said Monday.
-- [Upstream: SM Energy sells its last South Texas assets to BKV for $2 billion, and BKV stock drops as much as 28%](https://uticamidstream.com/news/2026-12-08/sm-energy-sells-its-last-south-texas-assets-to-bkv-for-2-billion-and.html)
-- [Cross-industry: Brent settles at $89.89, a third straight loss, as surplus forecasts outweigh another Hormuz tanker strike](https://uticamidstream.com/news/2026-12-08/brent-settles-at-89-89-a-third-straight-loss-as-surplus-forecasts.html)
-- [Midstream: National Petroleum Council warns Permian output could face cuts within five years unless produced water is fixed](https://uticamidstream.com/news/2026-12-08/national-petroleum-council-warns-permian-output-could-face-cuts-within.html)
-- [Regulation: US Strategic Petroleum Reserve falls to 267.1 million barrels, the lowest in records back to 1982](https://uticamidstream.com/news/2026-12-08/us-strategic-petroleum-reserve-falls-to-267-1-million-barrels-the.html)
-- [Upstream: Carlyle backed Avenrock buys Artis Exploration to become the largest private Duvernay operator](https://uticamidstream.com/news/2026-12-08/carlyle-backed-avenrock-buys-artis-exploration-to-become-the-largest.html)
+- [Boardwalk commits to Borealis, opening a new firm route south for Appalachian gas by 2029](https://uticamidstream.com/): December 9, 2026. More than 400 MMcf/d of Appalachian gas now has a new 20 year road south after Boardwalk committed to its Borealis pipeline. The company announced the decision Monday.
+- [Upstream: EIA sees Brent averaging $85 in 2027, down from $96 this year, as global stocks build](https://uticamidstream.com/news/2026-12-09/eia-sees-brent-averaging-85-in-2027-down-from-96-this-year-as-global.html)
+- [Gas and LNG: Qatari LNG carrier set on fire near Khasab as Ras Laffan loadings climb to about two cargoes a day](https://uticamidstream.com/news/2026-12-09/qatari-lng-carrier-set-on-fire-near-khasab-as-ras-laffan-loadings-climb.html)
+- [Cross-industry: Applied Digital's Base Electron is the biggest shipper on MDU's Bakken East gas line, at 400,000 Dth/d](https://uticamidstream.com/news/2026-12-09/applied-digital-s-base-electron-is-the-biggest-shipper-on-mdu-s-bakken.html)
+- [Gas and LNG: US gas futures jump 4% to $3.604 on near record LNG flows while output runs at a record pace](https://uticamidstream.com/news/2026-12-09/us-gas-futures-jump-4-percent-to-3-604-on-near-record-lng-flows-while.html)
+- [Regulation: Treasury sanctions a shipping network it says moved hundreds of millions of dollars of Iranian oil](https://uticamidstream.com/news/2026-12-09/treasury-sanctions-a-shipping-network-it-says-moved-hundreds-of.html)
 
 ## About
 - [How we work](https://uticamidstream.com/method.html)
@@ -17,6 +17,7 @@
 - [Sitemap](https://uticamidstream.com/sitemap.xml)
 
 ## Recent editions
+- [December 9, 2026: Boardwalk commits to Borealis, opening a new firm route south for Appalachian gas by 2029](https://uticamidstream.com/archive/2026-12-09.html)
 - [December 8, 2026: Ovintiv buys the Montney gas plants it already fills, paying Northleaf US$1.2 billion](https://uticamidstream.com/archive/2026-12-08.html)
 - [December 7, 2026: Qatar says Hormuz is holding up the South and West phases of its North Field LNG expansion](https://uticamidstream.com/archive/2026-12-07.html)
 - [December 6, 2026: Iran's Guards say five tankers burned east of Hormuz as strikes reach UAE anchorages](https://uticamidstream.com/archive/2026-12-06.html)
