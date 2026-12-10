@@ -3,12 +3,13 @@
 > A free daily read on oil and gas from wellhead to market: prices, stocks, pipelines, policy, projects and people, with every fact sourced and dated. Each edition has a price board (crude, gas, products and calculated spreads), market and stock notes, a lead story traced through upstream, midstream, downstream and the market, briefs by segment, a regulatory docket, basin watch, a weekly leader profile and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [Boardwalk commits to Borealis, opening a new firm route south for Appalachian gas by 2029](https://uticamidstream.com/): December 9, 2026. More than 400 MMcf/d of Appalachian gas now has a new 20 year road south after Boardwalk committed to its Borealis pipeline. The company announced the decision Monday.
-- [Upstream: EIA sees Brent averaging $85 in 2027, down from $96 this year, as global stocks build](https://uticamidstream.com/news/2026-12-09/eia-sees-brent-averaging-85-in-2027-down-from-96-this-year-as-global.html)
-- [Gas and LNG: Qatari LNG carrier set on fire near Khasab as Ras Laffan loadings climb to about two cargoes a day](https://uticamidstream.com/news/2026-12-09/qatari-lng-carrier-set-on-fire-near-khasab-as-ras-laffan-loadings-climb.html)
-- [Cross-industry: Applied Digital's Base Electron is the biggest shipper on MDU's Bakken East gas line, at 400,000 Dth/d](https://uticamidstream.com/news/2026-12-09/applied-digital-s-base-electron-is-the-biggest-shipper-on-mdu-s-bakken.html)
-- [Gas and LNG: US gas futures jump 4% to $3.604 on near record LNG flows while output runs at a record pace](https://uticamidstream.com/news/2026-12-09/us-gas-futures-jump-4-percent-to-3-604-on-near-record-lng-flows-while.html)
-- [Regulation: Treasury sanctions a shipping network it says moved hundreds of millions of dollars of Iranian oil](https://uticamidstream.com/news/2026-12-09/treasury-sanctions-a-shipping-network-it-says-moved-hundreds-of.html)
+- [Shell seeks a buyer to restart its idled 211,000 b/d Convent refinery in Louisiana, Reuters reports](https://uticamidstream.com/): December 10, 2026. Shell could put a 211,000 barrel a day Louisiana refinery back to work, six years after closing it. Reuters reports final bids for a majority stake in Convent are due this month. Shell says nothing is decided.
+- [Midstream: Kinder Morgan plans $4.4 billion of 2027 growth spending as its backlog holds at $14.4 billion](https://uticamidstream.com/news/2026-12-10/kinder-morgan-plans-4-4-billion-of-2027-growth-spending-as-its-backlog.html)
+- [Cross-industry: Watery Venezuelan crude sends some US refiners back to Canadian barrels](https://uticamidstream.com/news/2026-12-10/watery-venezuelan-crude-sends-some-us-refiners-back-to-canadian-barrels.html)
+- [Downstream: Brent drops to $89.70 as US diesel stocks jump 5.9 million barrels in a week](https://uticamidstream.com/news/2026-12-10/brent-drops-to-89-70-as-us-diesel-stocks-jump-5-9-million-barrels-in-a.html)
+- [Upstream: Chevron plans to hold the Permian flat through the 2030s while Exxon keeps growing](https://uticamidstream.com/news/2026-12-10/chevron-plans-to-hold-the-permian-flat-through-the-2030s-while-exxon.html)
+- [Regulation: White House says the new permitting law can revive Williams' Constitution gas line into New York](https://uticamidstream.com/news/2026-12-10/white-house-says-the-new-permitting-law-can-revive-williams.html)
+- [Midstream: Tankers wait offshore as attacks slow the shuttle trade at Fujairah and Sohar](https://uticamidstream.com/news/2026-12-10/tankers-wait-offshore-as-attacks-slow-the-shuttle-trade-at-fujairah-and.html)
 
 ## About
 - [How we work](https://uticamidstream.com/method.html)
@@ -17,6 +18,7 @@
 - [Sitemap](https://uticamidstream.com/sitemap.xml)
 
 ## Recent editions
+- [December 10, 2026: Shell seeks a buyer to restart its idled 211,000 b/d Convent refinery in Louisiana, Reuters reports](https://uticamidstream.com/archive/2026-12-10.html)
 - [December 9, 2026: Boardwalk commits to Borealis, opening a new firm route south for Appalachian gas by 2029](https://uticamidstream.com/archive/2026-12-09.html)
 - [December 8, 2026: Ovintiv buys the Montney gas plants it already fills, paying Northleaf US$1.2 billion](https://uticamidstream.com/archive/2026-12-08.html)
 - [December 7, 2026: Qatar says Hormuz is holding up the South and West phases of its North Field LNG expansion](https://uticamidstream.com/archive/2026-12-07.html)

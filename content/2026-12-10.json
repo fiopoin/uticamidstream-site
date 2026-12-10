@@ -1,0 +1,1143 @@
+{
+ "date": "2026-12-10",
+ "date_long": "December 10, 2026",
+ "edition": 23,
+ "prices": {
+  "asof": "Quotes as shown on OilPrice.com's futures charts page in a copy retrieved at 18:01 Central on Wednesday, December 9, 2026, during evening electronic trading. Each row carries the delay label the page showed. Wednesday's settlements were $89.70 for Brent and $82.01 for WTI. In Asian trade at 22:15 Central, Reuters had Brent at $89.77 and WTI at $81.91. Murban was last updated December 8 and the OPEC basket carried a one day delay.",
+  "rows": [
+   {
+    "group": "Crude",
+    "name": "WTI (NYMEX)",
+    "value": "82.32",
+    "unit": "$/bbl",
+    "change": "+0.31",
+    "pct": "+0.38%",
+    "note": "Evening trade; 10 minute delay label; change vs Wednesday settle ($82.01)",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "Brent (ICE)",
+    "value": "89.70",
+    "unit": "$/bbl",
+    "change": "-1.05",
+    "pct": "-1.16%",
+    "note": "One hour delay label; matches Wednesday's settle",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "WTI Midland",
+    "value": "82.87",
+    "unit": "$/bbl",
+    "change": "-0.26",
+    "pct": "-0.31%",
+    "note": "Three hour delay label",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "Murban",
+    "value": "86.30",
+    "unit": "$/bbl",
+    "change": "-1.45",
+    "pct": "-1.65%",
+    "note": "Stale: last updated December 8",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "OPEC basket",
+    "value": "82.20",
+    "unit": "$/bbl",
+    "change": "-0.74",
+    "pct": "-0.89%",
+    "note": "Stale: one day delay label",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Gas",
+    "name": "Henry Hub (NYMEX)",
+    "value": "3.690",
+    "unit": "$/MMBtu",
+    "change": "+0.042",
+    "pct": "+1.15%",
+    "note": "Evening trade; 11 minute delay label",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Products",
+    "name": "RBOB gasoline (NYMEX)",
+    "value": "2.496",
+    "unit": "$/gal",
+    "change": "+0.006",
+    "pct": "+0.26%",
+    "note": "Evening trade; 18 minute delay label",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Products",
+    "name": "ULSD heating oil (NYMEX)",
+    "value": "3.389",
+    "unit": "$/gal",
+    "change": "+0.021",
+    "pct": "+0.61%",
+    "note": "Evening trade; 19 minute delay label",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   }
+  ],
+  "spreads": [
+   {
+    "name": "Brent over WTI",
+    "value": "$7.38/bbl",
+    "note": "Calculated from the two crude quotes above; Brent is the settlement, WTI is evening trade."
+   },
+   {
+    "name": "Diesel over gasoline",
+    "value": "$37.51/bbl",
+    "note": "ULSD less RBOB, times 42 gallons. Calculated."
+   },
+   {
+    "name": "NYMEX 3-2-1 crack",
+    "value": "$35.01/bbl",
+    "note": "Two barrels of gasoline plus one of diesel, less three of WTI, per barrel. Calculated from the quotes above."
+   }
+  ]
+ },
+ "markets": {
+  "asof": "Close, Wednesday, December 9, 2026.",
+  "indexes": [
+   {
+    "name": "S&P 500",
+    "value": "7,258.07",
+    "change": "+0.99",
+    "pct": "+0.0%"
+   },
+   {
+    "name": "Dow Jones Industrial Average",
+    "value": "50,735.17",
+    "change": "-3.63",
+    "pct": "-0.0%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "value": "24,063.38",
+    "change": "+37.28",
+    "pct": "+0.2%"
+   },
+   {
+    "name": "Russell 2000",
+    "value": "2,734.85",
+    "change": "+18.36",
+    "pct": "+0.7%"
+   }
+  ],
+  "index_source": {
+   "name": "AP via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211912648.html"
+  },
+  "read": "The Federal Reserve raised its target range a quarter point to 4.00% to 4.25%, its second increase of 2026, and the S&P 500 finished almost where it started. Brent lost $1.05 to $89.70, its lowest close in more than two weeks, and WTI slipped 28 cents to $82.01 after US crude, gasoline and diesel stocks all rose more than analysts expected. Reuters said both contracts are down more than 5% so far in December.",
+  "read_source": {
+   "name": "The Library market report",
+   "url": "https://thelibraryestate.com/futures-options-market-report-oil-settles-lower-as-u-s-stock-builds-beat-forecasts-on-fed-hike-day-dec-9-2026/"
+  },
+  "stocks": [
+   {
+    "ticker": "SHEL",
+    "name": "Shell",
+    "segment": "Downstream",
+    "note": "Reuters says it wants to sell a majority of the idled Convent refinery to a buyer that would restart it; Shell says nothing is confirmed.",
+    "source": {
+     "name": "Reuters via BOE Report",
+     "url": "https://boereport.com/2026/12/09/shell-in-talks-with-buyers-looking-to-restart-idled-louisiana-refinery-sources-say/"
+    }
+   },
+   {
+    "ticker": "KMI",
+    "name": "Kinder Morgan",
+    "segment": "Midstream",
+    "note": "Budgets $4.4 billion of 2027 growth spending and $1.50 in adjusted EPS, with a $14.4 billion backlog.",
+    "source": {
+     "name": "Kinder Morgan (Business Wire)",
+     "url": "https://www.financialcontent.com/article/bizwire-2026-12-8-kinder-morgan-announces-2027-financial-outlook"
+    }
+   },
+   {
+    "ticker": "VLO",
+    "name": "Valero Energy",
+    "segment": "Downstream",
+    "note": "Received several Venezuelan cargoes that missed expectations, including excess water, two people told Reuters.",
+    "source": {
+     "name": "Reuters via BOE Report",
+     "url": "https://boereport.com/2026/12/09/quality-issues-hurt-us-demand-for-venezuelan-oil-amid-competition-narrow-margins/"
+    }
+   },
+   {
+    "ticker": "CVX",
+    "name": "Chevron",
+    "segment": "Upstream",
+    "note": "Cuts its US shale and tight budget 15% to about $5 billion for 2027 and holds the Permian flat.",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Chevron-Plans-to-Hold-Its-Permian-Output-Flat-Through-the-2030s.html"
+    }
+   }
+  ]
+ },
+ "lead": {
+  "kicker": "Downstream: refining",
+  "chain": [
+   "upstream",
+   "midstream",
+   "downstream",
+   "market"
+  ],
+  "headline": "Shell seeks a buyer to restart its idled 211,000 b/d Convent refinery in Louisiana, Reuters reports",
+  "dek": "Final bids for a majority stake are due this month. Restarting the plant, shut since 2020, could cost $1 billion to $1.5 billion.",
+  "body": [
+   "Shell is looking to sell a majority stake in its idled Convent refinery on the Mississippi River to a buyer that would bring it back, three people familiar with the matter told Reuters on Wednesday, December 9. Talks with investors and buyers began earlier this year and final bids are due in December. Shell would keep a minority stake and would probably stay on as commercial partner, trading the crude going in and the fuel coming out. Shell said it keeps evaluating options for the site and has no confirmed plans or decisions.",
+   "Convent ran about 211,000 barrels a day before it closed in 2020, when the pandemic cut fuel demand and no buyer came forward. It has a 52,000 b/d hydrocracker that makes diesel from residual crude. One of Reuters' sources put the cost of a restart at $1 billion to $1.5 billion. After the closure at least two investment groups offered $1 billion or more, and Shell turned both down. In 2022 it started permitting the site for biodiesel and sustainable aviation fuel, work that lost momentum in 2025.",
+   "The plant would add roughly 1% to US refining capacity of about 18 million b/d, at a time when the plants still running have little room left: refineries ran at 97.7% of capacity in the week to December 4, the EIA said. Valero is on the same path in Houston. It agreed in October to pay $320.5 million for LyondellBasell's closed refinery and plans to restart 165,000 b/d there by the end of 2027."
+  ],
+  "flow": {
+   "upstream": "A 211,000 b/d plant on the lower Mississippi would be a new buyer for Gulf Coast crude; Shell would likely handle the supply.",
+   "midstream": "The 4,400 acre site sits on the river, so docks, pipelines and storage around St. James would carry more crude in and fuel out.",
+   "downstream": "The 52,000 b/d hydrocracker turns residual crude into diesel, the product with the widest margin right now.",
+   "market": "No deal is signed and no restart date is public. Final bids are due this month."
+  },
+  "use": [
+   {
+    "who": "Refiners and fuel buyers",
+    "text": "Count Convent and Valero's Houston restart as 376,000 b/d of possible capacity, with only Valero's share dated, for late 2027."
+   },
+   {
+    "who": "Crude producers and marketers",
+    "text": "Ask who supplies the plant. Reuters says Shell's traders would likely keep that role even with a minority stake."
+   },
+   {
+    "who": "St. James and Ascension parishes",
+    "text": "A sale would bring a restart project of up to $1.5 billion. Shell's 2022 permitting work was for biofuels, not crude."
+   },
+   {
+    "who": "Contractors and equipment suppliers",
+    "text": "Bidders are doing their numbers now. The cost range comes from one source and is not an approved budget."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/09/shell-in-talks-with-buyers-looking-to-restart-idled-louisiana-refinery-sources-say/"
+   },
+   {
+    "name": "OilPrice.com",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Shell-Eyes-Revival-of-Idled-Louisiana-Oil-Refinery.html"
+   },
+   {
+    "name": "Construction Review",
+    "url": "https://constructionreviewonline.com/shell-convent-refinery-us1-5b-restart-could-restore-211000-bpd-capacity"
+   },
+   {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/09/us-crude-stocks-gasoline-and-distillate-inventories-rise-eia-says-2/"
+   }
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "How we got here",
+     "paras": [
+      "Shell put Convent up for sale in July 2020 and said that November that a viable buyer was never identified. S&P Global listed the plant at 211,146 b/d and counted about 1.2 million b/d of North American closures announced since the pandemic hit demand. Shell kept its other Louisiana refinery, Norco, because it preferred sites with chemical manufacturing, S&P reported.",
+      "The closures did not stop with the pandemic. LyondellBasell's 263,776 b/d Houston plant and Phillips 66's 138,700 b/d Los Angeles plant both shut during 2025, according to the EIA, leaving the country with 130 operable refineries and 18.2 million b/d of capacity on January 1, 2026."
+     ]
+    },
+    {
+     "title": "The numbers in context",
+     "paras": [
+      "Convent's 211,000 b/d plus the 165,000 b/d Valero plans in Houston comes to 376,000 b/d. That is about 93% of the 402,476 b/d the two 2025 closures removed, by our calculation.",
+      "The margin explains the interest. Valero earned a refining margin of $37.55 a barrel in the third quarter, against $12.21 a year earlier, and Marathon Petroleum earned $45.70 against $17.60, Zacks reported. Our NYMEX 3-2-1 crack stood near $35 on Wednesday evening. On cost, a $1 billion to $1.5 billion restart works out to roughly $4,700 to $7,100 per barrel of daily capacity before the price of the stake."
+     ]
+    },
+    {
+     "title": "Who is exposed",
+     "paras": [
+      "The bidder carries the timing risk: today's margins come partly from a war that has held back Gulf supply, and the EIA expects Brent to fall from an average of $96 this year to $85 in 2027 as stocks build. Fuel inventories are already rising, with distillates up 5.9 million barrels in the latest week. Existing Gulf Coast refiners would face a new competitor for barrels and buyers. Shell limits its own exposure by keeping only a minority stake and the trading role."
+     ]
+    },
+    {
+     "title": "What comes next",
+     "paras": [
+      "Final bids are due in December, and OilPrice.com, citing Reuters' sources, says Shell plans to choose a buyer by the end of the month. The next EIA weekly report is due December 16. Valero's Houston restart, the nearest comparison, is targeted for the end of 2027."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "S&P Global (November 2020)",
+     "url": "https://www.spglobal.com/platts/en/market-insights/latest-news/oil/110520-shell-says-will-shutdown-convent-louisiana-refinery-in-mid-november"
+    },
+    {
+     "name": "EIA Today in Energy",
+     "url": "https://www.eia.gov/todayinenergy/detail.php?id=67807"
+    },
+    {
+     "name": "Yahoo Finance (October 30)",
+     "url": "https://finance.yahoo.com/energy/articles/lyondellbasell-sells-houston-refinery-valero-152423063.html"
+    },
+    {
+     "name": "Zacks via TradingView",
+     "url": "https://www.tradingview.com/news/zacks:b2dac7df7094b:0-u-s-refiners-benefit-from-strong-margins-what-s-ahead-in-2027/"
+    },
+    {
+     "name": "Oil & Gas Journal",
+     "url": "https://www.ogj.com/general-interest/economics-markets/news/55423792/eia-brent-to-average-85-bbl-in-2027-as-global-oil-inventories-build"
+    }
+   ]
+  }
+ },
+ "briefs": [
+  {
+   "id": "money",
+   "segment": "Midstream",
+   "setting": "Gas pipelines",
+   "region": "US",
+   "headline": "Kinder Morgan plans $4.4 billion of 2027 growth spending as its backlog holds at $14.4 billion",
+   "text": "Kinder Morgan's preliminary 2027 budget, released December 8, calls for $4.4 billion of discretionary spending, mostly funded from its own cash flow, and adjusted EBITDA of about $9.2 billion, up 1%. Adjusted EPS falls 4% to $1.50 because 2026 carried about $335 million of one time gains from winter storm Fern, war driven commodity prices and other items; without those, both measures grow about 4%. The dividend is set to rise to $1.21 a share, the tenth yearly increase in a row. The backlog should add about $2.5 billion of annual EBITDA. Its Southern Natural Gas unit also plans to seek federal review of another 1 Bcf/d on the $7.6 billion Southeast Connector, NGI reported on December 9.",
+   "why": "The payoff is slow: the average backlog dollar starts earning in the first half of 2029, so 2027 is a spending year.",
+   "sources": [
+    {
+     "name": "Kinder Morgan (Business Wire)",
+     "url": "https://www.financialcontent.com/article/bizwire-2026-12-8-kinder-morgan-announces-2027-financial-outlook"
+    },
+    {
+     "name": "NGI",
+     "url": "https://naturalgasintel.com/news/sng-eyes-more-capacity-for-76b-southeast-connector-project/"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Kinder Morgan ended 2025 with a backlog of about $10 billion and budgeted 2026 adjusted EPS of $1.36 and adjusted EBITDA of $8.6 billion. The year ran well ahead of that. Project additions then lifted the backlog $4.7 billion in the third quarter alone, to $14.4 billion, of which $13.2 billion is natural gas."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "The 2027 EBITDA budget of $9.2 billion is about $600 million above the original 2026 budget, by our calculation, even though it is only 1% above the 2026 forecast. The backlog's expected $2.5 billion of annual EBITDA on $14.4 billion of spending implies about $5.80 of cost for each dollar of yearly EBITDA, also by our calculation.",
+       "The cost of carrying it is rising. Kinder Morgan budgets $1.9 billion of net interest in 2027 against $1.7 billion in 2026, with total debt of $34.0 billion. It expects to end 2027 at 3.7 times net debt to EBITDA, inside its 3.5 to 4.5 target range. The Federal Reserve raised rates the day after the budget came out."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Two projects carry much of the plan. Southeast Connector is about 470 miles of new pipe from Sumner County, Tennessee, to Monroe County, Georgia, for up to 2.6 Bcf/d; Kinder Morgan's share is about $3.1 billion. Permian Link is about 434 miles and 2.8 Bcf/d for roughly $4.2 billion, of which its share is about $1.6 billion, due in the third quarter of 2030. Southeast power customers and the landowners along both routes have the most at stake, along with Boardwalk, which sanctioned the first leg of its rival Borealis route this week."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "The board acts on the budget in January, with fourth quarter results expected on January 20, 2027, and a full business update later that month. For Southeast Connector the company's schedule shows a FERC pre filing this quarter, a certificate application in the third quarter of 2027, construction from late 2028 and first service in the fourth quarter of 2030."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Kinder Morgan third quarter release (SEC)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001506307/000150630726000130/kmi2026q38-kex991.htm"
+     },
+     {
+      "name": "Kinder Morgan fourth quarter 2025 release (SEC)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1506307/000150630726000002/kmi2025q48-kex991.htm"
+     },
+     {
+      "name": "Kinder Morgan Southeast Connector fact sheet",
+      "url": "https://www.kindermorgan.com/getattachment/b5350ca3-5ceb-4b3b-bb90-3caf41110bd2/11-06-26-Southeast-Connector-Fact-Sheet.pdf?lang=en-US"
+     },
+     {
+      "name": "The Library market report",
+      "url": "https://thelibraryestate.com/futures-options-market-report-oil-settles-lower-as-u-s-stock-builds-beat-forecasts-on-fed-hike-day-dec-9-2026/"
+     },
+     {
+      "name": "Boardwalk Pipelines",
+      "url": "https://www.prnewswire.com/news-releases/boardwalk-reaches-final-investment-decision-and-announces-open-seasons-on-borealis-and-midland-storage-projects-to-expand-energy-access-across-midwest-and-southeast-302959486.html"
+     }
+    ]
+   }
+  },
+  {
+   "id": "world",
+   "segment": "Cross-industry",
+   "setting": "Heavy crude trade",
+   "region": "Venezuela and US Gulf Coast",
+   "headline": "Watery Venezuelan crude sends some US refiners back to Canadian barrels",
+   "text": "Venezuela's push to pump more oil is making its crude harder to sell, five people told Reuters on December 9. Cargoes are leaving with high water and sediment because state company PDVSA's upgraders, tanks and pipelines are worn out, and disputes over price follow. Valero received several recent cargoes that fell short, including excess water, two people said; one came from Trafigura, which said it knew of no such complaints. Some US refiners are bidding up Canadian supply instead. Venezuela's exports fell 10% in November to 969,000 b/d, the lowest since February, and shipments to the US were 454,000 b/d against a July peak of 786,000.",
+   "why": "Heavy crude is what complex Gulf Coast refineries are built for, so a quality problem in Venezuela is a price opportunity for Canada.",
+   "sources": [
+    {
+     "name": "Reuters via BOE Report",
+     "url": "https://boereport.com/2026/12/09/quality-issues-hurt-us-demand-for-venezuelan-oil-amid-competition-narrow-margins/"
+    },
+    {
+     "name": "BOE Report",
+     "url": "https://boereport.com/2026/12/09/discount-on-western-canada-select-oil-widens-3/"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "After sanctions eased, Treasury authorized Vitol and Trafigura in January to market Venezuelan oil, and exports recovered from 498,000 b/d in December 2025 to about 800,000 in January, Oil & Gas 360 reported. Refiners then cut out the middleman: Phillips 66 began buying spot cargoes in May and Valero was preparing to buy direct from PDVSA, Reuters said in July. By that month exports were about 1.16 million b/d and the US was taking its most since early 2019."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "US bound shipments of 454,000 b/d in November are 42% below July's peak, by our calculation. Venezuela has cut its end of 2026 output goal to 1.3 million b/d from 1.37 million, after producing 1.2 million in October.",
+       "Price matters as much as quality. In January Valero and Phillips 66 bought Venezuelan cargoes at roughly $8.50 to $9.50 a barrel under Brent, Oil & Gas 360 reported. Western Canadian Select at Hardisty settled $22.35 under WTI on December 9, about $10 wider than at this time in 2024 and 2025, although that price is in Alberta, before pipeline costs."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Refiners that planned on Merey, Venezuela's main heavy blend, carry extra handling costs and the risk of making less diesel and jet fuel when a cargo holds too much diluent. PDVSA and the traders that resell its oil face discounts and tighter inspections. Canadian producers gain a stronger bid on the Gulf Coast, but their export pipelines are full or nearly full, so they cannot send many more barrels, BOE Report said."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "The December export count will show whether November's drop was a blip. Beyond that, PDVSA needs more room to blend and store its heaviest crude. Venezuela says it will reach 1.5 million b/d by the end of 2027. In Canada, Trans Mountain's friction reduction project has added up to 90,000 b/d of room."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "EnergyNow (Reuters, July)",
+      "url": "https://energynow.com/2026/07/refiners-elbow-traders-to-take-a-larger-slice-of-venezuelas-oil/"
+     },
+     {
+      "name": "Oil & Gas 360 (September)",
+      "url": "https://www.oilandgas360.com/following-the-venezuelan-barrels-since-january-2026-have-the-barrels-traveled-to-u-s-friendly-ports/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "stocks",
+   "segment": "Downstream",
+   "setting": "Inventories",
+   "region": "US",
+   "headline": "Brent drops to $89.70 as US diesel stocks jump 5.9 million barrels in a week",
+   "text": "US distillate stocks rose 5.9 million barrels to 112.7 million in the week to December 4, three times what analysts expected, the EIA said on December 9. Gasoline rose 4.4 million to 223.2 million and crude 2.4 million to 424.6 million, as net crude imports climbed 920,000 b/d. Crude at Cushing fell 530,000 barrels. Brent settled down $1.05 at $89.70, its lowest in more than two weeks. Early on Thursday it was little changed at $89.77, Reuters said, with traders more focused on a 2027 surplus than on Gulf tanker attacks.",
+   "why": "Diesel is the widest part of the refining margin, so a build this size matters more to refiners than the crude number.",
+   "sources": [
+    {
+     "name": "Reuters via BOE Report",
+     "url": "https://boereport.com/2026/12/09/us-crude-stocks-gasoline-and-distillate-inventories-rise-eia-says-2/"
+    },
+    {
+     "name": "The Library market report",
+     "url": "https://thelibraryestate.com/futures-options-market-report-oil-settles-lower-as-u-s-stock-builds-beat-forecasts-on-fed-hike-day-dec-9-2026/"
+    },
+    {
+     "name": "Business Recorder (Reuters)",
+     "url": "https://www.brecorder.com/news/40452961/oil-little-changed-growth-in-supply-exerts-downward-pressure"
+    }
+   ]
+  },
+  {
+   "id": "permian",
+   "segment": "Upstream",
+   "setting": "Onshore shale",
+   "region": "Permian Basin",
+   "headline": "Chevron plans to hold the Permian flat through the 2030s while Exxon keeps growing",
+   "text": "Chevron's 2027 budget puts about $5 billion into US shale and tight oil, 15% less than 2026, and lifts offshore spending to about $9 billion from $7 billion, OilPrice.com reported on December 9. Chief executive Mike Wirth said on the October 30 earnings call that the Permian plateau should last through the end of the next decade. Exxon is guiding to 2 million boe/d from the basin next year. The Permian ran 278 rigs in the week to December 4, 27 more than a year ago. Wood Mackenzie counts 8,050 deeper Barnett and Woodford locations, and Diamondback plans about 100 of those wells in 2027, up from 30.",
+   "why": "Pipelines and water systems sized for growth depend on which operator's acreage they serve.",
+   "sources": [
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Chevron-Plans-to-Hold-Its-Permian-Output-Flat-Through-the-2030s.html"
+    },
+    {
+     "name": "Wood Mackenzie",
+     "url": "https://www.woodmac.com/press-releases/wood-mackenzie-maps-8050-permian-barnett-and-woodford-locations-as-operators-move-to-development-scale"
+    }
+   ]
+  },
+  {
+   "id": "constitution",
+   "segment": "Regulation",
+   "setting": "Gas pipelines",
+   "region": "Pennsylvania and New York",
+   "headline": "White House says the new permitting law can revive Williams' Constitution gas line into New York",
+   "text": "The White House wants to use the permitting law signed last week to move Williams' 125 mile Constitution Pipeline from Pennsylvania into New York, OK Energy Today reported on December 9. Jarrod Agen, who runs the National Energy Dominance Council, said the larger obstacle is signing enough buyers for the gas. New York first blocked the line over water quality, and its environmental agency opposed it again at FERC in January, citing roughly 250 stream crossings and more than 80 acres of wetlands.",
+   "why": "The permit fight gets the attention, but without firm contracts no pipeline reaches a final investment decision.",
+   "sources": [
+    {
+     "name": "OK Energy Today",
+     "url": "https://okenergytoday.com/2026/12/white-house-supports-williams-constitution-pipeline-effort-in-new-york/"
+    },
+    {
+     "name": "S&P Global",
+     "url": "https://www.spglobal.com/energy/en/news-research/latest-news/natural-gas/120226-white-house-official-executives-describe-an-opening-for-more-faster-gas-projects"
+    }
+   ]
+  },
+  {
+   "id": "hormuz",
+   "segment": "Midstream",
+   "setting": "Crude shipping",
+   "region": "Gulf of Oman",
+   "headline": "Tankers wait offshore as attacks slow the shuttle trade at Fujairah and Sohar",
+   "text": "At least six tankers bound for the ship to ship transfer hubs at Fujairah and Sohar, and one for Oman's Port of Fahal, are waiting in the Gulf of Oman and Arabian Sea, Zhitong reported on December 10. Two others heading for Fujairah turned back on December 9, Splash247 said. The Joint Maritime Information Center has raised its Gulf of Oman threat level to substantial. At a London forum the US urged owners to keep sailing and said about 4,500 commercial ships have passed Hormuz under its protection in recent months, while ruling out extra military support.",
+   "why": "Transfers outside the strait are a key workaround for Gulf exporters, and they only work if shipowners keep showing up.",
+   "sources": [
+    {
+     "name": "Zhitong via Longbridge",
+     "url": "https://longbridge.com/en/news/308314238"
+    },
+    {
+     "name": "Splash247",
+     "url": "https://splash247.com/washington-urges-shipowners-to-take-more-risks-in-hormuz"
+    },
+    {
+     "name": "Insurance Journal (Bloomberg)",
+     "url": "https://www.insurancejournal.com/news/international/2026/12/09/895103.htm"
+    }
+   ]
+  }
+ ],
+ "docket": [
+  {
+   "agency": "Shell",
+   "action": "Sale of a majority stake in the idled Convent refinery",
+   "date": "Reported Dec 9, 2026",
+   "status": "Final bids due in December; Shell says nothing is confirmed",
+   "means": "Could return 211,000 b/d to service; restart cost put at $1 to $1.5 billion by one source.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/09/shell-in-talks-with-buyers-looking-to-restart-idled-louisiana-refinery-sources-say/"
+   }
+  },
+  {
+   "agency": "Federal Reserve",
+   "action": "Quarter point rate increase",
+   "date": "Dec 9, 2026",
+   "status": "In effect; range 4.00% to 4.25%",
+   "means": "Second increase of 2026; projections point to two more in 2027, which raises project borrowing costs.",
+   "source": {
+    "name": "The Library market report",
+    "url": "https://thelibraryestate.com/futures-options-market-report-oil-settles-lower-as-u-s-stock-builds-beat-forecasts-on-fed-hike-day-dec-9-2026/"
+   }
+  },
+  {
+   "agency": "Kinder Morgan board",
+   "action": "2027 budget: $4.4 billion discretionary spending",
+   "date": "Vote in January 2027",
+   "status": "Preliminary; fourth quarter results expected Jan 20",
+   "means": "Adjusted EPS of $1.50 and a $1.21 annual dividend.",
+   "source": {
+    "name": "Kinder Morgan (Business Wire)",
+    "url": "https://www.financialcontent.com/article/bizwire-2026-12-8-kinder-morgan-announces-2027-financial-outlook"
+   }
+  },
+  {
+   "agency": "FERC",
+   "action": "Southern Natural Gas Southeast Connector, $7.6 billion",
+   "date": "Pre filing planned Q4 2026",
+   "status": "Not yet certificated; application due Q3 2027",
+   "means": "Up to 2.6 Bcf/d and about 470 miles; another 1 Bcf/d under discussion.",
+   "source": {
+    "name": "Kinder Morgan Southeast Connector fact sheet",
+    "url": "https://www.kindermorgan.com/getattachment/b5350ca3-5ceb-4b3b-bb90-3caf41110bd2/11-06-26-Southeast-Connector-Fact-Sheet.pdf?lang=en-US"
+   }
+  },
+  {
+   "agency": "White House and New York",
+   "action": "Williams' Constitution Pipeline, 125 miles",
+   "date": "Reported Dec 9, 2026",
+   "status": "Federal support; New York objections and buyers unresolved",
+   "means": "Would carry Pennsylvania gas into New York.",
+   "source": {
+    "name": "OK Energy Today",
+    "url": "https://okenergytoday.com/2026/12/white-house-supports-williams-constitution-pipeline-effort-in-new-york/"
+   }
+  },
+  {
+   "agency": "Boardwalk Pipelines (Texas Gas Transmission)",
+   "action": "Final investment decision on the Borealis Market Leg; binding open seasons for Borealis and Midland storage",
+   "date": "Dec 7, 2026",
+   "status": "FID taken; open seasons running; FERC pre filing next",
+   "means": "More than 400 MMcf/d under 20 year contracts, up to 1.75 Bcf/d; service Dec 1, 2029.",
+   "source": {
+    "name": "Boardwalk Pipelines",
+    "url": "https://www.prnewswire.com/news-releases/boardwalk-reaches-final-investment-decision-and-announces-open-seasons-on-borealis-and-midland-storage-projects-to-expand-energy-access-across-midwest-and-southeast-302959486.html"
+   }
+  },
+  {
+   "agency": "US Treasury (OFAC) and State Department",
+   "action": "Sanctions on the Baranskyi network and two tankers moving Iranian oil",
+   "date": "Dec 8, 2026",
+   "status": "In effect",
+   "means": "Counterparties face blocking and secondary sanctions risk.",
+   "source": {
+    "name": "WBTV",
+    "url": "https://www.wbtv.com/2026/12/08/us-sanctions-shipping-network-over-iranian-oil-treasury-says/"
+   }
+  },
+  {
+   "agency": "EIA",
+   "action": "December Short-Term Energy Outlook",
+   "date": "Released Dec 8, 2026",
+   "status": "Published",
+   "means": "Brent $85 and Henry Hub $2.91 in 2027; US crude 14.3 million b/d.",
+   "source": {
+    "name": "Oil & Gas Journal",
+    "url": "https://www.ogj.com/general-interest/economics-markets/news/55423792/eia-brent-to-average-85-bbl-in-2027-as-global-oil-inventories-build"
+   }
+  },
+  {
+   "agency": "FERC",
+   "action": "WBI Energy application for the Bakken East pipeline",
+   "date": "Filed Dec 3, 2026",
+   "status": "Pending",
+   "means": "1.4 Bcf/d, about 350 miles, $2.8 to $3.1 billion; phase one late 2029.",
+   "source": {
+    "name": "MDU Resources",
+    "url": "https://www.prnewswire.com/news-releases/wbi-energy-files-ferc-application-for-bakken-east-pipeline-project-302957227.html"
+   }
+  },
+  {
+   "agency": "Competition Bureau (Canada)",
+   "action": "Ovintiv's C$1.7 billion purchase of CSV Midstream Solutions from Northleaf",
+   "date": "Announced Dec 7, 2026",
+   "status": "Pending; cannot close before Jan 4, 2027",
+   "means": "Five processing plants and one compression facility, 650 MMcf/d gross; close expected in Q1 2027.",
+   "source": {
+    "name": "Ovintiv",
+    "url": "https://investor.ovintiv.com/2026-12-07-Ovintiv-Announces-Agreement-to-Acquire-CSV-Midstream-Solutions-Corp"
+   }
+  },
+  {
+   "agency": "Regulators and BKV",
+   "action": "BKV's $2 billion purchase of SM Energy's remaining South Texas assets",
+   "date": "Announced Dec 7, 2026",
+   "status": "Pending; close expected Q1 2027",
+   "means": "About 46,000 boe/d in Webb and Dimmit counties; BKV is selling $475 million of stock.",
+   "source": {
+    "name": "SM Energy via BOE Report",
+    "url": "https://boereport.com/2026/12/07/sm-energy-to-divest-remaining-south-texas-assets-for-2-billion/"
+   }
+  },
+  {
+   "agency": "Avenrock Energy and Artis Exploration",
+   "action": "Acquisition of Artis, about 15,000 boe/d in the East Shale Duvernay",
+   "date": "Announced Dec 7, 2026",
+   "status": "Agreed; closing date not given",
+   "means": "Avenrock becomes the largest private Duvernay operator.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/07/carlyle-backed-avenrock-to-buy-canadas-artis-exploration/"
+   }
+  },
+  {
+   "agency": "California Public Utilities Commission",
+   "action": "Proposed decision allowing Rockpoint Gas Storage to take control of Wild Goose and Lodi storage",
+   "date": "Issued by Dec 7, 2026",
+   "status": "Proposed; final vote expected at the next regular meeting",
+   "means": "The application was unopposed; Rockpoint owns about 283 Bcf of storage across six facilities.",
+   "source": {
+    "name": "Rockpoint Gas Storage via BOE Report",
+    "url": "https://boereport.com/2026/12/07/rockpoint-gas-storage-inc-announces-receipt-of-proposed-decision-by-california-public-utilities-commission-regarding-potential-future-acquisition-of-controlling-interest-in-wild-goose-and-lodi/"
+   }
+  },
+  {
+   "agency": "National Petroleum Council (DOE)",
+   "action": "2026 Produced Water Report",
+   "date": "Released Dec 7, 2026",
+   "status": "Published",
+   "means": "Warns of localized Permian production impacts within five years without basin scale water management.",
+   "source": {
+    "name": "S&P Global",
+    "url": "https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/120726-permian-basin-oil-output-faces-threat-from-water-disposal-crunch-npc-report"
+   }
+  },
+  {
+   "agency": "US Department of Energy",
+   "action": "Strategic Petroleum Reserve releases under a 172 million barrel agreement",
+   "date": "Reported Dec 7, 2026",
+   "status": "Ongoing; stocks at 267.1 million barrels",
+   "means": "Lowest level in records back to 1982.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/07/oil-stocks-in-us-strategic-petroleum-reserve-fall-to-lowest-level-on-record/"
+   }
+  },
+  {
+   "agency": "Saudi Aramco",
+   "action": "January official selling prices",
+   "date": "Set Dec 5, 2026",
+   "status": "Published",
+   "means": "Arab Light to Asia cut $1 to $8 below Oman/Dubai, lowest since at least 2003; Europe grades down $1; North America unchanged.",
+   "source": {
+    "name": "Mint via MENAFN (Reuters)",
+    "url": "https://menafn.com/1112073145/US-Iran-War-Saudi-Arabia-Cuts-January-Crude-Prices-For-Asia-To-Decades-Low-Says-Report"
+   }
+  },
+  {
+   "agency": "QatarEnergy",
+   "action": "Force majeure on LNG supply declared in March; North Field South and West delayed",
+   "date": "Stated Dec 5, 2026",
+   "status": "In force; extended as shipping conditions require",
+   "means": "North Field East start still expected in the first half of 2027; two Ras Laffan trains back by mid to late 2029.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/05/hormuz-disruption-to-delay-qatars-north-field-expansion-minister-says/"
+   }
+  },
+  {
+   "agency": "FERC",
+   "action": "Extension for Delfin LNG's onshore Cameron Parish facilities (CP15-490-005)",
+   "date": "Granted Dec 3, 2026",
+   "status": "Granted; new deadline Sep 28, 2030",
+   "means": "Sixth extension; first floating LNG vessel due 2030; DOE requires exports by Jun 1, 2031.",
+   "source": {
+    "name": "Pipeline & Gas Journal",
+    "url": "https://pgjonline.com/news/2026/december/sept-28-2030-delfin-lng-gets-more-time-to-finish-onshore-louisiana-facilities"
+   }
+  },
+  {
+   "agency": "FERC",
+   "action": "Certificate for Energy Transfer's 17.8 mile Green Chile lateral to Oracle's Project Jupiter",
+   "date": "Expedited approval requested Dec 3, 2026",
+   "status": "Pending; EA issued Sep 4",
+   "means": "Up to 400 MMcf/d; target service Feb 1, 2027. New Mexico's attorney general seeks a full EIS.",
+   "source": {
+    "name": "Transport Topics (Bloomberg)",
+    "url": "https://www.ttnews.com/articles/energy-transfer-seeks-approval"
+   }
+  },
+  {
+   "agency": "Saturn Oil & Gas and Baytex Energy",
+   "action": "Sale of Baytex's Viking assets to Saturn for C$253 million",
+   "date": "Announced Dec 4, 2026",
+   "status": "Pending; close expected around Dec 18",
+   "means": "About 9,600 boe/d changes hands; Baytex adds C$125 million to 2027 buybacks.",
+   "source": {
+    "name": "BOE Report",
+    "url": "https://boereport.com/2026/12/04/boe-report-daily-wrap-saturns-253-million-viking-acquisition-bps-oil-sands-exit-and-major-canadian-lng-developments/"
+   }
+  },
+  {
+   "agency": "Equinor, Shell and Petronas",
+   "action": "Petronas acquisition of 30% of Bay du Nord",
+   "date": "Signed Dec 4, 2026",
+   "status": "Agreement signed; FID targeted early 2027",
+   "means": "Equinor keeps 40% as operator; Shell holds 30%.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/04/petronas-takes-30-stake-in-canadas-bay-du-nord-oil-project-equinor-says/amp/"
+   }
+  },
+  {
+   "agency": "Tidewater Midstream shareholders",
+   "action": "Share issuance to buy the rest of Tidewater Renewables, 0.88 shares each",
+   "date": "Meeting Dec 14, 2026",
+   "status": "Proxy advisers recommend approval",
+   "means": "Consolidates the renewable diesel unit into the midstream parent.",
+   "source": {
+    "name": "BOE Report",
+    "url": "https://boereport.com/2026/12/04/boe-report-daily-wrap-saturns-253-million-viking-acquisition-bps-oil-sands-exit-and-major-canadian-lng-developments/"
+   }
+  },
+  {
+   "agency": "US Congress and White House",
+   "action": "Bipartisan American Affordability and Jobs Act, federal permitting overhaul",
+   "date": "Signed Dec 3, 2026",
+   "status": "Law",
+   "means": "Tighter review deadlines, 150 day lawsuit window for many projects, NEPA exemptions for gas work in existing rights of way.",
+   "source": {
+    "name": "S&P Global",
+    "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/120326-trump-signs-bipartisan-permitting-reform-bill-into-law"
+   }
+  },
+  {
+   "agency": "US House",
+   "action": "Senate passed manager's amendment revising the permitting law's National Historic Preservation Act changes",
+   "date": "Senate passed Dec 3, 2026",
+   "status": "Awaiting House action",
+   "means": "Addresses tribal concerns; the law's historic preservation terms could change.",
+   "source": {
+    "name": "S&P Global",
+    "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/120326-trump-signs-bipartisan-permitting-reform-bill-into-law"
+   }
+  },
+  {
+   "agency": "Capital Power shareholders and regulators",
+   "action": "Apollo Funds and CPP Investments acquisition of Capital Power, C$85 a share",
+   "date": "Announced Dec 3, 2026",
+   "status": "Pending",
+   "means": "Expected to close in the second half of 2027.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/03/apollo-funds-cpp-investments-to-buy-capital-power-in-9-8-billion-deal/"
+   }
+  },
+  {
+   "agency": "Petronas (Malaysia LNG PSC and SK408)",
+   "action": "Final investment decision on the Teja, Pepulut, Temu and Inai gas fields",
+   "date": "Dec 3, 2026",
+   "status": "FID taken",
+   "means": "First gas expected in 2029, about 320 MMcf/d at peak, for Bintulu LNG.",
+   "source": {
+    "name": "Bernama via DayakDaily",
+    "url": "https://dayakdaily.com/shell-invests-in-four-offshore-sarawak-gas-fields/"
+   }
+  },
+  {
+   "agency": "European Union",
+   "action": "Ban on Russian LNG under existing long term contracts",
+   "date": "From Jan 1, 2027",
+   "status": "Scheduled",
+   "means": "EU ports took about 81% of Yamal deliveries by volume this year; buyers must replace them.",
+   "source": {
+    "name": "Euronews",
+    "url": "https://euronews.com/2026/12/02/eus-russian-lng-bill-hits-10bn-as-import-ban-looms"
+   }
+  },
+  {
+   "agency": "Papua New Guinea government and partners",
+   "action": "Final investment decision on the $14.5 billion Papua LNG project",
+   "date": "Target Dec 15, 2026",
+   "status": "Fiscal Stability Agreement signed Nov 16; FID not yet announced",
+   "means": "Exxon Mobil is taking over as operator; TotalEnergies and Santos are partners.",
+   "source": {
+    "name": "Global Flow Control",
+    "url": "https://globalflowcontrol.com/newsroom/papua-lng-fiscal-agreement-december-2026-fid/"
+   }
+  },
+  {
+   "agency": "FTC/DOJ (HSR) and Kinetik shareholders",
+   "action": "Targa Resources' $13.3 billion acquisition of Kinetik",
+   "date": "Announced Nov 30, 2026",
+   "status": "Pending",
+   "means": "Needs the HSR waiting period to end and a Kinetik vote; close expected in Q1 2027.",
+   "source": {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/company-news/targa-resources-to-acquire-kinetik-in-133b-cashstock-deal-93CH-5055353"
+   }
+  },
+  {
+   "agency": "US Treasury (OFAC) and DFC",
+   "action": "Sale of Lukoil International to a consortium led by Eldridge",
+   "date": "Agreed Nov 25, 2026",
+   "status": "Agreement reached; OFAC review before and after closing",
+   "means": "Securities swap worth about $10 billion; DFC to hold 17.5%; officials say over $3.5 billion for the US; closing could take a year. OFAC authorization for talks on Kazakh assets runs to Dec 19.",
+   "source": {
+    "name": "AP via Transport Topics",
+    "url": "https://ttnews.com/articles/us-deal-assets-russia-lukoil"
+   }
+  },
+  {
+   "agency": "Norway Ministry of Energy",
+   "action": "Approval of Vår Energi's purchase of ConocoPhillips Skandinavia and the Teesside operator",
+   "date": "Agreed Nov 23, 2026",
+   "status": "Pending approval",
+   "means": "Closing expected by the end of the first quarter of 2027.",
+   "source": {
+    "name": "ConocoPhillips release",
+    "url": "https://www.conocophillips.com/news-media/story/conocophillips-announces-agreement-to-sell-norway-business-and-teesside-asset-to-var-energi-2/"
+   }
+  },
+  {
+   "agency": "NUPRC (Nigeria)",
+   "action": "2026 licensing round, 40 blocks",
+   "date": "Registration until Jan 15, 2027",
+   "status": "Open",
+   "means": "Pre-bid conference in Lagos on December 16.",
+   "source": {
+    "name": "BusinessDay",
+    "url": "https://businessday.ng/energy/article/nuprc-opens-portal-for-2026-oil-bid-round-as-40-blocks-go-on-offer/"
+   }
+  },
+  {
+   "agency": "BOEM",
+   "action": "Next Gulf of America lease sale required under the One Big Beautiful Bill Act",
+   "date": "By Mar 15, 2027",
+   "status": "Required by statute",
+   "means": "The law calls for at least two Gulf sales a year through 2039, by March 15 and August 15.",
+   "source": {
+    "name": "boem.gov",
+    "url": "https://www.boem.gov/oil-gas-energy/leasing/proposed-nos-bbg-3"
+   }
+  },
+  {
+   "agency": "FERC",
+   "action": "Blanket authorization program for LNG plants (RM26-2-001)",
+   "date": "Proposed Oct 15, 2026",
+   "status": "Comments due Dec 21",
+   "means": "60 or 90 day prior notice for in footprint growth and new trains, tanks or berths.",
+   "source": {
+    "name": "Beatty & Wozniak",
+    "url": "https://www.bwenergylaw.com/blog/2026/11/cos-face-uncertainty-over-parallel-updates-to-lng-rules/"
+   }
+  },
+  {
+   "agency": "PHMSA",
+   "action": "Revision of LNG safety rules, 49 CFR Part 193 (PHMSA-2019-0091)",
+   "date": "Proposed Oct 28, 2026",
+   "status": "Comments due Jan 4, 2027",
+   "means": "Adopts NFPA 59A (2026); siting provisions apply five years after publication.",
+   "source": {
+    "name": "Beatty & Wozniak",
+    "url": "https://www.bwenergylaw.com/blog/2026/11/cos-face-uncertainty-over-parallel-updates-to-lng-rules/"
+   }
+  },
+  {
+   "agency": "India DGH",
+   "action": "Revised terms for 18 deepwater and ultra deepwater blocks",
+   "date": "Issued Nov 26, 2026",
+   "status": "Bids due Dec 17",
+   "means": "Revenue share holiday in seven blocks and up to 50% drilling cost support.",
+   "source": {
+    "name": "Business Today",
+    "url": "https://businesstoday.in/latest/corporate/story/eight-deadline-extensions-150-million-per-well-why-india-is-sweetening-offshore-oil-exploration-deals-570150-2026-11-30"
+   }
+  }
+ ],
+ "basins": [
+  {
+   "name": "Louisiana Gulf Coast",
+   "setting": "Refining",
+   "line": "Shell takes bids for idled Convent.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/09/shell-in-talks-with-buyers-looking-to-restart-idled-louisiana-refinery-sources-say/"
+   }
+  },
+  {
+   "name": "Permian Basin",
+   "setting": "Onshore shale",
+   "line": "278 rigs, 27 more than a year ago.",
+   "source": {
+    "name": "OilPrice.com",
+    "url": "https://oilprice.com/Energy/Crude-Oil/Chevron-Plans-to-Hold-Its-Permian-Output-Flat-Through-the-2030s.html"
+   }
+  },
+  {
+   "name": "Orinoco Belt",
+   "setting": "Heavy oil",
+   "line": "Quality disputes; exports fall 10%.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/09/quality-issues-hurt-us-demand-for-venezuelan-oil-amid-competition-narrow-margins/"
+   }
+  },
+  {
+   "name": "Western Canada",
+   "setting": "Heavy oil",
+   "line": "WCS discount at $22.35 under WTI.",
+   "source": {
+    "name": "BOE Report",
+    "url": "https://boereport.com/2026/12/09/discount-on-western-canada-select-oil-widens-3/"
+   }
+  },
+  {
+   "name": "Gulf of Oman",
+   "setting": "Crude shipping",
+   "line": "Tankers wait off Fujairah and Sohar.",
+   "source": {
+    "name": "Zhitong via Longbridge",
+    "url": "https://longbridge.com/en/news/308314238"
+   }
+  },
+  {
+   "name": "US Lower 48",
+   "setting": "Onshore gas",
+   "line": "Gas output 115.43 Bcf/d in December.",
+   "source": {
+    "name": "Business Recorder (Reuters)",
+    "url": "https://www.brecorder.com/news/40452910/us-natural-gas-futures-up"
+   }
+  }
+ ],
+ "leader": {
+  "week_of": "Week of December 7, 2026",
+  "name": "Saad Sherida al-Kaabi",
+  "role": "Minister of State for Energy Affairs, Qatar, and president and chief executive, QatarEnergy",
+  "summary": "Kaabi runs both Qatar's energy policy and its state LNG producer. At the Doha Forum on December 5 he said Hormuz shipping disruption is delaying the South and West phases of the North Field expansion, while North Field East still targets a first half 2027 start and repairs to two damaged Ras Laffan trains run to 2029.",
+  "path": "He joined what was then Qatar Petroleum in 1986 as a student and earned a bachelor's degree in petroleum and natural gas engineering from Pennsylvania State University in 1991. He worked in reservoir and field development, became manager of gas development responsible for the North Field, and led the Oil and Gas Ventures Directorate from 2006. He became managing director, president and CEO in 2014 and was named Minister of State for Energy Affairs in November 2018.",
+  "why": "His timetable for Qatar's 77 to 142 million ton a year expansion shapes how much room US LNG projects have to sell into, and QatarEnergy is also a partner in Golden Pass and a buyer from Cheniere.",
+  "sources": [
+   {
+    "name": "Qatar Government Communications Office",
+    "url": "https://www.gco.gov.qa/en/ministries/minister-of-state-for-energy-affairs/"
+   },
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Saad_Sherida_al-Kaabi"
+   },
+   {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/05/hormuz-disruption-to-delay-qatars-north-field-expansion-minister-says/"
+   },
+   {
+    "name": "Enterprise AM",
+    "url": "https://enterpriseam.com/infrastructure/2026/12/02/qatars-new-lng-carriers-are-outpacing-its-exports-while-us-supply-that-avoids-hormuz-runs-late/"
+   }
+  ]
+ },
+ "events": [
+  {
+   "when": "Feb 2 to 4, 2027",
+   "name": "SPE Hydraulic Fracturing Technology Conference",
+   "where": "The Woodlands, Texas",
+   "note": "Completions and frac technology",
+   "url": "https://www.spe-events.org/hydraulicfracturing/about-the-conference"
+  },
+  {
+   "when": "Feb 3 to 5, 2027",
+   "name": "NAPE Summit",
+   "where": "Houston",
+   "note": "The upstream deal floor",
+   "url": "https://napeexpo.com/summit/exhibit"
+  },
+  {
+   "when": "Feb 8 to 11, 2027",
+   "name": "Produced Water Society 37th Annual Conference",
+   "where": "Sugar Land, Texas",
+   "note": "Water handling, disposal, reuse and minerals",
+   "url": "https://producedwatersociety.com/"
+  },
+  {
+   "when": "Mar 8 to 12, 2027",
+   "name": "CERAWeek by S&P Global",
+   "where": "Houston",
+   "note": "Executive conference; dates as listed by the organizer",
+   "url": "https://baxtel.com/events/ceraweek-2027"
+  },
+  {
+   "when": "May 3 to 5, 2027",
+   "name": "OTC with URTeC",
+   "where": "NRG Park, Houston",
+   "note": "Offshore and unconventional technology, co-located",
+   "url": "https://otcnet.org/"
+  },
+  {
+   "when": "Jun 6, 2027",
+   "name": "43rd OPEC and non-OPEC Ministerial Meeting",
+   "where": "OPEC+ ministers",
+   "note": "Decision on 2027 production levels, or earlier",
+   "url": "https://upstox.com/news/business-news/latest-updates/opec-fails-to-agree-on-2027-output-levels-defers-decision-to-june/article-204138"
+  },
+  {
+   "when": "Aug 3 to 5, 2027",
+   "name": "PWS Permian Basin Conference",
+   "where": "Bush Convention Center, Midland",
+   "note": "Produced water in the Permian",
+   "url": "https://producedwatersociety.com/"
+  },
+  {
+   "when": "Sep 14 to 17, 2027",
+   "name": "Gastech",
+   "where": "George R. Brown Convention Center, Houston",
+   "note": "Gas, LNG and hydrogen",
+   "url": "https://chemxplore.com/events/2027-gastech"
+  }
+ ],
+ "social": {
+  "kicker": "Morning: the flow",
+  "format": "number",
+  "headline": "Shell wants Convent refinery running again",
+  "points": [
+   "Majority stake on offer",
+   "Restart cost: $1 to $1.5 billion",
+   "Shut since 2020"
+  ],
+  "watch": "Final bids due this month.",
+  "stat": {
+   "value": "211,000",
+   "label": "Barrels a day the idled Convent, Louisiana, refinery could bring back if a buyer restarts it."
+  },
+  "caption": "Shell could put a 211,000 barrel a day Louisiana refinery back to work, six years after closing it. Reuters reports final bids for a majority stake in Convent are due this month. Shell says nothing is decided.\n\nOne estimate puts the restart at $1 billion to $1.5 billion. US refineries are already running at 97.7% of capacity.\n\nDetails and sources: uticamidstream.com\n\n#Refining #Louisiana #Shell #Diesel #OilAndGas"
+ },
+ "social_slots": {
+  "midday": {
+   "kicker": "Midday: the money",
+   "format": "versus",
+   "headline": "Kinder Morgan's backlog is up 44% this year",
+   "points": [
+    "$4.4 billion to spend in 2027",
+    "Dividend up for a tenth year",
+    "EPS dips to $1.50"
+   ],
+   "watch": "Fourth quarter results, January 20.",
+   "stat": {
+    "value": "$14.4B",
+    "label": "Kinder Morgan's project backlog, mostly gas pipelines and storage."
+   },
+   "versus": {
+    "title": "Kinder Morgan project backlog",
+    "a": {
+     "label": "End of 2025",
+     "value": "$10.0B",
+     "n": 10
+    },
+    "b": {
+     "label": "Now",
+     "value": "$14.4B",
+     "n": 14.4
+    },
+    "note": "Its 2027 budget spends $4.4 billion on growth. Most of the new cash flow arrives from 2029."
+   },
+   "caption": "Kinder Morgan will spend $4.4 billion on growth in 2027, and its earnings per share will dip to $1.50 while it does.\n\nThe bet is gas: long haul pipelines and storage worth $14.4 billion that should add about $2.5 billion a year to EBITDA, on average starting in 2029.\n\nuticamidstream.com\n\n#KinderMorgan #Pipelines #NaturalGas #Midstream"
+  },
+  "evening": {
+   "kicker": "Evening: the world",
+   "format": "question",
+   "headline": "Venezuela's crude has a water problem",
+   "points": [
+    "US bound flow 42% below July",
+    "Exports fell 10% in November",
+    "Refiners bid for Canadian oil"
+   ],
+   "watch": "Venezuela's December export count.",
+   "stat": {
+    "value": "454,000",
+    "label": "Barrels a day Venezuela shipped to the US in November, against 786,000 in July."
+   },
+   "question": {
+    "ask": "Your refinery needs heavy crude. Which barrel do you buy?",
+    "a": "Venezuelan, by sea",
+    "b": "Canadian, by pipeline",
+    "fact": "Reuters: some US refiners now bid up Canadian oil after watery Venezuelan cargoes."
+   },
+   "caption": "Venezuela shipped 454,000 barrels a day to the US in November, down from 786,000 in July, and water in the crude is part of the reason. Five people described the quality disputes to Reuters.\n\nCaracas still wants 1.5 million b/d of output by the end of 2027. Canada has the steadier barrel but nearly full pipelines.\n\nFull edition: uticamidstream.com\n\n#Venezuela #HeavyOil #Canada #Refining #CrudeOil\n\nWhich barrel would you buy? A: Venezuelan, by sea. B: Canadian, by pipeline. A or B?"
+  }
+ }
+}
