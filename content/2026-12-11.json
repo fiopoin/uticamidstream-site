@@ -1,0 +1,1133 @@
+{
+ "date": "2026-12-11",
+ "date_long": "December 11, 2026",
+ "edition": 24,
+ "prices": {
+  "asof": "Quotes as shown on OilPrice.com's futures charts page in a copy retrieved at 18:05 Central on Thursday, December 10, 2026, during evening electronic trading. Each row carries the delay label the page showed. Thursday's settlements were $90.18 for Brent and $81.91 for WTI. Early on Friday, after the IEA's monthly report, Brent was down 2% at $88.36, The National reported. Murban was last updated December 9 and the OPEC basket carried a one day delay.",
+  "rows": [
+   {
+    "group": "Crude",
+    "name": "WTI (NYMEX)",
+    "value": "81.13",
+    "unit": "$/bbl",
+    "change": "-0.78",
+    "pct": "-0.95%",
+    "note": "Evening trade; 12 minute delay label; change vs Thursday settle ($81.91)",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "Brent (ICE)",
+    "value": "90.18",
+    "unit": "$/bbl",
+    "change": "+0.48",
+    "pct": "+0.54%",
+    "note": "One hour delay label; matches Thursday's settle",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "WTI Midland",
+    "value": "82.76",
+    "unit": "$/bbl",
+    "change": "-0.11",
+    "pct": "-0.13%",
+    "note": "Two hour delay label",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "Murban",
+    "value": "86.97",
+    "unit": "$/bbl",
+    "change": "+0.67",
+    "pct": "+0.78%",
+    "note": "Stale: last updated December 9",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "OPEC basket",
+    "value": "82.77",
+    "unit": "$/bbl",
+    "change": "+0.57",
+    "pct": "+0.69%",
+    "note": "Stale: one day delay label",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Gas",
+    "name": "Henry Hub (NYMEX)",
+    "value": "4.020",
+    "unit": "$/MMBtu",
+    "change": "+0.046",
+    "pct": "+1.16%",
+    "note": "Evening trade; 10 minute delay label; change vs Thursday settle",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Products",
+    "name": "RBOB gasoline (NYMEX)",
+    "value": "2.456",
+    "unit": "$/gal",
+    "change": "-0.022",
+    "pct": "-0.90%",
+    "note": "Evening trade; 11 minute delay label",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Products",
+    "name": "ULSD heating oil (NYMEX)",
+    "value": "3.317",
+    "unit": "$/gal",
+    "change": "-0.033",
+    "pct": "-0.99%",
+    "note": "Evening trade; 11 minute delay label",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   }
+  ],
+  "spreads": [
+   {
+    "name": "Brent over WTI",
+    "value": "$9.05/bbl",
+    "note": "Calculated from the two crude quotes above; Brent is the settlement, WTI is evening trade."
+   },
+   {
+    "name": "Diesel over gasoline",
+    "value": "$36.16/bbl",
+    "note": "ULSD less RBOB, times 42 gallons. Calculated."
+   },
+   {
+    "name": "NYMEX 3-2-1 crack",
+    "value": "$34.08/bbl",
+    "note": "Two barrels of gasoline plus one of diesel, less three of WTI, per barrel. Calculated from the quotes above."
+   }
+  ]
+ },
+ "markets": {
+  "asof": "Close, Thursday, December 10, 2026.",
+  "indexes": [
+   {
+    "name": "S&P 500",
+    "value": "7,046.57",
+    "change": "-211.50",
+    "pct": "-2.9%"
+   },
+   {
+    "name": "Dow Jones Industrial Average",
+    "value": "49,148.59",
+    "change": "-1,586.58",
+    "pct": "-3.1%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "value": "23,334.34",
+    "change": "-729.04",
+    "pct": "-3.0%"
+   },
+   {
+    "name": "Russell 2000",
+    "value": "2,653.03",
+    "change": "-81.83",
+    "pct": "-3.0%"
+   }
+  ],
+  "index_source": {
+   "name": "AP via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html"
+  },
+  "read": "A report showing consumer prices 3.7% higher in November than a year earlier sent the S&P 500 down 2.9% and the Dow down 1,586 points, leaving the S&P 9.9% below its record. The 10 year Treasury yield touched 4.99% before easing to 4.92%. Brent still rose 48 cents to $90.18 as some ships avoided Fujairah, WTI slipped 10 cents to $81.91, and January natural gas jumped 8.9%.",
+  "read_source": {
+   "name": "AP via DTN",
+   "url": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/10/sp-500-sinks-2-9-dow-drops-1-500"
+  },
+  "stocks": [
+   {
+    "ticker": "EQT",
+    "name": "EQT",
+    "segment": "Midstream",
+    "note": "Chief executive Toby Rice told the Financial Times EQT will look at another Mountain Valley expansion beyond MVP Boost.",
+    "source": {
+     "name": "Marcellus Drilling News",
+     "url": "https://marcellusdrilling.com/2026/12/eqt-eyes-another-mvp-expansion-now-that-permitting-reform-is-law/"
+    }
+   },
+   {
+    "ticker": "XOM",
+    "name": "Exxon Mobil",
+    "segment": "Gas and LNG",
+    "note": "Operates Papua LNG, whose Lakatoi marketing venture has now sold its full allocation ahead of a final decision.",
+    "source": {
+     "name": "Offshore Technology",
+     "url": "https://offshore-technology.com/news/marubeni-papua-lng-project-deal"
+    }
+   },
+   {
+    "ticker": "TTE",
+    "name": "TotalEnergies",
+    "segment": "Gas and LNG",
+    "note": "Takes 1.5 mtpa from Lakatoi and expects a Papua LNG final investment decision in the coming weeks.",
+    "source": {
+     "name": "Offshore Technology",
+     "url": "https://offshore-technology.com/news/marubeni-papua-lng-project-deal"
+    }
+   },
+   {
+    "ticker": "ADM",
+    "name": "Archer-Daniels-Midland",
+    "segment": "CCUS",
+    "note": "Hosts Broadwing and will store its CO2 at Decatur; the plant reached a final investment decision on December 9.",
+    "source": {
+     "name": "POWER",
+     "url": "https://www.powermag.com/google-backed-400-mw-natural-gas-power-plant-with-integrated-ccs-reaches-fid-starts-full-construction/"
+    }
+   }
+  ]
+ },
+ "lead": {
+  "kicker": "Gas and LNG: Henry Hub",
+  "chain": [
+   "upstream",
+   "midstream",
+   "market"
+  ],
+  "headline": "US gas futures jump 8.9% to a 10 month high as LNG plants draw a record 20 Bcf/d",
+  "dek": "The January contract gained 32.6 cents on Thursday even though storage fell far less than normal, as funds holding their biggest short bet in almost seven years bought back.",
+  "body": [
+   "Front month US natural gas futures rose 32.6 cents, or 8.9%, on Thursday, December 10, to their highest level in more than 10 months, Barchart reported. OilPrice.com showed the January contract at $4.020 in evening trade, 4.6 cents above the settle. Barchart tied the jump to the Commodity Weather Group turning its forecast colder for the eastern US from December 19 to 23, which set off short covering. Funds held a net short of 251,457 contracts in the week to December 1, the largest in almost seven years.",
+   "The rally came on a bearish storage number. The EIA said 23 Bcf left storage in the week to December 4, against the 29 Bcf analysts expected and a five year average draw of 96 Bcf, leaving inventories 4.6% above normal. Exports carried the price instead: feedgas to the nine big US LNG plants has averaged 20.0 Bcf/d so far in December, on track to beat November's record of 19.6, according to LSEG data cited by Reuters.",
+   "Supply is running at a record pace too. Lower 48 output has averaged 115.33 Bcf/d in December, up from 114.88 in November, LSEG says. Reuters' Thursday morning report still pointed to mostly mild weather through December 25, so the colder call for the week before Christmas is a forecast, not yet a fact. Europe's storage was 59% full on December 8 against a five year norm of 80%, Barchart said, which keeps demand for US cargoes high."
+  ],
+  "flow": {
+   "upstream": "Lower 48 output is averaging 115.33 Bcf/d in December, a record pace, with 127 gas rigs running.",
+   "midstream": "Feedgas to the nine big LNG plants averages 20.0 Bcf/d this month; only 23 Bcf left storage last week.",
+   "downstream": "About 40% of US power comes from gas plants, so utilities feel a winter price move first.",
+   "market": "January futures gained 8.9% in a day and about 47% in seven weeks as funds covered shorts."
+  },
+  "use": [
+   {
+    "who": "Producers in Appalachia and the Haynesville",
+    "text": "The futures curve just moved up for next winter too. NGI says winter 2027/28 Henry Hub forwards are back above $3.80."
+   },
+   {
+    "who": "LNG exporters and offtakers",
+    "text": "Feedgas is the biggest source of new demand, and Europe at 59% full keeps pulling on US cargoes."
+   },
+   {
+    "who": "Utilities and large gas buyers",
+    "text": "Storage sits 4.6% above normal, so this winter's price risk is the weather forecast, not supply."
+   },
+   {
+    "who": "Traders and storage operators",
+    "text": "Funds held their largest net short in almost seven years as of December 1. The next EIA storage report is due December 17."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Barchart via Nasdaq",
+    "url": "https://nasdaq.com/articles/nat-gas-prices-soar-expected-us-cold-spell"
+   },
+   {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/10/us-natgas-prices-hit-10-month-high-as-lng-flows-demand-rise/"
+   },
+   {
+    "name": "NGI",
+    "url": "https://www.naturalgasintel.com/news/skyrocketing-natural-gas-futures-unfazed-by-bearish-storage-surprise/"
+   },
+   {
+    "name": "OilPrice.com",
+    "url": "https://oilprice.com/oil-price-charts/"
+   }
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "How we got here",
+     "paras": [
+      "Futures had climbed about 47% over seven weeks by Thursday morning, Reuters reported, and the contract last closed this high on January 30. The rise has run against the official outlook: the EIA's December Short-Term Energy Outlook, released December 8, puts Henry Hub at an average of $2.91 in 2027. Speculators kept selling on the way up, lifting their net short on NYMEX and ICE to the highest since February 2020, according to CFTC data cited by Reuters. That position is what turned a colder forecast into a one day jump of 8.9%."
+     ]
+    },
+    {
+     "title": "The numbers in context",
+     "paras": [
+      "The 23 Bcf withdrawal compares with 154 Bcf in the same week of 2025 and a five year average of 96 Bcf. The surplus to the five year average widened to 4.6%, from 2.6% a week earlier. It peaked at 7.7% in April and fell to 1% by mid October, Reuters said.",
+      "Exports are the counterweight. LNG feedgas of 20.0 Bcf/d in December compares with 19.6 Bcf/d in November, itself a record. Reuters expects total Lower 48 demand including exports to rise from 130.8 Bcf/d this week to 138.2 Bcf/d next week. Prices are not moving together across the country: NGI says Chicago citygate gas trades about 25% below Henry Hub."
+     ]
+    },
+    {
+     "title": "Who is exposed",
+     "paras": [
+      "Funds short the market carry the most immediate risk if the cold forecast holds. Gas fired plants make about 40% of US power, so utilities and their customers pay for a sustained move. European buyers are exposed from the other side: their storage is 59% full against an 80% norm, and the EU ban on Russian LNG under long term contracts takes effect on January 1, 2027, so the cargoes they replace come partly from the US Gulf Coast. Producers in Appalachia and the Haynesville can lock in higher prices for next winter, where NGI says forwards are back above $3.80."
+     ]
+    },
+    {
+     "title": "What comes next",
+     "paras": [
+      "The EIA publishes its next weekly storage report on Thursday, December 17. The Commodity Weather Group's colder window for the eastern US runs from December 19 to 23. On December 21 comments close on FERC's proposed blanket authorization program for LNG plant expansions, and the EU's Russian LNG ban starts January 1."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Oil & Gas Journal (EIA STEO)",
+     "url": "https://www.ogj.com/general-interest/economics-markets/news/55423792/eia-brent-to-average-85-bbl-in-2027-as-global-oil-inventories-build"
+    },
+    {
+     "name": "Euronews",
+     "url": "https://euronews.com/2026/12/02/eus-russian-lng-bill-hits-10bn-as-import-ban-looms"
+    },
+    {
+     "name": "Beatty & Wozniak",
+     "url": "https://www.bwenergylaw.com/blog/2026/11/cos-face-uncertainty-over-parallel-updates-to-lng-rules/"
+    },
+    {
+     "name": "NGI",
+     "url": "https://www.naturalgasintel.com/news/traders-cast-aside-wimpy-storage-print-send-natural-gas-futures-flying-toward-4/"
+    }
+   ]
+  }
+ },
+ "briefs": [
+  {
+   "id": "money",
+   "segment": "Cross-industry",
+   "setting": "CCUS",
+   "region": "Decatur, Illinois",
+   "headline": "Broadwing, a Google backed gas plant that buries its CO2, closes $2.9 billion of debt and starts construction",
+   "text": "Low Carbon Infrastructure, owned by I Squared Capital, took a final investment decision on December 9 for Broadwing, a 400 MW net gas plant at ADM's Decatur site designed to capture more than 2 million metric tons of CO2 a year, over 90% of its emissions. The CO2 goes more than a mile down into the Mount Simon sandstone at ADM's storage campus. Mizuho and MUFG arranged $2.9 billion of debt, which Bloomberg said priced at 225 basis points over benchmark rates. Google buys most of the power through the MISO grid; ADM takes the rest plus all the steam. Commercial operation is targeted for early 2030.",
+   "why": "It is the first financed test of selling gas power with capture to a data center buyer, and the lending terms are now public.",
+   "sources": [
+    {
+     "name": "POWER",
+     "url": "https://www.powermag.com/google-backed-400-mw-natural-gas-power-plant-with-integrated-ccs-reaches-fid-starts-full-construction/"
+    },
+    {
+     "name": "Construction Review",
+     "url": "https://constructionreviewonline.com/low-carbon-closes-2-9b-financing-starts-construction-on-400-mw-carbon-capture-plant-in-illinois/"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Google agreed in October 2025 to buy most of Broadwing's output, calling it its first corporate deal to support a gas plant with carbon capture. The developer, then called Warwick Carbon Solutions, was bought by I Squared Capital in February 2025, POWER reported. The storage site has a history: ADM suspended one Decatur injection well in 2024 after fluid migrated, and an EPA consent order followed in 2025.",
+       "The deal was one of several Google power moves that month. Power Engineering reported it alongside a $25 billion data center and AI investment across the PJM region over two years, a $4 billion Arkansas data center project and a framework with Brookfield for up to 3,000 MW of US hydropower."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "$2.9 billion of debt for 400 MW of net capacity works out to $7,250 per kilowatt, by our calculation, before any equity. One Mitsubishi M501JAC turbine rated about 452 MW gross drives the plant, with a heat recovery steam generator and no steam turbine, and it supplies more than 1.5 million pounds an hour of steam to ADM. Its air permit requires a 75% greenhouse gas cut for the turbine on a rolling 12 month basis, below the more than 90% capture the design targets."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Google carries the power purchase risk and ADM the storage, steam and remaining power. Mizuho and MUFG lead the debt. Kiewit Power Constructors builds the plant, Mitsubishi Power supplies the turbine and Mitsubishi Heavy Industries the capture system. Cooling water comes from Lake Decatur, which serves about 70,000 residents."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "Construction takes about four years, with commercial operation targeted for early 2030. Two existing storage wells are to be joined by two more, and EPA is considering the additional Class VI wells. Google has described Broadwing as the start of a longer collaboration with the developer, so a second project would show whether the model travels."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Google (October 2025)",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/sustainability/first-carbon-capture-storage-project/"
+     },
+     {
+      "name": "Power Engineering (October 2025)",
+      "url": "https://www.power-eng.com/environmental-emissions/carbon-capture-storage/google-enters-carbon-capture-arena-with-natural-gas-fired-power-plant-in-illinois/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "world",
+   "segment": "Upstream",
+   "setting": "Global supply",
+   "region": "Gulf and global",
+   "headline": "IEA cuts its 2027 oil supply forecast by 1.3 million b/d and shrinks the expected surplus to 2.5 million",
+   "text": "World oil supply fell 2.3 million b/d in November to 103.1 million, 5.1 million below a year earlier, the IEA said in its monthly report on Friday, December 11. Gulf exports dropped almost 1 million b/d to 17.8 million, 28% below prewar levels. Saudi crude output fell 740,000 b/d to 9.25 million and UAE supply 600,000 b/d to 4.6 million. The agency now sees 2027 supply at 106.9 million b/d and a surplus of 2.5 million b/d, down from 3.8 million last month, which it called contingent on Gulf flows. Brent fell 2% to $88.36 on Friday morning.",
+   "why": "If Gulf exports stay at their six month average, the IEA says 2027 turns into a 900,000 b/d deficit.",
+   "sources": [
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/business/energy/2026/12/11/gulf-attacks-wipe-out-oil-supply-recovery-as-saudi-and-uae-output-slumps-iea-says/"
+    },
+    {
+     "name": "Reuters via WNCY",
+     "url": "https://wncy.com/2026/12/11/world-oil-market-to-see-smaller-surplus-in-2027-iea-says/"
+    },
+    {
+     "name": "IEA",
+     "url": "https://www.iea.org/reports/oil-market-report-december-2026"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "A month ago the IEA expected a 2027 surplus of 3.8 million b/d. Since then the forecasts have moved in the same direction. The EIA, on December 8, put 2027 Brent at $85 as global stocks build. Barclays, on December 10, raised its 2027 Brent call to $88 from $85 and put the surplus at only 0.9 million b/d, citing falling inventories and limited US onshore growth."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "Gulf supply fell 1.3 million b/d in November to 26 million. Flows through Hormuz held near 11.8 million b/d, but shipments on the bypass routes fell 880,000 b/d to 6 million, which is where attacks near Fujairah and Sohar bite. Global observed inventories fell 38 million barrels in November: oil on water dropped 95 million barrels while stocks on land rose 57 million, still 419 million below prewar levels.",
+       "For 2027 the IEA raised demand growth to 2.2 million b/d, putting demand at 104.4 million, and cut supply growth to 5.6 million b/d from 6.6 million."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Saudi exports fell 860,000 b/d to 6.5 million and the IEA cut its 2027 Saudi supply estimate by 700,000 b/d to 11.6 million, adding that the cut does not reflect the kingdom's performance. UAE net crude and condensate exports fell 780,000 b/d to 3.1 million, their lowest since May, and Adnoc is exploring up to 30 million barrels of storage in India. Kuwait produced about 2 million b/d, 680,000 below its OPEC+ target. Russia's crude output fell 760,000 b/d as Ukrainian attacks pushed its refining to post Soviet lows. Asian refiners that rely on Gulf grades carry the supply risk; producers in the US, Canada, Argentina and Guyana gain room to sell."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "OPEC+ ministers have put their 2027 production decision on the agenda for June 6, or earlier. The EIA's weekly US inventory data on December 16 shows whether US stocks keep building, and the IEA's January report will show whether November's Gulf losses carried into December."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "Edge Consultancy",
+      "url": "https://edgeconsultancykw.com/iea-omr-december-2026/"
+     },
+     {
+      "name": "MLQ",
+      "url": "https://mlq.ai/news/iea-says-russian-crude-output-fell-760000-barrels-a-day-in-november/"
+     },
+     {
+      "name": "Oil & Gas Journal (EIA STEO)",
+      "url": "https://www.ogj.com/general-interest/economics-markets/news/55423792/eia-brent-to-average-85-bbl-in-2027-as-global-oil-inventories-build"
+     },
+     {
+      "name": "Reuters via BOE Report",
+      "url": "https://boereport.com/2026/12/10/barclays-raises-2027-brent-crude-outlook-to-88-bbl-on-tight-supply-outlook/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "brent",
+   "segment": "Upstream",
+   "setting": "Crude markets",
+   "region": "Global",
+   "headline": "Brent settles at $90.18 as ships avoid Fujairah, and Barclays lifts its 2027 call to $88",
+   "text": "Brent rose 48 cents to $90.18 on Thursday, December 10, after some vessels avoided the UAE port of Fujairah following nearby attacks, while WTI slipped 10 cents to $81.91 for a second daily loss, Reuters reported. Dennis Kissler of BOK Financial said crude was supported by \"tighter shipping numbers out of the Middle East.\" The same day Barclays raised its 2027 Brent forecast to $88 a barrel from $85, set WTI at $82, and cut its expected 2027 surplus to 0.9 million b/d, citing declining inventories, limited US onshore growth and slower growth in Brazil.",
+   "why": "The gap between Brent and WTI has widened past $9, which favors US crude exports.",
+   "sources": [
+    {
+     "name": "The Nation (Reuters)",
+     "url": "https://www.nationthailand.com/news/world/40074501"
+    },
+    {
+     "name": "Reuters via BOE Report",
+     "url": "https://boereport.com/2026/12/10/barclays-raises-2027-brent-crude-outlook-to-88-bbl-on-tight-supply-outlook/"
+    }
+   ]
+  },
+  {
+   "id": "mvp",
+   "segment": "Midstream",
+   "setting": "Gas pipelines",
+   "region": "Appalachia and the Southeast",
+   "headline": "EQT will look at a second Mountain Valley expansion now that the permitting law is in force",
+   "text": "EQT chief executive Toby Rice told the Financial Times the company will consider expanding the Mountain Valley Pipeline again, beyond the MVP Boost project FERC approved last month, Marcellus Drilling News reported on December 8. Rice also said New England pipelines killed in permitting fights could be revived, and argued the new federal permitting law removes a risk premium that he says doubled pipeline construction costs over the past decade. MVP runs 303 miles and carries up to 2 Bcf/d; Boost would add about 500 MMcf/d, with EQT targeting service in 2029.",
+   "why": "No route, size or date is set, but it is the first big Appalachian shipper to name a project after the law passed.",
+   "sources": [
+    {
+     "name": "Marcellus Drilling News",
+     "url": "https://marcellusdrilling.com/2026/12/eqt-eyes-another-mvp-expansion-now-that-permitting-reform-is-law/"
+    },
+    {
+     "name": "Pipeline Journal (July 2025)",
+     "url": "https://www.pipeline-journal.net/news/mountain-valley-pipeline-considers-expansion-amid-rising-energy-demands"
+    }
+   ]
+  },
+  {
+   "id": "makefield",
+   "segment": "Regulation",
+   "setting": "Products pipelines",
+   "region": "Pennsylvania",
+   "headline": "Pennsylvania goes to court to make Sunoco follow its cleanup order for the Upper Makefield jet fuel leak",
+   "text": "Pennsylvania's Department of Environmental Protection filed a court petition to compel Sunoco Pipeline, part of Energy Transfer, to comply with a March administrative order on a jet fuel leak in Upper Makefield, Bucks County, FOX 29 reported on December 8. The leak was confirmed on January 31, 2025. Sunoco estimates about 6,000 gallons escaped; DEP says there is no way to know. A new monitoring well found jet fuel in October, November sampling found it in three wells, and DEP issued a violation notice in November. The township says the Twin Oaks to Newark line is a significant jet fuel source for Newark, LaGuardia and JFK airports.",
+   "why": "A court order gives the state a stronger lever than notices, on a line that feeds three major airports.",
+   "sources": [
+    {
+     "name": "FOX 29 Philadelphia",
+     "url": "https://fox29.com/news/upper-makefield-jet-fuel-leak-dep-files-court-petition-against-sunoco"
+    },
+    {
+     "name": "Pennsylvania DEP",
+     "url": "https://www.pa.gov/agencies/dep/dep-regions/southeast-regional-office/upper-makefield-pipeline"
+    }
+   ]
+  }
+ ],
+ "docket": [
+  {
+   "agency": "International Energy Agency",
+   "action": "December Oil Market Report",
+   "date": "Released Dec 11, 2026",
+   "status": "Published",
+   "means": "2027 supply cut 1.3 million b/d to 106.9 million; surplus 2.5 million b/d, down from 3.8 million.",
+   "source": {
+    "name": "The National",
+    "url": "https://www.thenationalnews.com/business/energy/2026/12/11/gulf-attacks-wipe-out-oil-supply-recovery-as-saudi-and-uae-output-slumps-iea-says/"
+   }
+  },
+  {
+   "agency": "EIA",
+   "action": "Weekly natural gas storage report",
+   "date": "Released Dec 10, 2026",
+   "status": "Published; next report Dec 17",
+   "means": "23 Bcf withdrawal against a 96 Bcf five year average; stocks 4.6% above normal.",
+   "source": {
+    "name": "Barchart via Nasdaq",
+    "url": "https://nasdaq.com/articles/nat-gas-prices-soar-expected-us-cold-spell"
+   }
+  },
+  {
+   "agency": "Low Carbon Infrastructure, ADM and Google",
+   "action": "Final investment decision on the Broadwing gas plant with carbon capture",
+   "date": "Dec 9, 2026",
+   "status": "FID taken; $2.9 billion debt closed",
+   "means": "400 MW net, more than 2 million metric tons of CO2 a year stored; operation targeted early 2030.",
+   "source": {
+    "name": "POWER",
+    "url": "https://www.powermag.com/google-backed-400-mw-natural-gas-power-plant-with-integrated-ccs-reaches-fid-starts-full-construction/"
+   }
+  },
+  {
+   "agency": "Pennsylvania DEP",
+   "action": "Court petition to enforce the Upper Makefield jet fuel cleanup order against Sunoco Pipeline",
+   "date": "Reported Dec 8, 2026",
+   "status": "Filed",
+   "means": "Seeks compliance with a March order; jet fuel found in three monitoring wells in November.",
+   "source": {
+    "name": "FOX 29 Philadelphia",
+    "url": "https://fox29.com/news/upper-makefield-jet-fuel-leak-dep-files-court-petition-against-sunoco"
+   }
+  },
+  {
+   "agency": "Barclays",
+   "action": "2027 oil price forecast",
+   "date": "Dec 10, 2026",
+   "status": "Published",
+   "means": "Brent $88 (from $85), WTI $82; surplus 0.9 million b/d.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/10/barclays-raises-2027-brent-crude-outlook-to-88-bbl-on-tight-supply-outlook/"
+   }
+  },
+  {
+   "agency": "Shell",
+   "action": "Sale of a majority stake in the idled Convent refinery",
+   "date": "Reported Dec 9, 2026",
+   "status": "Final bids due in December; Shell says nothing is confirmed",
+   "means": "Could return 211,000 b/d to service; restart cost put at $1 to $1.5 billion by one source.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/09/shell-in-talks-with-buyers-looking-to-restart-idled-louisiana-refinery-sources-say/"
+   }
+  },
+  {
+   "agency": "Federal Reserve",
+   "action": "Quarter point rate increase",
+   "date": "Dec 9, 2026",
+   "status": "In effect; range 4.00% to 4.25%",
+   "means": "Second increase of 2026; projections point to two more in 2027, which raises project borrowing costs.",
+   "source": {
+    "name": "The Library market report",
+    "url": "https://thelibraryestate.com/futures-options-market-report-oil-settles-lower-as-u-s-stock-builds-beat-forecasts-on-fed-hike-day-dec-9-2026/"
+   }
+  },
+  {
+   "agency": "Kinder Morgan board",
+   "action": "2027 budget: $4.4 billion discretionary spending",
+   "date": "Vote in January 2027",
+   "status": "Preliminary; fourth quarter results expected Jan 20",
+   "means": "Adjusted EPS of $1.50 and a $1.21 annual dividend.",
+   "source": {
+    "name": "Kinder Morgan (Business Wire)",
+    "url": "https://www.financialcontent.com/article/bizwire-2026-12-8-kinder-morgan-announces-2027-financial-outlook"
+   }
+  },
+  {
+   "agency": "FERC",
+   "action": "Southern Natural Gas Southeast Connector, $7.6 billion",
+   "date": "Pre filing planned Q4 2026",
+   "status": "Not yet certificated; application due Q3 2027",
+   "means": "Up to 2.6 Bcf/d and about 470 miles; another 1 Bcf/d under discussion.",
+   "source": {
+    "name": "Kinder Morgan Southeast Connector fact sheet",
+    "url": "https://www.kindermorgan.com/getattachment/b5350ca3-5ceb-4b3b-bb90-3caf41110bd2/11-06-26-Southeast-Connector-Fact-Sheet.pdf?lang=en-US"
+   }
+  },
+  {
+   "agency": "White House and New York",
+   "action": "Williams' Constitution Pipeline, 125 miles",
+   "date": "Reported Dec 9, 2026",
+   "status": "Federal support; New York objections and buyers unresolved",
+   "means": "Would carry Pennsylvania gas into New York.",
+   "source": {
+    "name": "OK Energy Today",
+    "url": "https://okenergytoday.com/2026/12/white-house-supports-williams-constitution-pipeline-effort-in-new-york/"
+   }
+  },
+  {
+   "agency": "Boardwalk Pipelines (Texas Gas Transmission)",
+   "action": "Final investment decision on the Borealis Market Leg; binding open seasons for Borealis and Midland storage",
+   "date": "Dec 7, 2026",
+   "status": "FID taken; open seasons running; FERC pre filing next",
+   "means": "More than 400 MMcf/d under 20 year contracts, up to 1.75 Bcf/d; service Dec 1, 2029.",
+   "source": {
+    "name": "Boardwalk Pipelines",
+    "url": "https://www.prnewswire.com/news-releases/boardwalk-reaches-final-investment-decision-and-announces-open-seasons-on-borealis-and-midland-storage-projects-to-expand-energy-access-across-midwest-and-southeast-302959486.html"
+   }
+  },
+  {
+   "agency": "US Treasury (OFAC) and State Department",
+   "action": "Sanctions on the Baranskyi network and two tankers moving Iranian oil",
+   "date": "Dec 8, 2026",
+   "status": "In effect",
+   "means": "Counterparties face blocking and secondary sanctions risk.",
+   "source": {
+    "name": "WBTV",
+    "url": "https://www.wbtv.com/2026/12/08/us-sanctions-shipping-network-over-iranian-oil-treasury-says/"
+   }
+  },
+  {
+   "agency": "EIA",
+   "action": "December Short-Term Energy Outlook",
+   "date": "Released Dec 8, 2026",
+   "status": "Published",
+   "means": "Brent $85 and Henry Hub $2.91 in 2027; US crude 14.3 million b/d.",
+   "source": {
+    "name": "Oil & Gas Journal",
+    "url": "https://www.ogj.com/general-interest/economics-markets/news/55423792/eia-brent-to-average-85-bbl-in-2027-as-global-oil-inventories-build"
+   }
+  },
+  {
+   "agency": "FERC",
+   "action": "WBI Energy application for the Bakken East pipeline",
+   "date": "Filed Dec 3, 2026",
+   "status": "Pending",
+   "means": "1.4 Bcf/d, about 350 miles, $2.8 to $3.1 billion; phase one late 2029.",
+   "source": {
+    "name": "MDU Resources",
+    "url": "https://www.prnewswire.com/news-releases/wbi-energy-files-ferc-application-for-bakken-east-pipeline-project-302957227.html"
+   }
+  },
+  {
+   "agency": "Competition Bureau (Canada)",
+   "action": "Ovintiv's C$1.7 billion purchase of CSV Midstream Solutions from Northleaf",
+   "date": "Announced Dec 7, 2026",
+   "status": "Pending; cannot close before Jan 4, 2027",
+   "means": "Five processing plants and one compression facility, 650 MMcf/d gross; close expected in Q1 2027.",
+   "source": {
+    "name": "Ovintiv",
+    "url": "https://investor.ovintiv.com/2026-12-07-Ovintiv-Announces-Agreement-to-Acquire-CSV-Midstream-Solutions-Corp"
+   }
+  },
+  {
+   "agency": "Regulators and BKV",
+   "action": "BKV's $2 billion purchase of SM Energy's remaining South Texas assets",
+   "date": "Announced Dec 7, 2026",
+   "status": "Pending; close expected Q1 2027",
+   "means": "About 46,000 boe/d in Webb and Dimmit counties; BKV is selling $475 million of stock.",
+   "source": {
+    "name": "SM Energy via BOE Report",
+    "url": "https://boereport.com/2026/12/07/sm-energy-to-divest-remaining-south-texas-assets-for-2-billion/"
+   }
+  },
+  {
+   "agency": "Avenrock Energy and Artis Exploration",
+   "action": "Acquisition of Artis, about 15,000 boe/d in the East Shale Duvernay",
+   "date": "Announced Dec 7, 2026",
+   "status": "Agreed; closing date not given",
+   "means": "Avenrock becomes the largest private Duvernay operator.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/07/carlyle-backed-avenrock-to-buy-canadas-artis-exploration/"
+   }
+  },
+  {
+   "agency": "California Public Utilities Commission",
+   "action": "Proposed decision allowing Rockpoint Gas Storage to take control of Wild Goose and Lodi storage",
+   "date": "Issued by Dec 7, 2026",
+   "status": "Proposed; final vote expected at the next regular meeting",
+   "means": "The application was unopposed; Rockpoint owns about 283 Bcf of storage across six facilities.",
+   "source": {
+    "name": "Rockpoint Gas Storage via BOE Report",
+    "url": "https://boereport.com/2026/12/07/rockpoint-gas-storage-inc-announces-receipt-of-proposed-decision-by-california-public-utilities-commission-regarding-potential-future-acquisition-of-controlling-interest-in-wild-goose-and-lodi/"
+   }
+  },
+  {
+   "agency": "National Petroleum Council (DOE)",
+   "action": "2026 Produced Water Report",
+   "date": "Released Dec 7, 2026",
+   "status": "Published",
+   "means": "Warns of localized Permian production impacts within five years without basin scale water management.",
+   "source": {
+    "name": "S&P Global",
+    "url": "https://www.spglobal.com/energy/en/news-research/latest-news/electric-power/120726-permian-basin-oil-output-faces-threat-from-water-disposal-crunch-npc-report"
+   }
+  },
+  {
+   "agency": "US Department of Energy",
+   "action": "Strategic Petroleum Reserve releases under a 172 million barrel agreement",
+   "date": "Reported Dec 7, 2026",
+   "status": "Ongoing; stocks at 267.1 million barrels",
+   "means": "Lowest level in records back to 1982.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/07/oil-stocks-in-us-strategic-petroleum-reserve-fall-to-lowest-level-on-record/"
+   }
+  },
+  {
+   "agency": "Saudi Aramco",
+   "action": "January official selling prices",
+   "date": "Set Dec 5, 2026",
+   "status": "Published",
+   "means": "Arab Light to Asia cut $1 to $8 below Oman/Dubai, lowest since at least 2003; Europe grades down $1; North America unchanged.",
+   "source": {
+    "name": "Mint via MENAFN (Reuters)",
+    "url": "https://menafn.com/1112073145/US-Iran-War-Saudi-Arabia-Cuts-January-Crude-Prices-For-Asia-To-Decades-Low-Says-Report"
+   }
+  },
+  {
+   "agency": "QatarEnergy",
+   "action": "Force majeure on LNG supply declared in March; North Field South and West delayed",
+   "date": "Stated Dec 5, 2026",
+   "status": "In force; extended as shipping conditions require",
+   "means": "North Field East start still expected in the first half of 2027; two Ras Laffan trains back by mid to late 2029.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/05/hormuz-disruption-to-delay-qatars-north-field-expansion-minister-says/"
+   }
+  },
+  {
+   "agency": "FERC",
+   "action": "Certificate for Energy Transfer's 17.8 mile Green Chile lateral to Oracle's Project Jupiter",
+   "date": "Expedited approval requested Dec 3, 2026",
+   "status": "Pending; EA issued Sep 4",
+   "means": "Up to 400 MMcf/d; target service Feb 1, 2027. New Mexico's attorney general seeks a full EIS.",
+   "source": {
+    "name": "Transport Topics (Bloomberg)",
+    "url": "https://www.ttnews.com/articles/energy-transfer-seeks-approval"
+   }
+  },
+  {
+   "agency": "Saturn Oil & Gas and Baytex Energy",
+   "action": "Sale of Baytex's Viking assets to Saturn for C$253 million",
+   "date": "Announced Dec 4, 2026",
+   "status": "Pending; close expected around Dec 18",
+   "means": "About 9,600 boe/d changes hands; Baytex adds C$125 million to 2027 buybacks.",
+   "source": {
+    "name": "BOE Report",
+    "url": "https://boereport.com/2026/12/04/boe-report-daily-wrap-saturns-253-million-viking-acquisition-bps-oil-sands-exit-and-major-canadian-lng-developments/"
+   }
+  },
+  {
+   "agency": "Tidewater Midstream shareholders",
+   "action": "Share issuance to buy the rest of Tidewater Renewables, 0.88 shares each",
+   "date": "Meeting Dec 14, 2026",
+   "status": "Proxy advisers recommend approval",
+   "means": "Consolidates the renewable diesel unit into the midstream parent.",
+   "source": {
+    "name": "BOE Report",
+    "url": "https://boereport.com/2026/12/04/boe-report-daily-wrap-saturns-253-million-viking-acquisition-bps-oil-sands-exit-and-major-canadian-lng-developments/"
+   }
+  },
+  {
+   "agency": "US Congress",
+   "action": "Senate passed manager's amendment revising the permitting law's National Historic Preservation Act changes",
+   "date": "House vote reported Dec 10, 2026",
+   "status": "House passed the changes and sent them to the president, The Hill reported",
+   "means": "Addresses tribal concerns; the law's historic preservation terms could change.",
+   "source": {
+    "name": "The Hill",
+    "url": "https://thehill.com/policy/energy-environment/6269638-baaja-permitting-reform-tribes-data-centers/"
+   }
+  },
+  {
+   "agency": "Capital Power shareholders and regulators",
+   "action": "Apollo Funds and CPP Investments acquisition of Capital Power, C$85 a share",
+   "date": "Announced Dec 3, 2026",
+   "status": "Pending",
+   "means": "Expected to close in the second half of 2027.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/03/apollo-funds-cpp-investments-to-buy-capital-power-in-9-8-billion-deal/"
+   }
+  },
+  {
+   "agency": "European Union",
+   "action": "Ban on Russian LNG under existing long term contracts",
+   "date": "From Jan 1, 2027",
+   "status": "Scheduled",
+   "means": "EU ports took about 81% of Yamal deliveries by volume this year; buyers must replace them.",
+   "source": {
+    "name": "Euronews",
+    "url": "https://euronews.com/2026/12/02/eus-russian-lng-bill-hits-10bn-as-import-ban-looms"
+   }
+  },
+  {
+   "agency": "Papua New Guinea government and partners",
+   "action": "Final investment decision on the $14.5 billion Papua LNG project",
+   "date": "Target Dec 15, 2026",
+   "status": "Lakatoi has sold its full 2.4 mtpa after a 15 year Marubeni deal on Dec 8; TotalEnergies expects FID in the coming weeks",
+   "means": "Exxon Mobil is taking over as operator; TotalEnergies and Santos are partners.",
+   "source": {
+    "name": "Offshore Technology",
+    "url": "https://offshore-technology.com/news/marubeni-papua-lng-project-deal"
+   }
+  },
+  {
+   "agency": "FTC/DOJ (HSR) and Kinetik shareholders",
+   "action": "Targa Resources' $13.3 billion acquisition of Kinetik",
+   "date": "Announced Nov 30, 2026",
+   "status": "Pending",
+   "means": "Needs the HSR waiting period to end and a Kinetik vote; close expected in Q1 2027.",
+   "source": {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/company-news/targa-resources-to-acquire-kinetik-in-133b-cashstock-deal-93CH-5055353"
+   }
+  },
+  {
+   "agency": "US Treasury (OFAC) and DFC",
+   "action": "Sale of Lukoil International to a consortium led by Eldridge",
+   "date": "Agreed Nov 25, 2026",
+   "status": "Agreement reached; OFAC review before and after closing",
+   "means": "Securities swap worth about $10 billion; DFC to hold 17.5%; officials say over $3.5 billion for the US; closing could take a year. OFAC authorization for talks on Kazakh assets runs to Dec 19.",
+   "source": {
+    "name": "AP via Transport Topics",
+    "url": "https://ttnews.com/articles/us-deal-assets-russia-lukoil"
+   }
+  },
+  {
+   "agency": "Norway Ministry of Energy",
+   "action": "Approval of Vår Energi's purchase of ConocoPhillips Skandinavia and the Teesside operator",
+   "date": "Agreed Nov 23, 2026",
+   "status": "Pending approval",
+   "means": "Closing expected by the end of the first quarter of 2027.",
+   "source": {
+    "name": "ConocoPhillips release",
+    "url": "https://www.conocophillips.com/news-media/story/conocophillips-announces-agreement-to-sell-norway-business-and-teesside-asset-to-var-energi-2/"
+   }
+  },
+  {
+   "agency": "NUPRC (Nigeria)",
+   "action": "2026 licensing round, 40 blocks",
+   "date": "Registration until Jan 15, 2027",
+   "status": "Open",
+   "means": "Pre-bid conference in Lagos on December 16.",
+   "source": {
+    "name": "BusinessDay",
+    "url": "https://businessday.ng/energy/article/nuprc-opens-portal-for-2026-oil-bid-round-as-40-blocks-go-on-offer/"
+   }
+  },
+  {
+   "agency": "BOEM",
+   "action": "Next Gulf of America lease sale required under the One Big Beautiful Bill Act",
+   "date": "By Mar 15, 2027",
+   "status": "Required by statute",
+   "means": "The law calls for at least two Gulf sales a year through 2039, by March 15 and August 15.",
+   "source": {
+    "name": "boem.gov",
+    "url": "https://www.boem.gov/oil-gas-energy/leasing/proposed-nos-bbg-3"
+   }
+  },
+  {
+   "agency": "FERC",
+   "action": "Blanket authorization program for LNG plants (RM26-2-001)",
+   "date": "Proposed Oct 15, 2026",
+   "status": "Comments due Dec 21",
+   "means": "60 or 90 day prior notice for in footprint growth and new trains, tanks or berths.",
+   "source": {
+    "name": "Beatty & Wozniak",
+    "url": "https://www.bwenergylaw.com/blog/2026/11/cos-face-uncertainty-over-parallel-updates-to-lng-rules/"
+   }
+  },
+  {
+   "agency": "PHMSA",
+   "action": "Revision of LNG safety rules, 49 CFR Part 193 (PHMSA-2019-0091)",
+   "date": "Proposed Oct 28, 2026",
+   "status": "Comments due Jan 4, 2027",
+   "means": "Adopts NFPA 59A (2026); siting provisions apply five years after publication.",
+   "source": {
+    "name": "Beatty & Wozniak",
+    "url": "https://www.bwenergylaw.com/blog/2026/11/cos-face-uncertainty-over-parallel-updates-to-lng-rules/"
+   }
+  },
+  {
+   "agency": "India DGH",
+   "action": "Revised terms for 18 deepwater and ultra deepwater blocks",
+   "date": "Issued Nov 26, 2026",
+   "status": "Bids due Dec 17",
+   "means": "Revenue share holiday in seven blocks and up to 50% drilling cost support.",
+   "source": {
+    "name": "Business Today",
+    "url": "https://businesstoday.in/latest/corporate/story/eight-deadline-extensions-150-million-per-well-why-india-is-sweetening-offshore-oil-exploration-deals-570150-2026-11-30"
+   }
+  }
+ ],
+ "basins": [
+  {
+   "name": "US Lower 48",
+   "setting": "Onshore gas",
+   "line": "December output 115.33 Bcf/d, a record pace.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/10/us-natgas-prices-hit-10-month-high-as-lng-flows-demand-rise/"
+   }
+  },
+  {
+   "name": "US Gulf Coast",
+   "setting": "LNG export",
+   "line": "Feedgas averaging a record 20.0 Bcf/d.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/10/us-natgas-prices-hit-10-month-high-as-lng-flows-demand-rise/"
+   }
+  },
+  {
+   "name": "Appalachia",
+   "setting": "Gas pipelines",
+   "line": "EQT weighs another MVP expansion.",
+   "source": {
+    "name": "Marcellus Drilling News",
+    "url": "https://marcellusdrilling.com/2026/12/eqt-eyes-another-mvp-expansion-now-that-permitting-reform-is-law/"
+   }
+  },
+  {
+   "name": "Illinois Basin",
+   "setting": "CCUS",
+   "line": "Broadwing FID; 2 Mt of CO2 a year.",
+   "source": {
+    "name": "POWER",
+    "url": "https://www.powermag.com/google-backed-400-mw-natural-gas-power-plant-with-integrated-ccs-reaches-fid-starts-full-construction/"
+   }
+  },
+  {
+   "name": "Saudi Arabia",
+   "setting": "Onshore crude",
+   "line": "Crude output down 740,000 b/d to 9.25M.",
+   "source": {
+    "name": "The National",
+    "url": "https://www.thenationalnews.com/business/energy/2026/12/11/gulf-attacks-wipe-out-oil-supply-recovery-as-saudi-and-uae-output-slumps-iea-says/"
+   }
+  },
+  {
+   "name": "Russia",
+   "setting": "Onshore crude",
+   "line": "Crude output down 760,000 b/d in November.",
+   "source": {
+    "name": "MLQ",
+    "url": "https://mlq.ai/news/iea-says-russian-crude-output-fell-760000-barrels-a-day-in-november/"
+   }
+  }
+ ],
+ "leader": {
+  "week_of": "Week of December 7, 2026",
+  "name": "Saad Sherida al-Kaabi",
+  "role": "Minister of State for Energy Affairs, Qatar, and president and chief executive, QatarEnergy",
+  "summary": "Kaabi runs both Qatar's energy policy and its state LNG producer. At the Doha Forum on December 5 he said Hormuz shipping disruption is delaying the South and West phases of the North Field expansion, while North Field East still targets a first half 2027 start and repairs to two damaged Ras Laffan trains run to 2029.",
+  "path": "He joined what was then Qatar Petroleum in 1986 as a student and earned a bachelor's degree in petroleum and natural gas engineering from Pennsylvania State University in 1991. He worked in reservoir and field development, became manager of gas development responsible for the North Field, and led the Oil and Gas Ventures Directorate from 2006. He became managing director, president and CEO in 2014 and was named Minister of State for Energy Affairs in November 2018.",
+  "why": "His timetable for Qatar's 77 to 142 million ton a year expansion shapes how much room US LNG projects have to sell into, and QatarEnergy is also a partner in Golden Pass and a buyer from Cheniere.",
+  "sources": [
+   {
+    "name": "Qatar Government Communications Office",
+    "url": "https://www.gco.gov.qa/en/ministries/minister-of-state-for-energy-affairs/"
+   },
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Saad_Sherida_al-Kaabi"
+   },
+   {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/05/hormuz-disruption-to-delay-qatars-north-field-expansion-minister-says/"
+   },
+   {
+    "name": "Enterprise AM",
+    "url": "https://enterpriseam.com/infrastructure/2026/12/02/qatars-new-lng-carriers-are-outpacing-its-exports-while-us-supply-that-avoids-hormuz-runs-late/"
+   }
+  ]
+ },
+ "events": [
+  {
+   "when": "Feb 2 to 4, 2027",
+   "name": "SPE Hydraulic Fracturing Technology Conference",
+   "where": "The Woodlands, Texas",
+   "note": "Completions and frac technology",
+   "url": "https://www.spe-events.org/hydraulicfracturing/about-the-conference"
+  },
+  {
+   "when": "Feb 3 to 5, 2027",
+   "name": "NAPE Summit",
+   "where": "Houston",
+   "note": "The upstream deal floor",
+   "url": "https://napeexpo.com/summit/exhibit"
+  },
+  {
+   "when": "Feb 8 to 11, 2027",
+   "name": "Produced Water Society 37th Annual Conference",
+   "where": "Sugar Land, Texas",
+   "note": "Water handling, disposal, reuse and minerals",
+   "url": "https://producedwatersociety.com/"
+  },
+  {
+   "when": "Mar 8 to 12, 2027",
+   "name": "CERAWeek by S&P Global",
+   "where": "Houston",
+   "note": "Executive conference; dates as listed by the organizer",
+   "url": "https://baxtel.com/events/ceraweek-2027"
+  },
+  {
+   "when": "May 3 to 5, 2027",
+   "name": "OTC with URTeC",
+   "where": "NRG Park, Houston",
+   "note": "Offshore and unconventional technology, co-located",
+   "url": "https://otcnet.org/"
+  },
+  {
+   "when": "Jun 6, 2027",
+   "name": "43rd OPEC and non-OPEC Ministerial Meeting",
+   "where": "OPEC+ ministers",
+   "note": "Decision on 2027 production levels, or earlier",
+   "url": "https://upstox.com/news/business-news/latest-updates/opec-fails-to-agree-on-2027-output-levels-defers-decision-to-june/article-204138"
+  },
+  {
+   "when": "Aug 3 to 5, 2027",
+   "name": "PWS Permian Basin Conference",
+   "where": "Bush Convention Center, Midland",
+   "note": "Produced water in the Permian",
+   "url": "https://producedwatersociety.com/"
+  },
+  {
+   "when": "Sep 14 to 17, 2027",
+   "name": "Gastech",
+   "where": "George R. Brown Convention Center, Houston",
+   "note": "Gas, LNG and hydrogen",
+   "url": "https://chemxplore.com/events/2027-gastech"
+  }
+ ],
+ "social": {
+  "kicker": "Morning: the flow",
+  "format": "timeline",
+  "headline": "US gas futures hit a 10 month high",
+  "points": [
+   "Up 8.9% in one session",
+   "LNG feedgas: record 20 Bcf/d",
+   "Storage pull: 23 Bcf, not 96"
+  ],
+  "watch": "EIA storage report, December 17.",
+  "stat": {
+   "value": "8.9%",
+   "label": "One day gain in January Henry Hub futures on December 10, the biggest move to a 10 month high."
+  },
+  "timeline": [
+   {
+    "when": "Jan 30",
+    "what": "Last close this high for front month gas"
+   },
+   {
+    "when": "Dec 10",
+    "what": "January futures jump 32.6 cents, or 8.9%"
+   },
+   {
+    "when": "Dec 17",
+    "what": "Next EIA weekly storage report"
+   },
+   {
+    "when": "Dec 19 to 23",
+    "what": "Forecast turns colder across the eastern US"
+   }
+  ],
+  "caption": "US natural gas futures jumped 8.9% on Thursday to their highest level in more than 10 months. Barchart tied it to colder forecasts for the East and funds covering their biggest short bet in almost seven years.\n\nThe storage number was bearish: only 23 Bcf left storage last week, against a normal 96. Traders bought anyway, because LNG plants are pulling a record 20 Bcf/d.\n\nNext test: the EIA storage report on December 17.\n\nPrices and the full read: uticamidstream.com\n\n#NaturalGas #HenryHub #LNG #EnergyMarkets #OilAndGas"
+ },
+ "social_slots": {
+  "midday": {
+   "kicker": "Midday: the money",
+   "format": "number",
+   "headline": "$2.9 billion for a gas plant that buries its CO2",
+   "points": [
+    "400 MW in Decatur, Illinois",
+    "Google buys most of the power",
+    "Online early 2030"
+   ],
+   "watch": "Construction runs about four years.",
+   "stat": {
+    "value": "$2.9B",
+    "label": "Debt raised for Broadwing, a 400 MW Illinois gas plant built to capture its CO2."
+   },
+   "caption": "Who pays for a gas plant that buries its own carbon? In Decatur, Illinois, Mizuho and MUFG arranged $2.9 billion of debt for Broadwing, and Google is buying most of the power.\n\nThe 400 MW plant is designed to capture more than 2 million tonnes of CO2 a year and inject it more than a mile down at ADM's storage site. Power is due in early 2030.\n\nuticamidstream.com\n\n#CarbonCapture #CCUS #DataCenters #NaturalGas #Energy"
+  },
+  "evening": {
+   "kicker": "Evening: the world",
+   "format": "versus",
+   "headline": "The IEA's 2027 oil glut just got smaller",
+   "points": [
+    "Supply forecast cut 1.3M b/d",
+    "Gulf exports 28% below prewar",
+    "Saudi output down 740,000 b/d"
+   ],
+   "watch": "OPEC+ decides 2027 output by June 6.",
+   "stat": {
+    "value": "2.5M b/d",
+    "label": "The IEA's new 2027 oil surplus forecast, down from 3.8 million b/d a month ago."
+   },
+   "versus": {
+    "title": "IEA 2027 oil surplus forecast",
+    "a": {
+     "label": "November report",
+     "value": "3.8M b/d",
+     "n": 3.8
+    },
+    "b": {
+     "label": "December report",
+     "value": "2.5M b/d",
+     "n": 2.5
+    },
+    "note": "Gulf exports ran 28% below prewar levels in November. The IEA calls the surplus fragile."
+   },
+   "caption": "The IEA cut its 2027 world oil supply forecast by 1.3 million barrels a day on Friday, shrinking the surplus it expects to 2.5 million b/d from 3.8 million. Attacks in the Gulf and Russia drove the change.\n\nSaudi crude output fell 740,000 b/d in November and Gulf exports ran 28% below prewar levels. If those exports stay at their six month average, the IEA says 2027 flips to a deficit.\n\nDetails and sources: uticamidstream.com\n\n#OilPrices #IEA #CrudeOil #MiddleEast #OilAndGas"
+  }
+ }
+}

@@ -3,13 +3,12 @@
 > A free daily read on oil and gas from wellhead to market: prices, stocks, pipelines, policy, projects and people, with every fact sourced and dated. Each edition has a price board (crude, gas, products and calculated spreads), market and stock notes, a lead story traced through upstream, midstream, downstream and the market, briefs by segment, a regulatory docket, basin watch, a weekly leader profile and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [Shell seeks a buyer to restart its idled 211,000 b/d Convent refinery in Louisiana, Reuters reports](https://uticamidstream.com/): December 10, 2026. Shell could put a 211,000 barrel a day Louisiana refinery back to work, six years after closing it. Reuters reports final bids for a majority stake in Convent are due this month. Shell says nothing is decided.
-- [Midstream: Kinder Morgan plans $4.4 billion of 2027 growth spending as its backlog holds at $14.4 billion](https://uticamidstream.com/news/2026-12-10/kinder-morgan-plans-4-4-billion-of-2027-growth-spending-as-its-backlog.html)
-- [Cross-industry: Watery Venezuelan crude sends some US refiners back to Canadian barrels](https://uticamidstream.com/news/2026-12-10/watery-venezuelan-crude-sends-some-us-refiners-back-to-canadian-barrels.html)
-- [Downstream: Brent drops to $89.70 as US diesel stocks jump 5.9 million barrels in a week](https://uticamidstream.com/news/2026-12-10/brent-drops-to-89-70-as-us-diesel-stocks-jump-5-9-million-barrels-in-a.html)
-- [Upstream: Chevron plans to hold the Permian flat through the 2030s while Exxon keeps growing](https://uticamidstream.com/news/2026-12-10/chevron-plans-to-hold-the-permian-flat-through-the-2030s-while-exxon.html)
-- [Regulation: White House says the new permitting law can revive Williams' Constitution gas line into New York](https://uticamidstream.com/news/2026-12-10/white-house-says-the-new-permitting-law-can-revive-williams.html)
-- [Midstream: Tankers wait offshore as attacks slow the shuttle trade at Fujairah and Sohar](https://uticamidstream.com/news/2026-12-10/tankers-wait-offshore-as-attacks-slow-the-shuttle-trade-at-fujairah-and.html)
+- [US gas futures jump 8.9% to a 10 month high as LNG plants draw a record 20 Bcf/d](https://uticamidstream.com/): December 11, 2026. US natural gas futures jumped 8.9% on Thursday to their highest level in more than 10 months. Barchart tied it to colder forecasts for the East and funds covering their biggest short bet in almost seven years.
+- [Cross-industry: Broadwing, a Google backed gas plant that buries its CO2, closes $2.9 billion of debt and starts construction](https://uticamidstream.com/news/2026-12-11/broadwing-a-google-backed-gas-plant-that-buries-its-co2-closes-2-9.html)
+- [Upstream: IEA cuts its 2027 oil supply forecast by 1.3 million b/d and shrinks the expected surplus to 2.5 million](https://uticamidstream.com/news/2026-12-11/iea-cuts-its-2027-oil-supply-forecast-by-1-3-million-b-d-and-shrinks.html)
+- [Upstream: Brent settles at $90.18 as ships avoid Fujairah, and Barclays lifts its 2027 call to $88](https://uticamidstream.com/news/2026-12-11/brent-settles-at-90-18-as-ships-avoid-fujairah-and-barclays-lifts-its.html)
+- [Midstream: EQT will look at a second Mountain Valley expansion now that the permitting law is in force](https://uticamidstream.com/news/2026-12-11/eqt-will-look-at-a-second-mountain-valley-expansion-now-that-the.html)
+- [Regulation: Pennsylvania goes to court to make Sunoco follow its cleanup order for the Upper Makefield jet fuel leak](https://uticamidstream.com/news/2026-12-11/pennsylvania-goes-to-court-to-make-sunoco-follow-its-cleanup-order-for.html)
 
 ## About
 - [How we work](https://uticamidstream.com/method.html)
@@ -18,6 +17,7 @@
 - [Sitemap](https://uticamidstream.com/sitemap.xml)
 
 ## Recent editions
+- [December 11, 2026: US gas futures jump 8.9% to a 10 month high as LNG plants draw a record 20 Bcf/d](https://uticamidstream.com/archive/2026-12-11.html)
 - [December 10, 2026: Shell seeks a buyer to restart its idled 211,000 b/d Convent refinery in Louisiana, Reuters reports](https://uticamidstream.com/archive/2026-12-10.html)
 - [December 9, 2026: Boardwalk commits to Borealis, opening a new firm route south for Appalachian gas by 2029](https://uticamidstream.com/archive/2026-12-09.html)
 - [December 8, 2026: Ovintiv buys the Montney gas plants it already fills, paying Northleaf US$1.2 billion](https://uticamidstream.com/archive/2026-12-08.html)
