@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10",
-  "updated_by": "seed (Raj, Dec 10, 2026)",
+  "updated": "2026-12-11",
+  "updated_by": "Daily trend and keyword tracker",
   "about": "Shared keyword and tagging bank for every brand's social posts. Raj, Dec 10, 2026: focus on tagging and keywords so posts are searchable and show up in their categories; keep tracking trends and keywords and use them in tags, hashtags and the content itself. Posting tasks read this file before writing captions. The daily trend tracker task rewrites the trending sections; the core sections change only when the weekly benchmark finds something better.",
   "rules": [
     "SEARCH LINE: the first sentence carries the plain words a reader would type into search: the company name, the place, the topic (for example 'produced water', 'desalination', 'Permian', 'Fed rate hike', 'kids science activity'). Never stuff keywords; it must read like a person wrote it.",
@@ -13,41 +13,434 @@
   "brands": {
     "fiopoin": {
       "name": "FIOPO Intelligence",
-      "core_hashtags": ["#Markets", "#Economy", "#Investing", "#StockMarket", "#Business", "#FinancialNews", "#GlobalMarkets"],
-      "topic_hashtags": ["#FederalReserve", "#InterestRates", "#Inflation", "#Earnings", "#MergersAndAcquisitions", "#PrivateEquity", "#OilPrices", "#AI", "#Semiconductors", "#Tariffs", "#Bonds", "#Crypto"],
-      "search_phrases": ["stock market today", "Fed rate decision", "earnings report", "biggest deals this week", "oil price today", "inflation report", "what moved markets"],
-      "trending": []
+      "core_hashtags": [
+        "#Markets",
+        "#Economy",
+        "#Investing",
+        "#StockMarket",
+        "#Business",
+        "#FinancialNews",
+        "#GlobalMarkets"
+      ],
+      "topic_hashtags": [
+        "#FederalReserve",
+        "#InterestRates",
+        "#Inflation",
+        "#Earnings",
+        "#MergersAndAcquisitions",
+        "#PrivateEquity",
+        "#OilPrices",
+        "#AI",
+        "#Semiconductors",
+        "#Tariffs",
+        "#Bonds",
+        "#Crypto"
+      ],
+      "search_phrases": [
+        "stock market today",
+        "Fed rate decision",
+        "earnings report",
+        "biggest deals this week",
+        "oil price today",
+        "inflation report",
+        "what moved markets"
+      ],
+      "trending": [
+        {
+          "term": "Fed rate hike",
+          "hashtag": "#FederalReserve",
+          "why": "The Fed raised its target range to 4.00% to 4.25% on Dec 9 and signaled more hikes",
+          "source": "https://www.opb.org/article/2026/12/09/federal-reserve-raises-interest-rate-despite-trump-pressure/",
+          "date": "2026-12-11"
+        },
+        {
+          "term": "mortgage rates",
+          "hashtag": "#MortgageRates",
+          "why": "Lenders and buyers are reading what the Dec 9 hike means for home loans",
+          "source": "https://themortgagereports.com/138336/fed-rate-decision-december-2026-mortgage-rates",
+          "date": "2026-12-11"
+        },
+        {
+          "term": "Kevin Warsh dot plot",
+          "hashtag": "#Fed",
+          "why": "Fed Chair Warsh said the dot plot stays until the Fed settles on a different practice",
+          "source": "https://www.mpamag.com/us/mortgage-industry/industry-trends/warsh-fed-removed-second-dose-of-accommodation-with-hike/600548",
+          "date": "2026-12-11"
+        },
+        {
+          "term": "Nvidia 10-Q export fines",
+          "hashtag": "#Nvidia",
+          "why": "Nvidia's late Dec 9 filing warned fines could be material and cut Jensen Huang's salary to $1",
+          "source": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
+          "date": "2026-12-11"
+        },
+        {
+          "term": "Melrose takeover bid",
+          "hashtag": "#Melrose",
+          "why": "Advent and Bain proposed £8.8 billion for the UK aircraft parts maker",
+          "source": "https://finchannel.com/melrose-shares-surge-as-advent-and-bain-propose-8-8-billion-takeover-package/144721/american-business-trends/stock-prices/2026/12/",
+          "date": "2026-12-11"
+        },
+        {
+          "term": "private equity buyout",
+          "hashtag": "#PrivateEquity",
+          "why": "Advent and Bain's Melrose proposal puts a UK take private in the headlines this week",
+          "source": "https://finchannel.com/melrose-shares-surge-as-advent-and-bain-propose-8-8-billion-takeover-package/144721/american-business-trends/stock-prices/2026/12/",
+          "date": "2026-12-11"
+        },
+        {
+          "term": "existing home sales",
+          "hashtag": "#HousingMarket",
+          "why": "FIOPO's Dec 10 edition paired the hike with home sales at their lowest since 2010",
+          "source": "https://www.realestatenews.com/2026/12/09/lower-inflation-key-to-helping-struggling-housing-market-fed-says",
+          "date": "2026-12-11"
+        }
+      ]
     },
     "uticamidstream": {
       "name": "Utica Midstream",
-      "core_hashtags": ["#OilAndGas", "#Midstream", "#Energy", "#NaturalGas", "#CrudeOil"],
-      "topic_hashtags": ["#Permian", "#LNG", "#Pipelines", "#Upstream", "#Downstream", "#Refining", "#OPEC", "#ProducedWater", "#Offshore", "#Utica", "#Appalachia", "#EnergyMarkets"],
-      "search_phrases": ["oil and gas news today", "pipeline project", "LNG export", "Permian production", "natural gas prices", "midstream deal", "Utica shale"],
-      "trending": []
+      "core_hashtags": [
+        "#OilAndGas",
+        "#Midstream",
+        "#Energy",
+        "#NaturalGas",
+        "#CrudeOil"
+      ],
+      "topic_hashtags": [
+        "#Permian",
+        "#LNG",
+        "#Pipelines",
+        "#Upstream",
+        "#Downstream",
+        "#Refining",
+        "#OPEC",
+        "#ProducedWater",
+        "#Offshore",
+        "#Utica",
+        "#Appalachia",
+        "#EnergyMarkets"
+      ],
+      "search_phrases": [
+        "oil and gas news today",
+        "pipeline project",
+        "LNG export",
+        "Permian production",
+        "natural gas prices",
+        "midstream deal",
+        "Utica shale"
+      ],
+      "trending": [
+        {
+          "term": "Shell Convent refinery",
+          "hashtag": "#Refining",
+          "why": "Reuters reported final bids for a stake in Shell's idled 211,000 b/d Louisiana refinery are due this month",
+          "source": "https://boereport.com/2026/12/09/shell-in-talks-with-buyers-looking-to-restart-idled-louisiana-refinery-sources-say/",
+          "date": "2026-12-11"
+        },
+        {
+          "term": "Kinder Morgan 2027 outlook",
+          "hashtag": "#KinderMorgan",
+          "why": "Kinder Morgan set $4.4 billion of 2027 growth spending with a $14.4 billion backlog",
+          "source": "https://www.financialcontent.com/article/bizwire-2026-12-8-kinder-morgan-announces-2027-financial-outlook",
+          "date": "2026-12-11"
+        },
+        {
+          "term": "EIA crude inventories",
+          "hashtag": "#CrudeOil",
+          "why": "EIA data showed US diesel stocks up 5.9 million barrels in a week; Brent fell to $89.70",
+          "source": "https://boereport.com/2026/12/09/us-crude-stocks-gasoline-and-distillate-inventories-rise-eia-says-2/",
+          "date": "2026-12-11"
+        },
+        {
+          "term": "Chevron Permian production",
+          "hashtag": "#Permian",
+          "why": "Chevron plans to hold Permian output flat through the 2030s while Exxon keeps growing",
+          "source": "https://oilprice.com/Energy/Crude-Oil/Chevron-Plans-to-Hold-Its-Permian-Output-Flat-Through-the-2030s.html",
+          "date": "2026-12-11"
+        },
+        {
+          "term": "Constitution pipeline",
+          "hashtag": "#Pipelines",
+          "why": "The White House says the new permitting law can revive Williams' gas line into New York",
+          "source": "https://okenergytoday.com/2026/12/white-house-supports-williams-constitution-pipeline-effort-in-new-york/",
+          "date": "2026-12-11"
+        },
+        {
+          "term": "Venezuelan crude quality",
+          "hashtag": "#HeavyOil",
+          "why": "Water in Venezuelan crude is sending some US refiners back to Canadian barrels",
+          "source": "https://boereport.com/2026/12/09/quality-issues-hurt-us-demand-for-venezuelan-oil-amid-competition-narrow-margins/",
+          "date": "2026-12-11"
+        },
+        {
+          "term": "oil oversupply",
+          "hashtag": "#OilPrices",
+          "why": "Crude has slipped this week as rising US supplies outweigh shipping worries",
+          "source": "https://www.businesstoday.com.my/2026/12/09/oil-prices-edge-lower-on-rising-us-crude-and-fuel-inventories/",
+          "date": "2026-12-11"
+        },
+        {
+          "term": "EU methane rules imports",
+          "hashtag": "#Methane",
+          "why": "The EU delayed methane rules for oil, gas and coal imports by two years on Dec 10, which touches US LNG sellers",
+          "source": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/methane-regulation-council-greenlights-updated-import-rules-to-safeguard-security-of-supply/",
+          "date": "2026-12-11"
+        }
+      ]
     },
     "carbonenergynexus": {
       "name": "Carbon Energy Nexus",
-      "core_hashtags": ["#Energy", "#EnergyExpansion", "#CarbonCapture", "#CCUS", "#WaterEnergyNexus"],
-      "topic_hashtags": ["#Hydrogen", "#Geothermal", "#Nuclear", "#DataCenters", "#CriticalMinerals", "#RareEarths", "#Lithium", "#Copper", "#CarbonMarkets", "#BatteryStorage", "#Grid", "#ProducedWater"],
-      "search_phrases": ["carbon capture project", "data center power demand", "critical minerals deal", "hydrogen project FID", "geothermal energy", "rare earths supply", "energy and water"],
-      "trending": []
+      "core_hashtags": [
+        "#Energy",
+        "#EnergyExpansion",
+        "#CarbonCapture",
+        "#CCUS",
+        "#WaterEnergyNexus"
+      ],
+      "topic_hashtags": [
+        "#Hydrogen",
+        "#Geothermal",
+        "#Nuclear",
+        "#DataCenters",
+        "#CriticalMinerals",
+        "#RareEarths",
+        "#Lithium",
+        "#Copper",
+        "#CarbonMarkets",
+        "#BatteryStorage",
+        "#Grid",
+        "#ProducedWater"
+      ],
+      "search_phrases": [
+        "carbon capture project",
+        "data center power demand",
+        "critical minerals deal",
+        "hydrogen project FID",
+        "geothermal energy",
+        "rare earths supply",
+        "energy and water"
+      ],
+      "trending": [
+        {
+          "term": "Broadwing carbon capture Google",
+          "hashtag": "#CarbonCapture",
+          "why": "Low Carbon Infrastructure took FID on the 400 MW Illinois gas plant with CCS on $2.9 billion of bank debt",
+          "source": "https://www.powermag.com/google-backed-400-mw-natural-gas-power-plant-with-integrated-ccs-reaches-fid-starts-full-construction/",
+          "date": "2026-12-11"
+        },
+        {
+          "term": "data center power",
+          "hashtag": "#DataCenters",
+          "why": "Google is buying most of Broadwing's power for its data center needs",
+          "source": "https://www.energyconnects.com/news/gas-lng/2026/december/i-squared-backed-firm-gets-29-billion-for-power-plant-serving-google-s-data-center-needs/",
+          "date": "2026-12-11"
+        },
+        {
+          "term": "clean energy project cancellations",
+          "hashtag": "#CleanEnergy",
+          "why": "EDF and Atlas Public Policy counted 14.7 GW of US clean power cancelled in nine months of 2026",
+          "source": "https://www.edf.org/media/report-us-clean-power-development-pipeline-continues-shrink-electricity-demand-rises",
+          "date": "2026-12-11"
+        },
+        {
+          "term": "EU ETS carbon price",
+          "hashtag": "#EUETS",
+          "why": "Parliament moved its ETS reform vote to early 2027 as ministers meet Dec 11",
+          "source": "https://www.montelnews.com/news/delaying-eu-ets-parliament-vote-to-2027-is-bad-news/3526569",
+          "date": "2026-12-11"
+        },
+        {
+          "term": "EU methane regulation",
+          "hashtag": "#Methane",
+          "why": "The Council delayed import methane rules for oil, gas and coal by two years on Dec 10",
+          "source": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/methane-regulation-council-greenlights-updated-import-rules-to-safeguard-security-of-supply/",
+          "date": "2026-12-11"
+        },
+        {
+          "term": "UK carbon storage licences",
+          "hashtag": "#CCS",
+          "why": "The UK awarded five offshore CO2 storage licences with up to 300 million tonnes of capacity",
+          "source": "https://carbonherald.com/uk-awards-five-offshore-carbon-storage-licences-covering-up-to-300-million-tons/",
+          "date": "2026-12-11"
+        },
+        {
+          "term": "produced water discharge Pecos",
+          "hashtag": "#ProducedWater",
+          "why": "Texas drafted permits for three companies to release treated oilfield water into the Pecos basin",
+          "source": "https://www.seattletimes.com/nation-world/nation/texas-moves-to-allow-the-release-of-treated-fracking-wastewater-into-rivers/",
+          "date": "2026-12-11"
+        }
+      ]
     },
     "watercapitalwire": {
       "name": "Water Capital Wire",
-      "core_hashtags": ["#Water", "#WaterIndustry", "#WaterInvestment", "#WaterSecurity", "#WaterUtilities"],
-      "topic_hashtags": ["#ProducedWater", "#Desalination", "#WaterReuse", "#PFAS", "#WaterTech", "#Wastewater", "#ColoradoRiver", "#Drought", "#DataCenters", "#Infrastructure", "#PrivateEquity", "#WaterRates", "#Permian"],
-      "search_phrases": ["produced water", "desalination plant", "water reuse", "PFAS rule", "water utility rates", "water infrastructure funding", "water for data centers", "Colorado River"],
+      "core_hashtags": [
+        "#Water",
+        "#WaterIndustry",
+        "#WaterInvestment",
+        "#WaterSecurity",
+        "#WaterUtilities"
+      ],
+      "topic_hashtags": [
+        "#ProducedWater",
+        "#Desalination",
+        "#WaterReuse",
+        "#PFAS",
+        "#WaterTech",
+        "#Wastewater",
+        "#ColoradoRiver",
+        "#Drought",
+        "#DataCenters",
+        "#Infrastructure",
+        "#PrivateEquity",
+        "#WaterRates",
+        "#Permian"
+      ],
+      "search_phrases": [
+        "produced water",
+        "desalination plant",
+        "water reuse",
+        "PFAS rule",
+        "water utility rates",
+        "water infrastructure funding",
+        "water for data centers",
+        "Colorado River"
+      ],
       "people_note": "Produced water and Permian stories: tag the founders, executives and engineers the story names when their person URN is known. On Dec 10, 2026 the Aquafortus post with six people tagged drew 290 impressions against 12 to 52 for other posts.",
-      "trending": []
+      "trending": [
+        {
+          "term": "Colorado River deal",
+          "hashtag": "#ColoradoRiver",
+          "why": "Southern California's Metropolitan Water District voted to halve its Colorado River take for 2027 and 2028",
+          "source": "https://www.wyomingnewsnow.tv/news/national/colorado-river-lower-basin-agreement-takes-key-step/article_901d20a3-572a-530a-a89d-bd1edfebc225.html",
+          "date": "2026-12-11"
+        },
+        {
+          "term": "Az Zour North desalination Kuwait",
+          "hashtag": "#Desalination",
+          "why": "Acwa closed $3.66 billion of financing for Kuwait's largest independent power and desalination plant",
+          "source": "https://maaal.com/en/news/details/acwa-power-achieves-financial-close-for-kuwaits-az-zour/",
+          "date": "2026-12-11"
+        },
+        {
+          "term": "Aquafortus Permian brine",
+          "hashtag": "#ProducedWater",
+          "why": "Aquafortus raised a $17 million Series B to turn Permian oilfield brine into usable water",
+          "source": "https://www.prnewswire.com/news-releases/aquafortus-raises-17-million-series-b-to-turn-the-hardest-industrial-brines-into-new-water-starting-in-the-permian-302961432.html",
+          "date": "2026-12-11"
+        },
+        {
+          "term": "Texas fracking wastewater rivers",
+          "hashtag": "#WaterReuse",
+          "why": "Texas drafted permits to release treated oilfield water into the Pecos basin",
+          "source": "https://www.seattletimes.com/nation-world/nation/texas-moves-to-allow-the-release-of-treated-fracking-wastewater-into-rivers/",
+          "date": "2026-12-11"
+        },
+        {
+          "term": "water utility cybersecurity",
+          "hashtag": "#WaterSecurity",
+          "why": "Dragos found summer intrusions at more than 100 US water utilities needed no passwords",
+          "source": "https://whtc.com/2026/12/09/hackers-behind-summer-water-utility-intrusions-used-automated-low-sophistication-malware-cybersecurity-firm-says/",
+          "date": "2026-12-11"
+        },
+        {
+          "term": "PFAS treatment utilities",
+          "hashtag": "#PFAS",
+          "why": "California regulators held up San Jose Water's PFAS system as a model on Dec 8; Cincinnati approved rate rises partly for PFAS",
+          "source": "https://www.cpuc.ca.gov/news-and-updates/all-news/san-jose-water-pfas-treatment-system-a-model-of-success",
+          "date": "2026-12-11"
+        },
+        {
+          "term": "water rate increase",
+          "hashtag": "#WaterUtilities",
+          "why": "Cincinnati approved five years of 9.5% water rate increases for lead pipes and PFAS",
+          "source": "https://www.wvxu.org/politics/2026-12-07/cincinnati-council-approves-water-rate-increase-expands-payment-assistance",
+          "date": "2026-12-11"
+        },
+        {
+          "term": "IFC water investment",
+          "hashtag": "#WaterInvestment",
+          "why": "The IFC led a $125 million equity round in Dubai's Metito Utilities",
+          "source": "https://www.worldbank.org/en/news/press-release/2026/12/09/world-bank-group-and-partners-mobilize-investments-expand-water-security-and-jobs",
+          "date": "2026-12-11"
+        }
+      ]
     },
     "evanaama": {
       "name": "Evan & Aama",
       "audience": "Kids 3 to 9 laugh at the jokes; parents, grandparents and teachers are the ones on social media and the ones who search. Jokes stay kid first; the evening parent post speaks to adults.",
-      "core_hashtags": ["#EvanAndAama", "#KidsJokes", "#STEMforKids", "#LearningThroughPlay"],
-      "topic_hashtags": ["#TimeFixers", "#KidsScience", "#KidsHistory", "#Inventors", "#KidsActivities", "#Homeschool", "#Preschool", "#Kindergarten", "#ParentingTips", "#ScreenTime", "#LifeSkillsForKids", "#KidsWhoBuild", "#FamilyTime", "#Montessori", "#KitchenScience", "#WomenInventors"],
-      "search_phrases": ["free educational games for kids", "screen time that teaches", "jokes for kids", "STEM activities for kids", "life skills for kids", "what to do with kids this weekend", "kids science experiment at home", "no ads kids games"],
+      "core_hashtags": [
+        "#EvanAndAama",
+        "#KidsJokes",
+        "#STEMforKids",
+        "#LearningThroughPlay"
+      ],
+      "topic_hashtags": [
+        "#TimeFixers",
+        "#KidsScience",
+        "#KidsHistory",
+        "#Inventors",
+        "#KidsActivities",
+        "#Homeschool",
+        "#Preschool",
+        "#Kindergarten",
+        "#ParentingTips",
+        "#ScreenTime",
+        "#LifeSkillsForKids",
+        "#KidsWhoBuild",
+        "#FamilyTime",
+        "#Montessori",
+        "#KitchenScience",
+        "#WomenInventors"
+      ],
+      "search_phrases": [
+        "free educational games for kids",
+        "screen time that teaches",
+        "jokes for kids",
+        "STEM activities for kids",
+        "life skills for kids",
+        "what to do with kids this weekend",
+        "kids science experiment at home",
+        "no ads kids games"
+      ],
       "parent_hook": "Free, no ads, no sign up",
-      "trending": []
+      "trending": [
+        {
+          "term": "Geminid meteor shower",
+          "hashtag": "#Geminids",
+          "why": "NASA published its 2026 Geminids viewing guide on Dec 8; the shower peaks this weekend",
+          "source": "https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/",
+          "date": "2026-12-11"
+        },
+        {
+          "term": "meteor shower for kids",
+          "hashtag": "#Stargazing",
+          "why": "Family viewing guides for the Geminids and Ursids are running across local news this week",
+          "source": "https://fox5dc.com/news/december-2026-meteor-showers-when-watch-geminids-ursids-more",
+          "date": "2026-12-11"
+        },
+        {
+          "term": "winter break activities for kids",
+          "hashtag": "#WinterBreak",
+          "why": "Outschool and others are publishing screen light winter break plans as schools close",
+          "source": "https://outschool.com/articles/winter-break-activities-for-kids",
+          "date": "2026-12-11"
+        },
+        {
+          "term": "winter STEM activities",
+          "hashtag": "#STEMforKids",
+          "why": "Science Buddies and AAAS are promoting hands on science for the break",
+          "source": "https://www.sciencebuddies.org/blog/science-and-engineering-activities-for-the-winter-break-or-any-time",
+          "date": "2026-12-11"
+        },
+        {
+          "term": "Christmas science experiments",
+          "hashtag": "#KidsScience",
+          "why": "Holiday themed experiments for elementary kids are a seasonal search",
+          "source": "https://outschool.com/articles/christmas-stem-activities-elementary",
+          "date": "2026-12-11"
+        }
+      ]
     }
   }
 }
