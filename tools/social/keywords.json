@@ -1,0 +1,53 @@
+{
+  "updated": "2026-12-10",
+  "updated_by": "seed (Raj, Dec 10, 2026)",
+  "about": "Shared keyword and tagging bank for every brand's social posts. Raj, Dec 10, 2026: focus on tagging and keywords so posts are searchable and show up in their categories; keep tracking trends and keywords and use them in tags, hashtags and the content itself. Posting tasks read this file before writing captions. The daily trend tracker task rewrites the trending sections; the core sections change only when the weekly benchmark finds something better.",
+  "rules": [
+    "SEARCH LINE: the first sentence carries the plain words a reader would type into search: the company name, the place, the topic (for example 'produced water', 'desalination', 'Permian', 'Fed rate hike', 'kids science activity'). Never stuff keywords; it must read like a person wrote it.",
+    "KEYWORD IN BODY: work one or two phrases from this brand's search_phrases or trending list into the body naturally, only when they are true to the story.",
+    "HASHTAGS: one or two from the brand's core list, one or two that name the exact topic, and one from trending when it fits. Instagram 5 to 10, LinkedIn 3 to 5, Facebook 3 to 5, X 1 or 2. Put specific tags before broad ones. Never use a hashtag that does not match the post.",
+    "TAGS: LinkedIn: tag every company, agency or institution the post names (confirmed official page only). Also tag named people when their LinkedIn person URN is already known from an earlier post or the brand's people list; people tags drew 6 times the normal reach on Water Capital Wire on Dec 10, 2026. Instagram: add the official handle of a named organization only when verified on its own website. Never tag outlets cited only as sources.",
+    "ALT TEXT: every image gets alt text that names the topic, the place and the number, since platforms index it.",
+    "PACING: never post more than one item per account inside 4 hours, and never more than 3 per account per day counting scheduled posts. A missed news post is not caught up after its day (news goes stale); report it instead. A missed evergreen post (Evan & Aama jokes, Time Fixers, parent posts, weekly features) is caught up one at a time, 4 to 8 hours after that account's last post, at most one catch up per day, never in a burst."
+  ],
+  "brands": {
+    "fiopoin": {
+      "name": "FIOPO Intelligence",
+      "core_hashtags": ["#Markets", "#Economy", "#Investing", "#StockMarket", "#Business", "#FinancialNews", "#GlobalMarkets"],
+      "topic_hashtags": ["#FederalReserve", "#InterestRates", "#Inflation", "#Earnings", "#MergersAndAcquisitions", "#PrivateEquity", "#OilPrices", "#AI", "#Semiconductors", "#Tariffs", "#Bonds", "#Crypto"],
+      "search_phrases": ["stock market today", "Fed rate decision", "earnings report", "biggest deals this week", "oil price today", "inflation report", "what moved markets"],
+      "trending": []
+    },
+    "uticamidstream": {
+      "name": "Utica Midstream",
+      "core_hashtags": ["#OilAndGas", "#Midstream", "#Energy", "#NaturalGas", "#CrudeOil"],
+      "topic_hashtags": ["#Permian", "#LNG", "#Pipelines", "#Upstream", "#Downstream", "#Refining", "#OPEC", "#ProducedWater", "#Offshore", "#Utica", "#Appalachia", "#EnergyMarkets"],
+      "search_phrases": ["oil and gas news today", "pipeline project", "LNG export", "Permian production", "natural gas prices", "midstream deal", "Utica shale"],
+      "trending": []
+    },
+    "carbonenergynexus": {
+      "name": "Carbon Energy Nexus",
+      "core_hashtags": ["#Energy", "#EnergyExpansion", "#CarbonCapture", "#CCUS", "#WaterEnergyNexus"],
+      "topic_hashtags": ["#Hydrogen", "#Geothermal", "#Nuclear", "#DataCenters", "#CriticalMinerals", "#RareEarths", "#Lithium", "#Copper", "#CarbonMarkets", "#BatteryStorage", "#Grid", "#ProducedWater"],
+      "search_phrases": ["carbon capture project", "data center power demand", "critical minerals deal", "hydrogen project FID", "geothermal energy", "rare earths supply", "energy and water"],
+      "trending": []
+    },
+    "watercapitalwire": {
+      "name": "Water Capital Wire",
+      "core_hashtags": ["#Water", "#WaterIndustry", "#WaterInvestment", "#WaterSecurity", "#WaterUtilities"],
+      "topic_hashtags": ["#ProducedWater", "#Desalination", "#WaterReuse", "#PFAS", "#WaterTech", "#Wastewater", "#ColoradoRiver", "#Drought", "#DataCenters", "#Infrastructure", "#PrivateEquity", "#WaterRates", "#Permian"],
+      "search_phrases": ["produced water", "desalination plant", "water reuse", "PFAS rule", "water utility rates", "water infrastructure funding", "water for data centers", "Colorado River"],
+      "people_note": "Produced water and Permian stories: tag the founders, executives and engineers the story names when their person URN is known. On Dec 10, 2026 the Aquafortus post with six people tagged drew 290 impressions against 12 to 52 for other posts.",
+      "trending": []
+    },
+    "evanaama": {
+      "name": "Evan & Aama",
+      "audience": "Kids 3 to 9 laugh at the jokes; parents, grandparents and teachers are the ones on social media and the ones who search. Jokes stay kid first; the evening parent post speaks to adults.",
+      "core_hashtags": ["#EvanAndAama", "#KidsJokes", "#STEMforKids", "#LearningThroughPlay"],
+      "topic_hashtags": ["#TimeFixers", "#KidsScience", "#KidsHistory", "#Inventors", "#KidsActivities", "#Homeschool", "#Preschool", "#Kindergarten", "#ParentingTips", "#ScreenTime", "#LifeSkillsForKids", "#KidsWhoBuild", "#FamilyTime", "#Montessori", "#KitchenScience", "#WomenInventors"],
+      "search_phrases": ["free educational games for kids", "screen time that teaches", "jokes for kids", "STEM activities for kids", "life skills for kids", "what to do with kids this weekend", "kids science experiment at home", "no ads kids games"],
+      "parent_hook": "Free, no ads, no sign up",
+      "trending": []
+    }
+  }
+}
