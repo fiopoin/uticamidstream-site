@@ -3,12 +3,12 @@
 > A free daily read on oil and gas from wellhead to market: prices, stocks, pipelines, policy, projects and people, with every fact sourced and dated. Each edition has a price board (crude, gas, products and calculated spreads), market and stock notes, a lead story traced through upstream, midstream, downstream and the market, briefs by segment, a regulatory docket, basin watch, a weekly leader profile and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [US gas futures jump 8.9% to a 10 month high as LNG plants draw a record 20 Bcf/d](https://uticamidstream.com/): December 11, 2026. US natural gas futures jumped 8.9% on Thursday to their highest level in more than 10 months. Barchart tied it to colder forecasts for the East and funds covering their biggest short bet in almost seven years.
-- [Cross-industry: Broadwing, a Google backed gas plant that buries its CO2, closes $2.9 billion of debt and starts construction](https://uticamidstream.com/news/2026-12-11/broadwing-a-google-backed-gas-plant-that-buries-its-co2-closes-2-9.html)
-- [Upstream: IEA cuts its 2027 oil supply forecast by 1.3 million b/d and shrinks the expected surplus to 2.5 million](https://uticamidstream.com/news/2026-12-11/iea-cuts-its-2027-oil-supply-forecast-by-1-3-million-b-d-and-shrinks.html)
-- [Upstream: Brent settles at $90.18 as ships avoid Fujairah, and Barclays lifts its 2027 call to $88](https://uticamidstream.com/news/2026-12-11/brent-settles-at-90-18-as-ships-avoid-fujairah-and-barclays-lifts-its.html)
-- [Midstream: EQT will look at a second Mountain Valley expansion now that the permitting law is in force](https://uticamidstream.com/news/2026-12-11/eqt-will-look-at-a-second-mountain-valley-expansion-now-that-the.html)
-- [Regulation: Pennsylvania goes to court to make Sunoco follow its cleanup order for the Upper Makefield jet fuel leak](https://uticamidstream.com/news/2026-12-11/pennsylvania-goes-to-court-to-make-sunoco-follow-its-cleanup-order-for.html)
+- [Brent drops 6% to $84.77, its lowest since August, as the war premium fades](https://uticamidstream.com/): December 12, 2026. WTI fell $4.71 to $77.20 on Friday, its lowest since August, a hit to shale budgets in the same week drillers added oil rigs. Reuters tied the drop to a fading war premium.
+- [Cross-industry: Texas data center developers plan $4 trillion and want 177 GW of grid power, ERCOT review finds](https://uticamidstream.com/news/2026-12-12/texas-data-center-developers-plan-4-trillion-and-want-177-gw-of-grid.html)
+- [Downstream: Sinopec says China's oil use falls a record 8% this year, making 2025 the peak](https://uticamidstream.com/news/2026-12-12/sinopec-says-china-s-oil-use-falls-a-record-8-percent-this-year-making.html)
+- [Upstream: US oil rigs climb to 472, the most since May 2025, the same day WTI falls to $77](https://uticamidstream.com/news/2026-12-12/us-oil-rigs-climb-to-472-the-most-since-may-2025-the-same-day-wti-falls.html)
+- [Midstream: Cardinal Energy approves a C$70 million, 40,000 b/d heavy oil sales line in Saskatchewan](https://uticamidstream.com/news/2026-12-12/cardinal-energy-approves-a-c70-million-40-000-b-d-heavy-oil-sales-line.html)
+- [Regulation: EPA takes comment on changes to ADM's Decatur CO2 storage that would serve the Broadwing plant](https://uticamidstream.com/news/2026-12-12/epa-takes-comment-on-changes-to-adm-s-decatur-co2-storage-that-would.html)
 
 ## About
 - [How we work](https://uticamidstream.com/method.html)
@@ -17,6 +17,7 @@
 - [Sitemap](https://uticamidstream.com/sitemap.xml)
 
 ## Recent editions
+- [December 12, 2026: Brent drops 6% to $84.77, its lowest since August, as the war premium fades](https://uticamidstream.com/archive/2026-12-12.html)
 - [December 11, 2026: US gas futures jump 8.9% to a 10 month high as LNG plants draw a record 20 Bcf/d](https://uticamidstream.com/archive/2026-12-11.html)
 - [December 10, 2026: Shell seeks a buyer to restart its idled 211,000 b/d Convent refinery in Louisiana, Reuters reports](https://uticamidstream.com/archive/2026-12-10.html)
 - [December 9, 2026: Boardwalk commits to Borealis, opening a new firm route south for Appalachian gas by 2029](https://uticamidstream.com/archive/2026-12-09.html)
