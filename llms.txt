@@ -3,12 +3,12 @@
 > A free daily read on oil and gas from wellhead to market: prices, stocks, pipelines, policy, projects and people, with every fact sourced and dated. Each edition has a price board (crude, gas, products and calculated spreads), market and stock notes, a lead story traced through upstream, midstream, downstream and the market, briefs by segment, a regulatory docket, basin watch, a weekly leader profile and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [Brent drops 6% to $84.77, its lowest since August, as the war premium fades](https://uticamidstream.com/): December 12, 2026. WTI fell $4.71 to $77.20 on Friday, its lowest since August, a hit to shale budgets in the same week drillers added oil rigs. Reuters tied the drop to a fading war premium.
-- [Cross-industry: Texas data center developers plan $4 trillion and want 177 GW of grid power, ERCOT review finds](https://uticamidstream.com/news/2026-12-12/texas-data-center-developers-plan-4-trillion-and-want-177-gw-of-grid.html)
-- [Downstream: Sinopec says China's oil use falls a record 8% this year, making 2025 the peak](https://uticamidstream.com/news/2026-12-12/sinopec-says-china-s-oil-use-falls-a-record-8-percent-this-year-making.html)
-- [Upstream: US oil rigs climb to 472, the most since May 2025, the same day WTI falls to $77](https://uticamidstream.com/news/2026-12-12/us-oil-rigs-climb-to-472-the-most-since-may-2025-the-same-day-wti-falls.html)
-- [Midstream: Cardinal Energy approves a C$70 million, 40,000 b/d heavy oil sales line in Saskatchewan](https://uticamidstream.com/news/2026-12-12/cardinal-energy-approves-a-c70-million-40-000-b-d-heavy-oil-sales-line.html)
-- [Regulation: EPA takes comment on changes to ADM's Decatur CO2 storage that would serve the Broadwing plant](https://uticamidstream.com/news/2026-12-12/epa-takes-comment-on-changes-to-adm-s-decatur-co2-storage-that-would.html)
+- [Iran says mines hit three more tankers in Hormuz as Brent waits at $84.77 for Monday](https://uticamidstream.com/): December 13, 2026. Brent goes into Monday at $84.77 after a 7.49% weekly drop, and the shipping risk that built its premium is back. Iran's Revolutionary Guards said Sunday that three tankers hit mines in Hormuz since Saturday evening.
+- [Gas and LNG: US gas futures gain 10.8% in a week oil lost 7.5%, with LNG feedgas on a record pace](https://uticamidstream.com/news/2026-12-13/us-gas-futures-gain-10-8-percent-in-a-week-oil-lost-7-5-percent-with.html)
+- [Upstream: Russia's oil output fell almost 9% in November to 8.06 million b/d after Ukrainian strikes, IEA says](https://uticamidstream.com/news/2026-12-13/russia-s-oil-output-fell-almost-9-percent-in-november-to-8-06-million-b.html)
+- [Regulation: British Columbia sets a price linked oil and gas royalty of 5% to 40% starting January 1](https://uticamidstream.com/news/2026-12-13/british-columbia-sets-a-price-linked-oil-and-gas-royalty-of-5-percent.html)
+- [Midstream: Goldman expects crude tanker rates to stay above twice historical averages through 2027](https://uticamidstream.com/news/2026-12-13/goldman-expects-crude-tanker-rates-to-stay-above-twice-historical.html)
+- [Midstream: WCS discount narrows to $22.40 as tanker rates ease and US refiners run harder](https://uticamidstream.com/news/2026-12-13/wcs-discount-narrows-to-22-40-as-tanker-rates-ease-and-us-refiners-run.html)
 
 ## About
 - [How we work](https://uticamidstream.com/method.html)
@@ -17,6 +17,7 @@
 - [Sitemap](https://uticamidstream.com/sitemap.xml)
 
 ## Recent editions
+- [December 13, 2026: Iran says mines hit three more tankers in Hormuz as Brent waits at $84.77 for Monday](https://uticamidstream.com/archive/2026-12-13.html)
 - [December 12, 2026: Brent drops 6% to $84.77, its lowest since August, as the war premium fades](https://uticamidstream.com/archive/2026-12-12.html)
 - [December 11, 2026: US gas futures jump 8.9% to a 10 month high as LNG plants draw a record 20 Bcf/d](https://uticamidstream.com/archive/2026-12-11.html)
 - [December 10, 2026: Shell seeks a buyer to restart its idled 211,000 b/d Convent refinery in Louisiana, Reuters reports](https://uticamidstream.com/archive/2026-12-10.html)
