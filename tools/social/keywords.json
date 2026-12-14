@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "updated_by": "Daily trend and keyword tracker",
   "about": "Shared keyword and tagging bank for every brand's social posts. Raj, Dec 10, 2026: focus on tagging and keywords so posts are searchable and show up in their categories; keep tracking trends and keywords and use them in tags, hashtags and the content itself. Posting tasks read this file before writing captions. The daily trend tracker task rewrites the trending sections; the core sections change only when the weekly benchmark finds something better.",
   "rules": [
@@ -43,64 +43,79 @@
         "biggest deals this week",
         "oil price today",
         "inflation report",
-        "what moved markets"
+        "what moved markets",
+        "stock market this week"
       ],
       "trending": [
         {
+          "term": "Oracle earnings",
+          "hashtag": "#Oracle",
+          "why": "Oracle reports after the US close Monday, Dec 14, the next test for the AI trade",
+          "source": "https://www.home.saxo/en-ch/content/articles/macro/market-quick-take---oracle-earnings-today-next-test-for-ai-trade---14-december-2026-14122026",
+          "date": "2026-12-14"
+        },
+        {
           "term": "ECB rate hike",
           "hashtag": "#ECB",
-          "why": "All 73 economists in a Reuters poll expect the ECB to lift its deposit rate to 2.75% on Thursday, Dec 17",
-          "source": "https://www.globalbankingandfinance.com/ecb-hike-rates-december-17-next-quarter-economists-say/",
-          "date": "2026-12-13"
+          "why": "The ECB meets Thursday and markets nearly fully price a hike to 2.75%",
+          "source": "https://www.home.saxo/en-ch/content/articles/macro/market-quick-take---oracle-earnings-today-next-test-for-ai-trade---14-december-2026-14122026",
+          "date": "2026-12-14"
         },
         {
           "term": "Bank of Japan rate hike",
           "hashtag": "#BankOfJapan",
-          "why": "The BOJ is expected to raise its rate to 1.5% on Friday, Dec 18, the highest in about 31 years",
-          "source": "https://nippon.com/en/articles/-/58732",
-          "date": "2026-12-13"
+          "why": "Markets fully price a BOJ hike to 1.50% on Friday, Dec 18",
+          "source": "https://www.home.saxo/en-ch/content/articles/macro/market-quick-take---oracle-earnings-today-next-test-for-ai-trade---14-december-2026-14122026",
+          "date": "2026-12-14"
         },
         {
           "term": "Bank of England rate decision",
           "hashtag": "#BankOfEngland",
-          "why": "Traders price a near 90% chance of a Bank of England hike this week",
-          "source": "https://www.globalbankingandfinance.com/ecb-hike-rates-december-17-next-quarter-economists-say/",
-          "date": "2026-12-13"
-        },
-        {
-          "term": "oil price today",
-          "hashtag": "#OilPrices",
-          "why": "Brent fell 6% Friday to $84.77, its lowest since August",
-          "source": "https://energynow.com/2026/12/closing-the-week-oil-prices-plunge-on-iran-peace-hopes-wti-and-brent-lose-more-than-7-for-the-week/",
-          "date": "2026-12-13"
+          "why": "Saxo puts the chance of a Thursday hike to 4.25% at about 70%",
+          "source": "https://www.home.saxo/en-ch/content/articles/macro/market-quick-take---oracle-earnings-today-next-test-for-ai-trade---14-december-2026-14122026",
+          "date": "2026-12-14"
         },
         {
           "term": "stock market this week",
           "hashtag": "#StockMarket",
-          "why": "Chip stocks rebounded 4.2% Friday but the S&P 500 still lost 3.2% on the week",
-          "source": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212529439.html",
-          "date": "2026-12-13"
+          "why": "Five central bank decisions, Oracle earnings and US retail sales land in one week",
+          "source": "https://www.home.saxo/en-ch/content/articles/macro/market-quick-take---oracle-earnings-today-next-test-for-ai-trade---14-december-2026-14122026",
+          "date": "2026-12-14"
         },
         {
-          "term": "Netflix World Cup rights",
-          "hashtag": "#Netflix",
-          "why": "Netflix outbid Amazon for US rights to the 2030 and 2034 men's World Cups, a reported $3.8 billion",
-          "source": "https://www.abcmoney.co.uk/2026/12/netflix-wins-us-rights-to-2030-2034-world-cups-for-3-8bn",
-          "date": "2026-12-13"
+          "term": "Broadcom stock",
+          "hashtag": "#Broadcom",
+          "why": "Broadcom rose 8.7% Friday and Micron 6.6% as chip stocks rebounded",
+          "source": "https://www.home.saxo/en-ch/content/articles/macro/market-quick-take---oracle-earnings-today-next-test-for-ai-trade---14-december-2026-14122026",
+          "date": "2026-12-14"
         },
         {
-          "term": "SCHD dividend ETF",
-          "hashtag": "#DividendInvesting",
-          "why": "SCHD is a US Google Trends breakout after extending its dividend growth streak to 15 years",
-          "source": "https://finance.yahoo.com/markets/stocks/articles/schd-just-extended-dividend-streak-135502970.html",
-          "date": "2026-12-13"
+          "term": "price of gold today",
+          "hashtag": "#Gold",
+          "why": "A US Google Trends search Monday; spot gold sat near $3,705 an ounce after a 1.3% Friday rebound",
+          "source": "https://trends.google.com/trending/rss?geo=US",
+          "date": "2026-12-14"
         },
         {
-          "term": "AI mathematics",
-          "hashtag": "#AI",
-          "why": "A US Google Trends breakout on Reuters' Dec 12 report on AI solving math problems once left to humans",
-          "source": "https://www.reuters.com/business/ai-upends-mathematics-machines-tackle-problems-once-reserved-humans-2026-12-12/",
-          "date": "2026-12-13"
+          "term": "Walmart stock",
+          "hashtag": "#Walmart",
+          "why": "A US Google Trends search Monday, led by coverage of Walmart's automation expansion",
+          "source": "https://trends.google.com/trending/rss?geo=US",
+          "date": "2026-12-14"
+        },
+        {
+          "term": "oil price today",
+          "hashtag": "#OilPrices",
+          "why": "Brent rose 1.22% to $85.88 early Monday after Friday's 6% drop to a four month low",
+          "source": "https://www.thenationalnews.com/business/energy/2026/12/14/oil-prices-today-hormuz-attacks/",
+          "date": "2026-12-14"
+        },
+        {
+          "term": "Reliance gas dispute settlement",
+          "hashtag": "#Reliance",
+          "why": "Reliance will pay India Rs 16,371 crore to end the KG D6 gas migration dispute",
+          "source": "https://www.deccanherald.com/business/companies/reliance-to-pay-rs-16371-crore-to-government-to-settle-decade-old-kg-d6-gas-migration-dispute-4250765",
+          "date": "2026-12-14"
         }
       ]
     },
@@ -125,7 +140,9 @@
         "#Offshore",
         "#Utica",
         "#Appalachia",
-        "#EnergyMarkets"
+        "#EnergyMarkets",
+        "#WTI",
+        "#NaturalGas"
       ],
       "search_phrases": [
         "oil and gas news today",
@@ -140,65 +157,72 @@
         {
           "term": "oil price today",
           "hashtag": "#OilPrices",
-          "why": "Brent fell $5.41 Friday to $84.77, its lowest since August, as the war premium faded",
-          "source": "https://live.euronext.com/en/financial-news/oil-falls-us-house-vote-curb-iran-war-netanyahu-departure",
-          "date": "2026-12-13"
+          "why": "Brent rose 1.22% to $85.88 and WTI 1.05% to $78.01 early Monday after Friday's drop to a four month low",
+          "source": "https://www.thenationalnews.com/business/energy/2026/12/14/oil-prices-today-hormuz-attacks/",
+          "date": "2026-12-14"
         },
         {
           "term": "WTI crude price",
           "hashtag": "#WTI",
-          "why": "WTI settled at $77.20 Friday, down $4.71",
-          "source": "https://oilprice.com/oil-price-charts/",
-          "date": "2026-12-13"
+          "why": "WTI traded at $78.01 Monday morning UAE time after settling at $77.20 Friday",
+          "source": "https://www.thenationalnews.com/business/energy/2026/12/14/oil-prices-today-hormuz-attacks/",
+          "date": "2026-12-14"
         },
         {
-          "term": "US oil rig count",
-          "hashtag": "#RigCount",
-          "why": "Baker Hughes counted 472 US oil rigs, the most since May 2025, the same day WTI fell",
-          "source": "https://boereport.com/2026/12/11/us-energy-firms-add-rigs-for-first-time-in-three-weeks-baker-hughes-says/",
-          "date": "2026-12-13"
-        },
-        {
-          "term": "European gas prices",
-          "hashtag": "#LNG",
-          "why": "European gas headed for a fourth weekly drop as LNG sendouts neared a record",
-          "source": "https://www.energyconnects.com/news/utilities/2026/december/european-gas-set-for-fourth-weekly-drop-as-lng-flows-near-record/",
-          "date": "2026-12-13"
-        },
-        {
-          "term": "Henry Hub natural gas price",
+          "term": "natural gas prices",
           "hashtag": "#NaturalGas",
-          "why": "Henry Hub held near $3.97 Friday while oil fell",
-          "source": "https://oilprice.com/oil-price-charts/",
-          "date": "2026-12-13"
+          "why": "US gas futures gained 10.8% in the week oil lost 7.5%, with LNG feedgas on a record pace",
+          "source": "https://edgeconsultancykw.com/weekly-commodities-summary-12-december-2026/",
+          "date": "2026-12-14"
         },
         {
-          "term": "ERCOT data center demand",
-          "hashtag": "#DataCenters",
-          "why": "ERCOT's review found 234 Texas data centers asking for 177.4 GW",
-          "source": "https://boereport.com/2026/12/11/texas-power-demand-could-triple-over-next-8-years-on-data-center-boom-grid-operator-says/",
-          "date": "2026-12-13"
+          "term": "LNG feedgas record",
+          "hashtag": "#LNG",
+          "why": "US LNG feedgas ran on a record pace last week as gas futures rose",
+          "source": "https://edgeconsultancykw.com/weekly-commodities-summary-12-december-2026/",
+          "date": "2026-12-14"
         },
         {
-          "term": "China oil demand",
-          "hashtag": "#OilDemand",
-          "why": "Sinopec says China's oil use falls a record 8% this year",
-          "source": "https://www.ogj.com/general-interest/economics-markets/news/55424387/sinopec-chinas-oil-demand-to-post-record-decline-in-2026",
-          "date": "2026-12-13"
+          "term": "Texas produced water discharge permits",
+          "hashtag": "#ProducedWater",
+          "why": "Draft TCEQ permits would let NGL, Western Midstream and Texas Pacific Water discharge more than 33 million gallons a day toward the Pecos",
+          "source": "https://insideclimatenews.org/news/11122026/texas-oilfield-waste-discharge-permits/",
+          "date": "2026-12-14"
         },
         {
-          "term": "Saskatchewan oil pipeline",
-          "hashtag": "#Pipelines",
-          "why": "Cardinal Energy sanctioned a C$70 million, 40,000 b/d heavy oil sales line",
-          "source": "https://business-news-today.com/cardinal-energy-raises-capital-budget-to-c300m-and-sanctions-40000-bpd-oil-pipeline/",
-          "date": "2026-12-13"
+          "term": "Western Midstream water permit",
+          "hashtag": "#Permian",
+          "why": "Western Midstream's draft permit allows 10 million gallons a day into Red Bluff Reservoir; public meetings come in January",
+          "source": "https://insideclimatenews.org/news/11122026/texas-oilfield-waste-discharge-permits/",
+          "date": "2026-12-14"
         },
         {
-          "term": "ADM Decatur carbon storage",
-          "hashtag": "#CCUS",
-          "why": "EPA opened comment on ADM's Decatur CO2 storage changes that would serve the Broadwing plant",
-          "source": "https://www.wandtv.com/2026/12/10/epa-opens-public-comment-adm-carbon-storage-proposal-decatur/",
-          "date": "2026-12-13"
+          "term": "crude tanker rates",
+          "hashtag": "#Tankers",
+          "why": "Goldman expects crude tanker rates to stay above twice historical averages through 2027",
+          "source": "https://www.bairdmaritime.com/shipping/tankers/crude-tanker-rates-expected-to-stay-elevated-in-2027",
+          "date": "2026-12-14"
+        },
+        {
+          "term": "WCS discount",
+          "hashtag": "#OilSands",
+          "why": "The Western Canada Select discount narrowed to $22.40 as US refiners ran harder",
+          "source": "https://boereport.com/2026/12/11/discount-on-western-canada-select-oil-narrows-4/",
+          "date": "2026-12-14"
+        },
+        {
+          "term": "BC oil and gas royalty",
+          "hashtag": "#OilAndGas",
+          "why": "British Columbia's price linked royalty of 5% to 40% starts January 1",
+          "source": "https://boereport.com/2026/12/11/oil-and-gas-royalties-in-b-c-to-go-up-as-prices-rise-under-new-system/",
+          "date": "2026-12-14"
+        },
+        {
+          "term": "Russia oil production",
+          "hashtag": "#OPEC",
+          "why": "The IEA says Russia's output fell almost 9% in November to 8.06 million b/d",
+          "source": "https://boereport.com/2026/12/11/russias-oil-output-plunges-almost-9-in-november-on-ukrainian-strikes-iea-says/",
+          "date": "2026-12-14"
         }
       ]
     },
@@ -236,67 +260,67 @@
       ],
       "trending": [
         {
-          "term": "EDF new nuclear reactors",
-          "hashtag": "#Nuclear",
-          "why": "EDF took the final investment decision on six EPR2 reactors costing €72.8 billion",
-          "source": "https://www.world-nuclear-news.org/articles/edf-takes-epr2-programme-final-investment-decision",
-          "date": "2026-12-13"
-        },
-        {
-          "term": "Netherlands nuclear plant Terneuzen",
-          "hashtag": "#NuclearPower",
-          "why": "The Dutch government picked Terneuzen for two new reactors; residents plan to sue",
-          "source": "https://www.world-nuclear-news.org/articles/preferred-location-for-new-dutch-nuclear-power-plants-named",
-          "date": "2026-12-13"
-        },
-        {
-          "term": "India solar financing",
-          "hashtag": "#Solar",
-          "why": "A World Bank MIGA guarantee backs $1 billion of bank loans for Indian solar and storage",
-          "source": "https://www.pv-tech.org/world-bank-backs-us1-billion-financing-indian-solar-storage/",
-          "date": "2026-12-13"
-        },
-        {
-          "term": "Indonesia carbon market",
-          "hashtag": "#CarbonMarkets",
-          "why": "Indonesia puts its carbon trading potential at $16.7 billion a year, $15.2 billion tied to Article 6",
-          "source": "https://carbonherald.com/gcc-and-cace-to-support-indonesia-in-unlocking-16-7b-carbon-market-potential/",
-          "date": "2026-12-13"
-        },
-        {
-          "term": "Article 6 carbon credits",
-          "hashtag": "#Article6",
-          "why": "Indonesia's registry link deal is built around Article 6 trading",
-          "source": "https://carbonherald.com/gcc-and-cace-to-support-indonesia-in-unlocking-16-7b-carbon-market-potential/",
-          "date": "2026-12-13"
-        },
-        {
-          "term": "Colorado River energy water research",
-          "hashtag": "#ColoradoRiver",
-          "why": "NSF put $31 million into six energy and water consortia for the basin",
-          "source": "https://www.western-water.com/2026/12/12/colorado-river-water-shortage-31-million-funds-six-research-projects/",
-          "date": "2026-12-13"
-        },
-        {
-          "term": "waste to energy carbon capture",
-          "hashtag": "#CarbonCapture",
-          "why": "ABB won CO2 monitoring for the UK's first full scale waste to energy capture plant",
-          "source": "https://carbonherald.com/abb-wins-key-contract-for-uks-first-full-scale-waste-to-energy-carbon-capture-plant/",
-          "date": "2026-12-13"
-        },
-        {
-          "term": "Broadwing carbon capture",
-          "hashtag": "#CCUS",
-          "why": "EPA is taking comment on ADM's Decatur storage changes for the Broadwing plant",
-          "source": "https://www.wandtv.com/2026/12/10/epa-opens-public-comment-adm-carbon-storage-proposal-decatur/",
-          "date": "2026-12-13"
-        },
-        {
           "term": "rare earths supply",
           "hashtag": "#RareEarths",
-          "why": "The EU named BC's Wicheeda rare earth mine a strategic project",
-          "source": "https://www.cbc.ca/news/canada/british-columbia/prince-george-wicheeda-project-eu-priority-9.7458573",
-          "date": "2026-12-13"
+          "why": "China's rare earth export pause runs out Jan 10 unless extended, as Trump and Xi meet at the Miami G20",
+          "source": "https://www.latintimes.com/trump-xi-miami-summit-tariff-truce-602672",
+          "date": "2026-12-14"
+        },
+        {
+          "term": "G20 Miami summit",
+          "hashtag": "#G20",
+          "why": "Trump and Xi meet at the Miami G20 with the tariff and rare earth truce on the table",
+          "source": "https://news.prairiepublic.org/2026-12-13/all-eyes-are-on-trump-and-xi-at-the-miami-g20-summit",
+          "date": "2026-12-14"
+        },
+        {
+          "term": "NdPr oxide price",
+          "hashtag": "#CriticalMinerals",
+          "why": "NdPr oxide held near $111,000 a tonne in China while magnet shipments to the US slipped",
+          "source": "https://www.share-talk.com/sp-angel-todays-market-view-friday-11th-december-2026/",
+          "date": "2026-12-14"
+        },
+        {
+          "term": "tungsten supply",
+          "hashtag": "#Tungsten",
+          "why": "Kennametal signed a multi year offtake for Ugandan tungsten concentrate with KI3R Minerals",
+          "source": "https://www.northernminer.com/news/kennametal-signs-uganda-tungsten-supply-deal/1003903391/",
+          "date": "2026-12-14"
+        },
+        {
+          "term": "battery storage mandate India",
+          "hashtag": "#EnergyStorage",
+          "why": "Chhattisgarh will require two hours of storage for 20% of new wind and solar capacity from July 1, 2027",
+          "source": "https://solarquarter.com/2026/12/14/chhattisgarh-introduces-mandatory-battery-storage-and-new-banking-rules-2026-for-renewable-energy-projects",
+          "date": "2026-12-14"
+        },
+        {
+          "term": "Lake Powell hydropower",
+          "hashtag": "#Hydropower",
+          "why": "Drought pushed Western hydropower to record lows with Lake Powell just above its power pool",
+          "source": "https://wisevoter.com/world/us/2026/12/11/drought-western-hydropower-developers-power-costs",
+          "date": "2026-12-14"
+        },
+        {
+          "term": "CO2 pipeline Illinois",
+          "hashtag": "#CarbonCapture",
+          "why": "One Earth's shortened CO2 pipeline advanced in Illinois while its Class VI permit waits for January",
+          "source": "https://www.25newsnow.com/2026/12/11/proposed-co2-pipeline-advances-state-level-local-approval-remains-outstanding-mclean-county/",
+          "date": "2026-12-14"
+        },
+        {
+          "term": "data center cooling without water",
+          "hashtag": "#DataCenters",
+          "why": "Karman Industries raised $320 million at a $1.6 billion valuation for waterless data center cooling",
+          "source": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "date": "2026-12-14"
+        },
+        {
+          "term": "Brazil rare earths",
+          "hashtag": "#Brazil",
+          "why": "Brazil is seeking partners to mine rare earths it holds but barely produces",
+          "source": "https://www.thenationalnews.com/business/energy/2026/12/13/brazil-searches-for-global-partners-in-renewed-critical-minerals-push/",
+          "date": "2026-12-14"
         }
       ]
     },
@@ -339,67 +363,67 @@
       "people_note": "Produced water and Permian stories: tag the founders, executives and engineers the story names when their person URN is known. On Dec 10, 2026 the Aquafortus post with six people tagged drew 290 impressions against 12 to 52 for other posts.",
       "trending": [
         {
-          "term": "State Revolving Fund",
-          "hashtag": "#WaterInfrastructure",
-          "why": "The water bill renewing state loan funds now rides on a stalled defense bill",
-          "source": "https://www.constructiondive.com/news/congress-authorizes-billions-water-infrastructure-bill/877059/",
-          "date": "2026-12-13"
-        },
-        {
-          "term": "Gradiant water contracts",
-          "hashtag": "#WaterTech",
-          "why": "Gradiant booked $270 million of chip, data center and solar water contracts since October",
-          "source": "https://tradearabia.com/News/491093/Gradiant-wins-%24270m-in-new-semiconductor-data-centre-and-solar-contracts",
-          "date": "2026-12-13"
-        },
-        {
-          "term": "Namibia desalination plant",
-          "hashtag": "#Desalination",
-          "why": "Swakop Uranium and NamWater moved a N$2.5 billion seawater desalination plant to construction",
-          "source": "https://economist.com.na/n2-5-billion-desalination-plant-moves-to-construction-to-boost-erongo-water-supply/",
-          "date": "2026-12-13"
-        },
-        {
-          "term": "water rate increase",
-          "hashtag": "#WaterRates",
-          "why": "Kentucky regulators allowed Bluegrass Water a 34% sewer rate increase",
-          "source": "https://www.wkyt.com/2026/12/12/psc-approves-partial-rate-increase-requested-by-bluegrass-water/",
-          "date": "2026-12-13"
-        },
-        {
-          "term": "water utility cybersecurity",
+          "term": "Ganges water treaty",
           "hashtag": "#WaterSecurity",
-          "why": "EPA delivered about a third of the water cybersecurity work Congress ordered, its inspector general found",
-          "source": "https://www.cybersecuritydive.com/news/epa-water-cybersecurity-grants-studies-iija-audit/877073/",
-          "date": "2026-12-13"
+          "why": "The 1996 India and Bangladesh Ganges treaty expired Dec 12 with no deal before the Jan 1 dry season",
+          "source": "https://www.business-standard.com/amp/external-affairs-defence-security/news/india-bangladesh-ganges-water-sharing-treaty-expires-without-renewal-126121200243_1.html",
+          "date": "2026-12-14"
         },
         {
-          "term": "subsea desalination",
-          "hashtag": "#WaterTech",
-          "why": "NSF gave OceanWell $4.4 million to study subsea desalination",
-          "source": "https://wisevoter.com/world/us/2026/12/11/oceanwell-nsf-subsea-desalination-award",
-          "date": "2026-12-13"
+          "term": "Saudi desalination manufacturing",
+          "hashtag": "#Desalination",
+          "why": "Saudi water parts localization reached $800 million with a new filter plant in Rabigh",
+          "source": "https://www.arabnews.com/business/saudi-arabias-water-localization-investments-reach-800m-with-new-factory-3016318",
+          "date": "2026-12-14"
+        },
+        {
+          "term": "Fiji water drought",
+          "hashtag": "#Drought",
+          "why": "92 Fiji communities have no water as bottled water exports draw scrutiny",
+          "source": "https://abc.net.au/news/2026-12-13/pacific-el-nino-drought-fiji-water/107456062",
+          "date": "2026-12-14"
+        },
+        {
+          "term": "Thames Water debt",
+          "hashtag": "#ThamesWater",
+          "why": "Thames Water cleared its creditor vote threshold to push 2027 maturities to March 2028",
+          "source": "https://www.watermagazine.co.uk/2026/12/14/thames-water-secures-creditor-support-for-interim-debt-restructuring/",
+          "date": "2026-12-14"
         },
         {
           "term": "data center water use",
           "hashtag": "#DataCenters",
-          "why": "Fluidstack gave $20 million to a Rio Grande Valley water supplier ahead of a $4 billion data center",
-          "source": "https://www.krgv.com/news/fluidstack-donates-20m-for-rio-hondo-water-upgrades-amid-data-center-questions/",
-          "date": "2026-12-13"
+          "why": "Washington says it cannot count data center water use; Nevada records put it near 2% of top accounts",
+          "source": "https://www.spokanepublicradio.org/2026-12-12/how-much-power-water-do-wa-data-centers-use-the-state-doesnt-know-report-finds",
+          "date": "2026-12-14"
         },
         {
-          "term": "PFAS treatment California",
+          "term": "waterless data center cooling",
+          "hashtag": "#WaterTech",
+          "why": "Karman Industries raised $320 million at a $1.6 billion valuation to cool data centers without water",
+          "source": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+          "date": "2026-12-14"
+        },
+        {
+          "term": "Texas fracking wastewater rivers",
+          "hashtag": "#ProducedWater",
+          "why": "Draft Texas permits would allow more than 33 million gallons a day of treated oilfield water toward the Pecos",
+          "source": "https://insideclimatenews.org/news/11122026/texas-oilfield-waste-discharge-permits/",
+          "date": "2026-12-14"
+        },
+        {
+          "term": "water rate increase",
+          "hashtag": "#WaterRates",
+          "why": "Spartanburg Water approved three years of rate increases weeks after a main burst",
+          "source": "https://www.yahoo.com/news/us/articles/less-month-historic-outage-spartanburg-153000889.html",
+          "date": "2026-12-14"
+        },
+        {
+          "term": "PFAS removal technology",
           "hashtag": "#PFAS",
-          "why": "California regulators held up Cal Water's PFAS treatment projects as a model on Dec 8; EPA testing deadlines start in 2027",
-          "source": "https://www.cpuc.ca.gov/news-and-updates/all-news/cal-water-pfas-remediation-model-of-success",
-          "date": "2026-12-13"
-        },
-        {
-          "term": "Colorado River water research",
-          "hashtag": "#ColoradoRiver",
-          "why": "NSF put $31 million into six energy and water consortia for the Colorado River Basin",
-          "source": "https://www.western-water.com/2026/12/12/colorado-river-water-shortage-31-million-funds-six-research-projects/",
-          "date": "2026-12-13"
+          "why": "University of Queensland's reusable PFAS sorbents gained commercial partner Onterris",
+          "source": "https://nationaltribune.com.au/uq-technologies-target-stubborn-forever-chemicals-in-water-and-waste",
+          "date": "2026-12-14"
         }
       ]
     },
@@ -429,7 +453,9 @@
         "#Montessori",
         "#KitchenScience",
         "#WomenInventors",
-        "#Stargazing"
+        "#Stargazing",
+        "#Ursids",
+        "#Geminids"
       ],
       "search_phrases": [
         "free educational games for kids",
@@ -442,58 +468,59 @@
         "no ads kids games",
         "meteor shower for kids",
         "winter break activities for kids",
-        "Christmas science experiments"
+        "Christmas science experiments",
+        "winter solstice for kids"
       ],
       "parent_hook": "Free, no ads, no sign up",
       "trending": [
         {
           "term": "Geminid meteor shower",
           "hashtag": "#Geminids",
-          "why": "Peaks tonight, Dec 13 into Dec 14; NASA says about 50 meteors an hour near 3 a.m. with the Moon set by 9 p.m.",
+          "why": "Peaked overnight Dec 13 into Dec 14; NASA put the rate near 50 an hour with little moonlight",
           "source": "https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/",
-          "date": "2026-12-13"
+          "date": "2026-12-14"
         },
         {
           "term": "meteor shower for kids",
           "hashtag": "#Stargazing",
-          "why": "NASA's 2026 Geminids guide gives simple viewing tips families can use this weekend",
+          "why": "Families who missed the Geminid peak are still searching viewing tips this week",
           "source": "https://www.nasa.gov/blogs/watch-the-skies/2026/12/08/dark-skies-dazzling-streaks-your-guide-to-the-2026-geminids/",
-          "date": "2026-12-13"
+          "date": "2026-12-14"
         },
         {
           "term": "Ursid meteor shower",
           "hashtag": "#Ursids",
           "why": "The Ursids are the next December shower after the Geminids",
-          "source": "https://www.fox5dc.com/news/december-2026-meteor-showers-when-watch-geminids-ursids-more.amp",
-          "date": "2026-12-13"
-        },
-        {
-          "term": "white Christmas forecast",
-          "hashtag": "#WhiteChristmas",
-          "why": "A US Google Trends breakout as forecasters map which regions may see snow on Christmas",
-          "source": "https://www.foxweather.com/weather-news/first-white-christmas-forecast-models-snow-2026",
-          "date": "2026-12-13"
+          "source": "https://www.fox5dc.com/news/december-2026-meteor-showers-when-watch-geminids-ursids-more",
+          "date": "2026-12-14"
         },
         {
           "term": "winter solstice for kids",
           "hashtag": "#WinterSolstice",
-          "why": "The shortest day of the year falls on Monday, Dec 21, 2026, and parent sites are posting solstice activities",
-          "source": "https://treehouseschoolhouse.com/blog/winter-solstice-kids-worksheet-activity",
-          "date": "2026-12-13"
+          "why": "The shortest day of the year falls on Monday, Dec 21, 2026, one week away",
+          "source": "https://www.redtedart.com/winter-solstice-ideas-for-kids/",
+          "date": "2026-12-14"
+        },
+        {
+          "term": "snow day activities for kids",
+          "hashtag": "#SnowDay",
+          "why": "Snow is forecast Monday around St. Louis and the KY3 area, both US Google Trends searches today",
+          "source": "https://trends.google.com/trending/rss?geo=US",
+          "date": "2026-12-14"
         },
         {
           "term": "winter break activities for kids",
           "hashtag": "#WinterBreak",
           "why": "Many US winter breaks start around Dec 21 and parent guides are filling up",
           "source": "https://kzookids.com/winter-break-activities/",
-          "date": "2026-12-13"
+          "date": "2026-12-14"
         },
         {
           "term": "Christmas science experiments",
           "hashtag": "#KidsScience",
-          "why": "Holiday science at home is a seasonal search two weeks before Christmas",
+          "why": "Holiday science at home is a seasonal search eleven days before Christmas",
           "source": "https://www.funwithkidsinla.com/post/december-holidays-for-kids",
-          "date": "2026-12-13"
+          "date": "2026-12-14"
         }
       ]
     }
