@@ -3,12 +3,12 @@
 > A free daily read on oil and gas from wellhead to market: prices, stocks, pipelines, policy, projects and people, with every fact sourced and dated. Each edition has a price board (crude, gas, products and calculated spreads), market and stock notes, a lead story traced through upstream, midstream, downstream and the market, briefs by segment, a regulatory docket, basin watch, a weekly leader profile and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [Iran says mines hit three more tankers in Hormuz as Brent waits at $84.77 for Monday](https://uticamidstream.com/): December 13, 2026. Brent goes into Monday at $84.77 after a 7.49% weekly drop, and the shipping risk that built its premium is back. Iran's Revolutionary Guards said Sunday that three tankers hit mines in Hormuz since Saturday evening.
-- [Gas and LNG: US gas futures gain 10.8% in a week oil lost 7.5%, with LNG feedgas on a record pace](https://uticamidstream.com/news/2026-12-13/us-gas-futures-gain-10-8-percent-in-a-week-oil-lost-7-5-percent-with.html)
-- [Upstream: Russia's oil output fell almost 9% in November to 8.06 million b/d after Ukrainian strikes, IEA says](https://uticamidstream.com/news/2026-12-13/russia-s-oil-output-fell-almost-9-percent-in-november-to-8-06-million-b.html)
-- [Regulation: British Columbia sets a price linked oil and gas royalty of 5% to 40% starting January 1](https://uticamidstream.com/news/2026-12-13/british-columbia-sets-a-price-linked-oil-and-gas-royalty-of-5-percent.html)
-- [Midstream: Goldman expects crude tanker rates to stay above twice historical averages through 2027](https://uticamidstream.com/news/2026-12-13/goldman-expects-crude-tanker-rates-to-stay-above-twice-historical.html)
-- [Midstream: WCS discount narrows to $22.40 as tanker rates ease and US refiners run harder](https://uticamidstream.com/news/2026-12-13/wcs-discount-narrows-to-22-40-as-tanker-rates-ease-and-us-refiners-run.html)
+- [Houthis say they hit a pump station on Saudi Arabia's Hormuz bypass pipeline; Brent climbs to $86](https://uticamidstream.com/): December 14, 2026. A Saudi pipeline that moves up to 7 million barrels a day around Hormuz is now a Houthi target, and Brent was up 1.45% to $86.00 early Monday. The Houthis say they hit Pumping Station No. 9 on Saturday.
+- [Upstream: BP sells its producing UK North Sea business to Serica Energy for up to $3.6 billion](https://uticamidstream.com/news/2026-12-14/bp-sells-its-producing-uk-north-sea-business-to-serica-energy-for-up-to.html)
+- [Regulation: Iraq says it will stay in OPEC but wants its quota lifted to as much as 5.9 million b/d](https://uticamidstream.com/news/2026-12-14/iraq-says-it-will-stay-in-opec-but-wants-its-quota-lifted-to-as-much-as.html)
+- [Midstream: Texas issues first draft permits to release treated Permian produced water toward the Pecos](https://uticamidstream.com/news/2026-12-14/texas-issues-first-draft-permits-to-release-treated-permian-produced.html)
+- [Gas and LNG: Northeast Asia's LNG imports hit the season's lowest since 2017, freeing US cargoes for Europe](https://uticamidstream.com/news/2026-12-14/northeast-asia-s-lng-imports-hit-the-season-s-lowest-since-2017-freeing.html)
+- [Upstream: Exxon's Guyana capacity reaches 1.1 million b/d as Roraima block stays under force majeure](https://uticamidstream.com/news/2026-12-14/exxon-s-guyana-capacity-reaches-1-1-million-b-d-as-roraima-block-stays.html)
 
 ## About
 - [How we work](https://uticamidstream.com/method.html)
@@ -17,6 +17,7 @@
 - [Sitemap](https://uticamidstream.com/sitemap.xml)
 
 ## Recent editions
+- [December 14, 2026: Houthis say they hit a pump station on Saudi Arabia's Hormuz bypass pipeline; Brent climbs to $86](https://uticamidstream.com/archive/2026-12-14.html)
 - [December 13, 2026: Iran says mines hit three more tankers in Hormuz as Brent waits at $84.77 for Monday](https://uticamidstream.com/archive/2026-12-13.html)
 - [December 12, 2026: Brent drops 6% to $84.77, its lowest since August, as the war premium fades](https://uticamidstream.com/archive/2026-12-12.html)
 - [December 11, 2026: US gas futures jump 8.9% to a 10 month high as LNG plants draw a record 20 Bcf/d](https://uticamidstream.com/archive/2026-12-11.html)
