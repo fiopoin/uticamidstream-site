@@ -3,12 +3,12 @@
 > A free daily read on oil and gas from wellhead to market: prices, stocks, pipelines, policy, projects and people, with every fact sourced and dated. Each edition has a price board (crude, gas, products and calculated spreads), market and stock notes, a lead story traced through upstream, midstream, downstream and the market, briefs by segment, a regulatory docket, basin watch, a weekly leader profile and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [Houthis say they hit a pump station on Saudi Arabia's Hormuz bypass pipeline; Brent climbs to $86](https://uticamidstream.com/): December 14, 2026. A Saudi pipeline that moves up to 7 million barrels a day around Hormuz is now a Houthi target, and Brent was up 1.45% to $86.00 early Monday. The Houthis say they hit Pumping Station No. 9 on Saturday.
-- [Upstream: BP sells its producing UK North Sea business to Serica Energy for up to $3.6 billion](https://uticamidstream.com/news/2026-12-14/bp-sells-its-producing-uk-north-sea-business-to-serica-energy-for-up-to.html)
-- [Regulation: Iraq says it will stay in OPEC but wants its quota lifted to as much as 5.9 million b/d](https://uticamidstream.com/news/2026-12-14/iraq-says-it-will-stay-in-opec-but-wants-its-quota-lifted-to-as-much-as.html)
-- [Midstream: Texas issues first draft permits to release treated Permian produced water toward the Pecos](https://uticamidstream.com/news/2026-12-14/texas-issues-first-draft-permits-to-release-treated-permian-produced.html)
-- [Gas and LNG: Northeast Asia's LNG imports hit the season's lowest since 2017, freeing US cargoes for Europe](https://uticamidstream.com/news/2026-12-14/northeast-asia-s-lng-imports-hit-the-season-s-lowest-since-2017-freeing.html)
-- [Upstream: Exxon's Guyana capacity reaches 1.1 million b/d as Roraima block stays under force majeure](https://uticamidstream.com/news/2026-12-14/exxon-s-guyana-capacity-reaches-1-1-million-b-d-as-roraima-block-stays.html)
+- [Trump says the US is working on a deal to ship crude to China for refining; freight runs $30 million a cargo](https://uticamidstream.com/): December 15, 2026. $30 million a cargo. That is the freight bill US crude would face going to China, after President Trump said Monday he wants a deal to send US oil there for refining. China has bought none since February 2025.
+- [Cross-industry: Baker Hughes sells its subsea and surface pressure business to Expro for $3.5 billion](https://uticamidstream.com/news/2026-12-15/baker-hughes-sells-its-subsea-and-surface-pressure-business-to-expro.html)
+- [Regulation: Saudi Arabia tells OPEC its November output fell 12%, but OPEC's own sources say it rose](https://uticamidstream.com/news/2026-12-15/saudi-arabia-tells-opec-its-november-output-fell-12-percent-but-opec-s.html)
+- [Gas and LNG: Satellite data show 11 of Qatar's 12 working LNG trains active, the most since March](https://uticamidstream.com/news/2026-12-15/satellite-data-show-11-of-qatar-s-12-working-lng-trains-active-the-most.html)
+- [Upstream: BP's shale unit sells SOCAR a stake in north Louisiana gas as Azerbaijan adds Haynesville exposure](https://uticamidstream.com/news/2026-12-15/bp-s-shale-unit-sells-socar-a-stake-in-north-louisiana-gas-as.html)
+- [Regulation: PHMSA gives commenters 15 more days on its LNG plant safety rewrite](https://uticamidstream.com/news/2026-12-15/phmsa-gives-commenters-15-more-days-on-its-lng-plant-safety-rewrite.html)
 
 ## About
 - [How we work](https://uticamidstream.com/method.html)
@@ -17,6 +17,7 @@
 - [Sitemap](https://uticamidstream.com/sitemap.xml)
 
 ## Recent editions
+- [December 15, 2026: Trump says the US is working on a deal to ship crude to China for refining; freight runs $30 million a cargo](https://uticamidstream.com/archive/2026-12-15.html)
 - [December 14, 2026: Houthis say they hit a pump station on Saudi Arabia's Hormuz bypass pipeline; Brent climbs to $86](https://uticamidstream.com/archive/2026-12-14.html)
 - [December 13, 2026: Iran says mines hit three more tankers in Hormuz as Brent waits at $84.77 for Monday](https://uticamidstream.com/archive/2026-12-13.html)
 - [December 12, 2026: Brent drops 6% to $84.77, its lowest since August, as the war premium fades](https://uticamidstream.com/archive/2026-12-12.html)

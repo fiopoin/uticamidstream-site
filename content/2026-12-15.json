@@ -1,0 +1,1239 @@
+{
+ "date": "2026-12-15",
+ "date_long": "December 15, 2026",
+ "edition": 28,
+ "prices": {
+  "asof": "Quotes as shown on OilPrice.com's price table at about 05:15 Central on Tuesday, December 15, 2026, during the overnight futures session. Changes are against the prior settlement. Rows carry the delay label the page showed; Murban and the OPEC basket were stale.",
+  "rows": [
+   {
+    "group": "Crude",
+    "name": "WTI (NYMEX)",
+    "value": "76.61",
+    "unit": "$/bbl",
+    "change": "-0.91",
+    "pct": "-1.17%",
+    "note": "Overnight trade; 11 minute delay label",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-prices"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "Brent (ICE)",
+    "value": "83.43",
+    "unit": "$/bbl",
+    "change": "-1.35",
+    "pct": "-1.59%",
+    "note": "Overnight trade; 11 minute delay label",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-prices"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "WTI Midland",
+    "value": "78.21",
+    "unit": "$/bbl",
+    "change": "+0.22",
+    "pct": "+0.28%",
+    "note": "11 hour delay label",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-prices"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "Murban",
+    "value": "81.65",
+    "unit": "$/bbl",
+    "change": "-0.34",
+    "pct": "-0.41%",
+    "note": "Stale: last updated December 14",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-prices"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "OPEC basket",
+    "value": "81.15",
+    "unit": "$/bbl",
+    "change": "-1.62",
+    "pct": "-1.96%",
+    "note": "Stale: 5 day delay label",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-prices"
+    }
+   },
+   {
+    "group": "Gas",
+    "name": "Henry Hub (NYMEX)",
+    "value": "3.897",
+    "unit": "$/MMBtu",
+    "change": "-0.042",
+    "pct": "-1.07%",
+    "note": "Overnight trade; 11 minute delay label",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-prices"
+    }
+   },
+   {
+    "group": "Products",
+    "name": "RBOB gasoline (NYMEX)",
+    "value": "2.320",
+    "unit": "$/gal",
+    "change": "-0.017",
+    "pct": "-0.72%",
+    "note": "Overnight trade; 11 minute delay label",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-prices"
+    }
+   },
+   {
+    "group": "Products",
+    "name": "ULSD heating oil (NYMEX)",
+    "value": "3.149",
+    "unit": "$/gal",
+    "change": "-0.009",
+    "pct": "-0.30%",
+    "note": "Overnight trade; 11 minute delay label",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-prices"
+    }
+   }
+  ],
+  "spreads": [
+   {
+    "name": "Brent over WTI",
+    "value": "$6.82/bbl",
+    "note": "Calculated from the two overnight quotes above."
+   },
+   {
+    "name": "Diesel over gasoline",
+    "value": "$34.82/bbl",
+    "note": "ULSD less RBOB, times 42 gallons. Calculated."
+   },
+   {
+    "name": "NYMEX 3-2-1 crack",
+    "value": "$32.44/bbl",
+    "note": "Two barrels of gasoline plus one of diesel, less three of WTI, per barrel. Calculated from the quotes above."
+   }
+  ]
+ },
+ "markets": {
+  "asof": "Close, Monday, December 14, 2026, the last US session.",
+  "indexes": [
+   {
+    "name": "S&P 500",
+    "value": "6,984.58",
+    "change": "-81.59",
+    "pct": "-1.2%"
+   },
+   {
+    "name": "Dow Jones Industrial Average",
+    "value": "48,499.55",
+    "change": "-494.33",
+    "pct": "-1.0%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "value": "23,308.75",
+    "change": "-279.21",
+    "pct": "-1.2%"
+   },
+   {
+    "name": "Russell 2000",
+    "value": "2,620.58",
+    "change": "-25.58",
+    "pct": "-1.0%"
+   }
+  ],
+  "index_source": {
+   "name": "AP via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"
+  },
+  "read": "Stocks rallied early Monday and then reversed, AP reported, with banks among the biggest drags on worries that higher rates slow the economy. The S&P 500 fell 1.2% to 6,984.58. In energy, oilfield services took the hit: Expro fell 12.3% and Baker Hughes 3.8% after their $3.5 billion subsea deal, and the VanEck Oil Services ETF lost 2.7%.",
+  "read_source": {
+   "name": "AP via Yahoo Finance",
+   "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"
+  },
+  "stocks": [
+   {
+    "ticker": "BKR",
+    "name": "Baker Hughes",
+    "segment": "Services",
+    "price": "44.62",
+    "pct": "-3.8%",
+    "note": "Gave back an overnight gain of about 6% after agreeing to sell its subsea and surface pressure business to Expro.",
+    "source": {
+     "name": "FinancialMarkets.com",
+     "url": "https://www.financialmarkets.com/article/expro-fell-7-in-its-first-session-after-the-baker-hughes-deal-management-pitched"
+    }
+   },
+   {
+    "ticker": "XPRO",
+    "name": "Expro",
+    "segment": "Services",
+    "price": "9.92",
+    "pct": "-12.3%",
+    "note": "Closed at a 52 week low on its first session after the deal; Baker Hughes will own about 47% of the combined company.",
+    "source": {
+     "name": "FinancialMarkets.com",
+     "url": "https://www.financialmarkets.com/article/expro-fell-7-in-its-first-session-after-the-baker-hughes-deal-management-pitched"
+    }
+   },
+   {
+    "ticker": "VLO",
+    "name": "Valero Energy",
+    "segment": "Downstream",
+    "note": "Turned lower Monday after the president said the US is working on a deal to send crude to China for refining.",
+    "source": {
+     "name": "Bloomberg via Energy Connects",
+     "url": "https://www.energyconnects.com/news/oil/2026/december/trump-says-us-in-talks-to-send-oil-to-china-for-refining/"
+    }
+   },
+   {
+    "ticker": "MPC",
+    "name": "Marathon Petroleum",
+    "segment": "Downstream",
+    "note": "Also turned lower on the China crude remarks, Bloomberg reported.",
+    "source": {
+     "name": "Bloomberg via Energy Connects",
+     "url": "https://www.energyconnects.com/news/oil/2026/december/trump-says-us-in-talks-to-send-oil-to-china-for-refining/"
+    }
+   },
+   {
+    "ticker": "PSX",
+    "name": "Phillips 66",
+    "segment": "Downstream",
+    "note": "Third of the large US refiners that slipped after the comments.",
+    "source": {
+     "name": "Bloomberg via Energy Connects",
+     "url": "https://www.energyconnects.com/news/oil/2026/december/trump-says-us-in-talks-to-send-oil-to-china-for-refining/"
+    }
+   },
+   {
+    "ticker": "BP",
+    "name": "BP",
+    "segment": "Upstream",
+    "note": "Its US shale unit BPX agreed to sell SOCAR a non operated stake in a north Louisiana gas development; terms not disclosed.",
+    "source": {
+     "name": "MarineLink",
+     "url": "https://www.marinelink.com/news/bp-us-shale-unite-sells-natural-gas-545051"
+    }
+   }
+  ]
+ },
+ "lead": {
+  "kicker": "Crude exports: United States and China",
+  "chain": [
+   "upstream",
+   "midstream",
+   "downstream",
+   "market"
+  ],
+  "headline": "Trump says the US is working on a deal to ship crude to China for refining; freight runs $30 million a cargo",
+  "dek": "China has bought no US crude since February 2025. Beijing has not confirmed talks, and Trump hosts Xi at dinner on Tuesday.",
+  "body": [
+   "President Trump said on Monday, December 14, at the opening of the G20 summit in Doral, Florida, that the US hopes to reach a deal with President Xi Jinping to send US oil to China for refining, Reuters reported. He gave no volumes, timing or terms. The White House declined to add detail, and Xi did not mention oil in his own remarks. The US has shipped no crude to China since February 2025, according to EIA data cited by Reuters.",
+   "Freight is the first obstacle. Chartering a tanker that carries about 2 million barrels now costs around $30 million on top of the oil, against $4 million to $20 million a ship in the early 2020s, when China bought US crude regularly, Bloomberg reported. Rory Johnston of Commodity Context said a deal would matter mostly as a signal of whether Beijing will ease or drop its import tariff on US crude, and that freight would stay a problem even without it.",
+   "Shares of Valero, Marathon Petroleum and Phillips 66 turned lower after the comments, Bloomberg reported, with US gasoline above $3.40 a gallon and diesel above $5. Oil kept falling overnight: Brent traded at $83.43 and WTI at $76.61 at about 05:15 Central on Tuesday, down 1.6% and 1.2%. Trump hosts Xi at a bilateral dinner on Tuesday, The National reported."
+  ],
+  "flow": {
+   "upstream": "US shale gets a possible new buyer for light sweet crude, the world's largest importer.",
+   "midstream": "Gulf Coast export docks and VLCC owners: freight is about $30 million per 2 million barrel cargo.",
+   "downstream": "US refiners slipped on the remarks; China's refinery runs were about 1.5 million b/d below a year earlier in November.",
+   "market": "Brent over WTI is $6.82, well under the roughly $15 a barrel that freight now costs to China."
+  },
+  "use": [
+   {
+    "who": "US crude exporters and traders",
+    "text": "Nothing is signed. Watch for a statement after Tuesday's Trump and Xi dinner and any change to China's tariff on US crude before quoting cargoes."
+   },
+   {
+    "who": "Tanker owners and charterers",
+    "text": "A US Gulf to China crude trade would add long haul demand at a time when VLCC rates already price about $15 a barrel for the voyage."
+   },
+   {
+    "who": "US refiners",
+    "text": "The market read the idea as a threat to the cost edge of US plants. With diesel above $5, crude sent abroad competes with domestic runs."
+   },
+   {
+    "who": "Producers in the Permian and Eagle Ford",
+    "text": "A China outlet would matter most for light sweet barrels. The test is whether the delivered price beats Asian buyers' alternatives after freight."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Reuters via Investing.com",
+    "url": "https://www.investing.com/news/commodities-news/trump-says-he-is-working-on-oil-deal-with-china-5085707"
+   },
+   {
+    "name": "Bloomberg via Energy Connects",
+    "url": "https://www.energyconnects.com/news/oil/2026/december/trump-says-us-in-talks-to-send-oil-to-china-for-refining/"
+   },
+   {
+    "name": "gCaptain (Bloomberg)",
+    "url": "https://gcaptain.com/trump-eyes-restart-of-u-s-oil-shipments-to-china-as-high-tanker-rates-pose-hurdle/"
+   },
+   {
+    "name": "The National (Dec 13, 2026)",
+    "url": "https://thenationalnews.com/news/us/2026/12/13/trumps-g20-summit-to-focus-on-pageantry-china-ties-and-iran"
+   },
+   {
+    "name": "OilPrice.com",
+    "url": "https://oilprice.com/oil-prices"
+   }
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "How we got here",
+     "paras": [
+      "US crude sales to China peaked at about 395,000 b/d in 2020, after the Phase 1 trade deal, and were 193,000 b/d worth $6 billion in 2024, Reuters reported in May. During the tariff fight Beijing put a 20% tariff on US crude, and flows stopped; EIA data show no US crude shipments to China since February 2025. In November, the US, China and Russia signed a declaration pledging to raise fuel output to ease the economic hit from the Iran war, Reuters reported."
+     ]
+    },
+    {
+     "title": "The numbers in context",
+     "paras": [
+      "At about $30 million for a 2 million barrel cargo, freight to China works out to roughly $15 a barrel, our calculation from Bloomberg's figures. In the early 2020s the same voyage cost $4 million to $20 million, or about $2 to $10 a barrel. The Brent premium over WTI, a common gauge of how well US crude competes abroad, was $6.82 at 05:15 Central on Tuesday, calculated from OilPrice.com quotes. Freight alone is more than twice that spread. China's November crude imports ran at their highest daily rate since February, Reuters reported, while Rystad Energy put Chinese refinery runs about 1.5 million b/d below a year earlier."
+     ]
+    },
+    {
+     "title": "Who is exposed",
+     "paras": [
+      "US producers of light sweet crude and the Gulf Coast terminals that load it gain a buyer only if the delivered price works. VLCC owners would gain long haul cargoes. US refiners took the remarks as a cost risk: Valero, Marathon Petroleum and Phillips 66 all turned lower Monday. Chinese refiners have cut runs since prices rose during the war, so their appetite is the open question. Political risk sits in Washington too: in 2023 the House voted to bar sales of reserve crude to China after about 1 million barrels released in 2022 went to a Sinopec unit, Bloomberg reported."
+     ]
+    },
+    {
+     "title": "What comes next",
+     "paras": [
+      "Trump hosts Xi at a bilateral dinner on Tuesday, December 15, the second day of the summit; the White House said no announcements were expected. The EIA's weekly petroleum report on Wednesday, December 16, shows US crude exports. The clearest signal would be a change to China's tariff on US crude, which Johnston called the main thing to watch."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Reuters via BOE Report (May 11, 2026)",
+     "url": "https://boereport.com/2026/05/11/a-trump-xi-deal-could-revive-us-energy-exports-to-china/amp/"
+    },
+    {
+     "name": "The National (Dec 13, 2026)",
+     "url": "https://thenationalnews.com/news/us/2026/12/13/trumps-g20-summit-to-focus-on-pageantry-china-ties-and-iran"
+    },
+    {
+     "name": "Bloomberg via Energy Connects",
+     "url": "https://www.energyconnects.com/news/oil/2026/december/trump-says-us-in-talks-to-send-oil-to-china-for-refining/"
+    },
+    {
+     "name": "Reuters via Investing.com",
+     "url": "https://www.investing.com/news/commodities-news/trump-says-he-is-working-on-oil-deal-with-china-5085707"
+    },
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-prices"
+    }
+   ]
+  }
+ },
+ "briefs": [
+  {
+   "id": "money",
+   "segment": "Cross-industry",
+   "setting": "Offshore services",
+   "region": "Global",
+   "headline": "Baker Hughes sells its subsea and surface pressure business to Expro for $3.5 billion",
+   "text": "Baker Hughes agreed on Sunday, December 13, to sell its Subsea and Surface Pressure Systems business, which makes subsea production systems and flexible pipe, to Expro for about $3.5 billion, or about 7 times the unit's expected 2026 EBITDA. Baker Hughes gets $1.925 billion in cash, $350 million of Expro preferred stock paying 9.5%, and about 98.9 million new Expro shares, leaving it with about 47% of the combined company. Expro expects $150 million of yearly cost savings. Closing is expected in the second half of 2027. On Monday Expro closed down 12.3% at $9.92 and Baker Hughes down 3.8% at $44.62.",
+   "why": "Subsea hardware moves to a company worth about $1.3 billion before the deal, and investors marked down both sides on day one.",
+   "sources": [
+    {
+     "name": "Baker Hughes release (SEC 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001701605/000121390026129095/ea031529101ex99-2.htm"
+    },
+    {
+     "name": "Baker Hughes investor slides (SEC 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/0001701605/000121390026129095/ea031529101ex99-1.htm"
+    },
+    {
+     "name": "FinancialMarkets.com",
+     "url": "https://www.financialmarkets.com/article/expro-fell-7-in-its-first-session-after-the-baker-hughes-deal-management-pitched"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Baker Hughes has been turning itself into what chief executive Lorenzo Simonelli calls an industrialized energy solutions company. In July it completed its $13.6 billion purchase of Chart Industries, which became a third operating segment aimed at LNG, gas infrastructure, carbon capture and data centers, World Oil and Offshore Technology reported. Selling the subsea arm, which depends on offshore project cycles, is the other half of that shift. UBS said on Monday the sale moves Baker Hughes toward higher margin and more recurring revenue, MT Newswires reported."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "The stock part of the price valued Expro at $12.39 a share, a 9.6% premium to Friday's $11.30 close, StockAnalysis reported. After Monday's fall to $9.92, the 98.9 million shares Baker Hughes is due to receive were worth about $981 million, against the $1.225 billion assigned to them, our calculation. Expro was worth about $1.31 billion at Friday's close, less than the cash it is paying. The whole deal is about 7% of Baker Hughes' market value of about $48.04 billion at that close, our calculation. The combined company would have had about $4.4 billion of 2026 revenue and $835 million of adjusted EBITDA, a simple sum the companies say is not pro forma."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Expro's current holders drop to about 53% of the company and carry new debt: a $1 billion credit line and other borrowing, backed by a $1.5 billion bridge loan from Citigroup, HSBC and Wells Fargo. Baker Hughes holds a large stake in a company it does not control, with three of seven board seats and its shares unlocking in thirds at 6, 12 and 18 months after closing. Offshore operators buying trees and flexible pipe will deal with a new owner."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "The deal needs Expro shareholder approval and antitrust and foreign investment clearances, with closing expected in the second half of 2027. Baker Hughes targets leverage of 1.5 times or less by the second half of 2028."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "World Oil (Jul 16, 2026)",
+      "url": "https://worldoil.com/news/2026/7/16/baker-hughes-closes-chart-acquisition-adds-third-operating-segment/"
+     },
+     {
+      "name": "Offshore Technology",
+      "url": "https://www.offshore-technology.com/news/baker-hughes-13-6bn-chart-industries-acquisition"
+     },
+     {
+      "name": "StockAnalysis",
+      "url": "https://stockanalysis.com/news/baker-hughes-sells-subsea-unit-expro/"
+     },
+     {
+      "name": "MarketScreener (MT Newswires)",
+      "url": "https://www.marketscreener.com/news/baker-hughes-sale-of-ssps-advances-portfolio-shift-toward-higher-margin-businesses-ubs-says-ce7850dedd89f122"
+     }
+    ]
+   }
+  },
+  {
+   "id": "world",
+   "segment": "Regulation",
+   "setting": "Global supply",
+   "region": "Saudi Arabia and OPEC+",
+   "headline": "Saudi Arabia tells OPEC its November output fell 12%, but OPEC's own sources say it rose",
+   "text": "Saudi Arabia reported to OPEC that it pumped 9.30 million b/d in November, down from 10.563 million in October, OPEC's monthly report showed on Monday, December 14. The report's secondary sources put Saudi output at 9.502 million b/d, up 308,000. Saudi supply to market, which includes storage draws, rose to 9.534 million b/d. Total OPEC+ crude output rose about 115,000 b/d to 41.45 million. OPEC cut its 2026 world demand growth forecast to about 120,000 b/d and kept 2027 at about 2.55 million b/d.",
+   "why": "The gap between Riyadh's figure and OPEC's estimates matters as the group argues over capacity and 2027 quotas while Hormuz attacks continue.",
+   "sources": [
+    {
+     "name": "Reuters via BNN Bloomberg",
+     "url": "https://www.bnnbloomberg.ca/markets/oil/2026/12/14/saudi-arabia-cuts-oil-production-sharply-in-november/"
+    },
+    {
+     "name": "Edge Consultancy (OPEC MOMR summary)",
+     "url": "https://edgeconsultancykw.com/opec-momr-december-2026/"
+    },
+    {
+     "name": "The Company Chronicle",
+     "url": "https://thecompanychronicle.com/story/saudi-oil-output-down-12-percent-opec-report-supply-up-december-14-2026"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "October's self reported 10.563 million b/d was Saudi Arabia's highest since February, before the Iran war disrupted Gulf flows, Reuters reported. A Bloomberg survey on December 7 had November output down 650,000 b/d to 9.22 million. On December 11 the IEA said Saudi crude production fell 740,000 b/d in November and that Gulf exports ran 28% below prewar levels, The National reported. OPEC said the cut came as attacks on tankers around Hormuz continued for a second month."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "The difference between the Saudi figure and OPEC's secondary sources is about 202,000 b/d, our calculation, and the two point in opposite directions. OPEC+ output of 41.45 million b/d sits about 650,000 b/d under OPEC's estimate of 42.1 million b/d as the 2026 call on the group's crude, our calculation from the report. Brent averaged $94.91 in November, down $13.43 from October, and traded at $83.43 early Tuesday. OPEC members as a group added 447,000 b/d to 27.663 million, with Iraq up 90,000 and Kuwait up 62,000. Commercial oil stocks in OECD countries were 2,740 million barrels in October, 47.3 million below the five year average, by OPEC's count, which leaves less cushion if Gulf loadings slip again."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Asian and European buyers of Arab grades plan around Saudi loadings, so a 12% drop by Riyadh's count and a rise by OPEC's leaves them reading tanker data. Iraq, which wants a larger quota, produced 4.638 million b/d by secondary sources, close to the 4.9 million b/d capacity an outside review for OPEC+ assigned it, OilPrice.com reported on November 30. Russia's output fell 218,000 b/d, and the group's non OPEC members together lost 332,000 b/d in the month."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "OPEC's next monthly report is due January 18, 2027. OPEC+ deferred its 2027 production decision to a ministerial meeting on June 6, 2027, or earlier. The EIA reports US crude inventories on Wednesday, December 16."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "The National (Dec 11, 2026)",
+      "url": "https://www.thenationalnews.com/business/energy/2026/12/11/gulf-attacks-wipe-out-oil-supply-recovery-as-saudi-and-uae-output-slumps-iea-says/"
+     },
+     {
+      "name": "OilPrice.com (Nov 30, 2026)",
+      "url": "https://oilprice.com/Energy/Energy-General/OPEC-Deadlocked-as-Iraq-Demands-Higher-Oil-Production-Quota.html"
+     },
+     {
+      "name": "Upstox",
+      "url": "https://upstox.com/news/business-news/latest-updates/opec-fails-to-agree-on-2027-output-levels-defers-decision-to-june/article-204138"
+     },
+     {
+      "name": "The Company Chronicle",
+      "url": "https://thecompanychronicle.com/story/saudi-oil-output-down-12-percent-opec-report-supply-up-december-14-2026"
+     }
+    ]
+   }
+  },
+  {
+   "id": "qatarlng",
+   "segment": "Gas and LNG",
+   "setting": "LNG",
+   "region": "Qatar",
+   "headline": "Satellite data show 11 of Qatar's 12 working LNG trains active, the most since March",
+   "text": "At least 11 of the 12 operable trains at Ras Laffan showed thermal activity on December 14, the most since the plant was attacked in March, Bloomberg reported from satellite data on December 15. Heat signatures show activity, not necessarily full output, and two damaged trains are expected to take about three years to repair. About two cargoes a day left Ras Laffan in December against three before the war, Kpler data show. An LNG tanker was hit by an unidentified object in the Strait of Hormuz on Monday, the second this month. QatarEnergy did not comment.",
+   "why": "Asian and European gas prices are still more than double prewar levels; more Qatari supply would ease them only if cargoes can clear the strait.",
+   "sources": [
+    {
+     "name": "gCaptain (Bloomberg)",
+     "url": "https://gcaptain.com/qatar-appears-to-resume-nearly-all-operable-lng-production-units/"
+    }
+   ]
+  },
+  {
+   "id": "haynesville",
+   "segment": "Upstream",
+   "setting": "Onshore gas",
+   "region": "Louisiana and East Texas",
+   "headline": "BP's shale unit sells SOCAR a stake in north Louisiana gas as Azerbaijan adds Haynesville exposure",
+   "text": "BPX Energy agreed to sell SOCAR Haynesville Energy, a unit of Azerbaijan's state oil company, a non operated stake in a north Louisiana gas development, with BPX staying operator and drilling expected to finish in 2027, MarineLink reported on December 14. A separate framework covers possible sales of other north Louisiana interests and work on about 12,000 acres in East Texas. Terms were not disclosed. The deals were signed at the G20 summit. SOCAR agreed in September to buy stakes in Comstock Resources' Haynesville assets for $1.65 billion.",
+   "why": "Foreign state buyers keep paying for Haynesville gas, the supply basin closest to Gulf Coast LNG plants.",
+   "sources": [
+    {
+     "name": "MarineLink",
+     "url": "https://www.marinelink.com/news/bp-us-shale-unite-sells-natural-gas-545051"
+    }
+   ]
+  },
+  {
+   "id": "phmsalng",
+   "segment": "Regulation",
+   "setting": "LNG",
+   "region": "United States",
+   "headline": "PHMSA gives commenters 15 more days on its LNG plant safety rewrite",
+   "text": "PHMSA extended the comment period on its proposed amendments to LNG facility safety rules to January 19, 2027, from January 4, in a Federal Register notice on December 14 (docket PHMSA-2019-0091). The Pipeline Safety Trust, and Earthjustice with the Environmental Defense Fund, had each asked for 30 days. The proposal, published November 3, would adopt newer industry standards and respond to congressional mandates on risk based approaches.",
+   "why": "LNG developers are watching two parallel rewrites, this one and FERC's blanket authorization proposal, whose comments are due December 21.",
+   "sources": [
+    {
+     "name": "Federal Register via Justia",
+     "url": "https://regulations.justia.com/regulations/fedreg/2026/12/14/2026-25324.html"
+    }
+   ]
+  }
+ ],
+ "docket": [
+  {
+   "agency": "OPEC Secretariat",
+   "action": "December Monthly Oil Market Report",
+   "date": "Released Dec 14, 2026",
+   "status": "Published; next report Jan 18, 2027",
+   "means": "Saudi Arabia reported November output of 9.30 million b/d; secondary sources put it at 9.502 million.",
+   "source": {
+    "name": "Edge Consultancy (OPEC MOMR summary)",
+    "url": "https://edgeconsultancykw.com/opec-momr-december-2026/"
+   }
+  },
+  {
+   "agency": "Expro shareholders, antitrust and foreign investment regulators",
+   "action": "Expro's $3.5 billion purchase of Baker Hughes' Subsea and Surface Pressure Systems business",
+   "date": "Announced Dec 13, 2026",
+   "status": "Pending; close expected 2H 2027",
+   "means": "Baker Hughes would own about 47% of Expro and name three of seven directors.",
+   "source": {
+    "name": "Baker Hughes release (SEC 8-K)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001701605/000121390026129095/ea031529101ex99-2.htm"
+   }
+  },
+  {
+   "agency": "White House and China",
+   "action": "Possible deal to export US crude to China for refining",
+   "date": "Raised Dec 14, 2026",
+   "status": "No terms; China has not confirmed talks",
+   "means": "Would be the first US crude to China since February 2025.",
+   "source": {
+    "name": "Reuters via Investing.com",
+    "url": "https://www.investing.com/news/commodities-news/trump-says-he-is-working-on-oil-deal-with-china-5085707"
+   }
+  },
+  {
+   "agency": "BPX Energy and SOCAR",
+   "action": "Sale of a non operated stake in a north Louisiana gas development",
+   "date": "Signed Dec 13 to 14, 2026",
+   "status": "Agreed; terms not disclosed",
+   "means": "A framework also covers about 12,000 acres in East Texas.",
+   "source": {
+    "name": "MarineLink",
+    "url": "https://www.marinelink.com/news/bp-us-shale-unite-sells-natural-gas-545051"
+   }
+  },
+  {
+   "agency": "Saudi Arabia, Iran IRGC navy, US CENTCOM and UKMTO",
+   "action": "Houthi and Iranian claims of attacks on Saudi energy sites and Hormuz tankers",
+   "date": "Dec 12 to 14, 2026",
+   "status": "Houthi and IRGC claims unverified; CENTCOM calls mine claims false; UKMTO confirmed a projectile strike off Limah on Dec 14",
+   "means": "Houthis claim a hit on East-West pipeline Pumping Station No. 9; Saudi Arabia has not confirmed damage.",
+   "source": {
+    "name": "South24 Center",
+    "url": "https://south24.net/news/newse.php?nid=5935"
+   }
+  },
+  {
+   "agency": "Texas Commission on Environmental Quality",
+   "action": "Draft permits for treated produced water discharges by NGL, Western Midstream and Texas Pacific Water Resources",
+   "date": "Released week of Dec 7, 2026",
+   "status": "30 day comment period; public meetings in January",
+   "means": "Up to about 33.7 million gallons a day combined into waters feeding the Pecos River.",
+   "source": {
+    "name": "Inside Climate News",
+    "url": "https://insideclimatenews.org/news/11122026/texas-oilfield-waste-discharge-permits/"
+   }
+  },
+  {
+   "agency": "UK government and regulators",
+   "action": "BP's sale of its UK North Sea business to Serica Energy, up to $3.6 billion",
+   "date": "Agreed Dec 13, 2026",
+   "status": "Pending approvals; close expected by end of 2027",
+   "means": "About 80,000 boe/d and 1,000 staff move to Serica; BP keeps the Andrew hub.",
+   "source": {
+    "name": "World Oil",
+    "url": "https://www.worldoil.com/news/2026/12/13/bp-to-sell-north-sea-business-to-serica-energy-for-up-to-3-6-billion/"
+   }
+  },
+  {
+   "agency": "British Columbia Ministry of Energy",
+   "action": "New oil and gas royalty framework",
+   "date": "Announced Dec 11, 2026; effective Jan 1, 2027",
+   "status": "Announced",
+   "means": "5% minimum during cost recovery, then 5% to 40% depending on price.",
+   "source": {
+    "name": "Canadian Press via BOE Report",
+    "url": "https://boereport.com/2026/12/11/oil-and-gas-royalties-in-b-c-to-go-up-as-prices-rise-under-new-system/"
+   }
+  },
+  {
+   "agency": "International Energy Agency",
+   "action": "Russian supply estimate in the December Oil Market Report",
+   "date": "Released Dec 11, 2026",
+   "status": "Published",
+   "means": "November output 8.06 million b/d, down about 760,000 b/d; 2027 forecast cut to 9.6 million b/d.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/11/russias-oil-output-plunges-almost-9-in-november-on-ukrainian-strikes-iea-says/"
+   }
+  },
+  {
+   "agency": "US House of Representatives",
+   "action": "War powers resolution directing withdrawal of US forces from hostilities with Iran unless Congress authorizes them",
+   "date": "Passed Dec 10, 2026",
+   "status": "Passed 213 to 208; Senate action unclear",
+   "means": "The Senate rejected the previous House passed resolution in November. Brent fell 6% the next day.",
+   "source": {
+    "name": "Stars and Stripes",
+    "url": "https://www.stripes.com/theaters/us/2026-12-10/house-passes-war-powers-resolution-23724676.html"
+   }
+  },
+  {
+   "agency": "ERCOT and Public Utility Commission of Texas",
+   "action": "Review of proposed data centers seeking grid connection",
+   "date": "Released Dec 10, 2026; PUC meeting Dec 17",
+   "status": "234 viable, 18 disqualified",
+   "means": "Developers project 184.3 GW of peak demand by 2032 and about $4 trillion of investment.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/11/texas-power-demand-could-triple-over-next-8-years-on-data-center-boom-grid-operator-says/"
+   }
+  },
+  {
+   "agency": "EPA Region 5",
+   "action": "Draft permits for changes to ADM's Decatur carbon storage operation (EPA-R05-OW-2026-10297)",
+   "date": "Comment period opened by Dec 10, 2026",
+   "status": "Open for public comment",
+   "means": "Could support CO2 storage for the Broadwing gas plant; follows a 2024 leak and 2025 compliance order.",
+   "source": {
+    "name": "WAND",
+    "url": "https://www.wandtv.com/2026/12/10/epa-opens-public-comment-adm-carbon-storage-proposal-decatur/"
+   }
+  },
+  {
+   "agency": "Greenfire Resources shareholders",
+   "action": "Special meeting on Strathcona Resources' acquisition of Greenfire",
+   "date": "Jan 12, 2027",
+   "status": "Founder Robert Logan opposes the terms",
+   "means": "Logan says the deal values Greenfire at about C$2.7 to 2.9 billion and that no market check was run.",
+   "source": {
+    "name": "Robert Logan release (CNW) via BOE Report",
+    "url": "https://boereport.com/2026/12/11/strathcona-is-acquiring-greenfire-on-the-cheap/"
+   }
+  },
+  {
+   "agency": "Saskatchewan and Cardinal Energy",
+   "action": "Conditional approval under the Oil Infrastructure Investment Program for a 76 km thermal oil line",
+   "date": "Announced Dec 8, 2026",
+   "status": "Sanctioned; in service targeted Q4 2027",
+   "means": "About 40,000 b/d of raw crude; Cardinal expects a 20% royalty and tax credit on eligible spending.",
+   "source": {
+    "name": "Business News Today",
+    "url": "https://business-news-today.com/cardinal-energy-raises-capital-budget-to-c300m-and-sanctions-40000-bpd-oil-pipeline/"
+   }
+  },
+  {
+   "agency": "International Energy Agency",
+   "action": "December Oil Market Report",
+   "date": "Released Dec 11, 2026",
+   "status": "Published",
+   "means": "2027 supply cut 1.3 million b/d to 106.9 million; surplus 2.5 million b/d, down from 3.8 million.",
+   "source": {
+    "name": "The National",
+    "url": "https://www.thenationalnews.com/business/energy/2026/12/11/gulf-attacks-wipe-out-oil-supply-recovery-as-saudi-and-uae-output-slumps-iea-says/"
+   }
+  },
+  {
+   "agency": "EIA",
+   "action": "Weekly natural gas storage report",
+   "date": "Released Dec 10, 2026",
+   "status": "Published; next report Dec 17",
+   "means": "23 Bcf withdrawal against a 96 Bcf five year average; stocks 4.6% above normal.",
+   "source": {
+    "name": "Barchart via Nasdaq",
+    "url": "https://nasdaq.com/articles/nat-gas-prices-soar-expected-us-cold-spell"
+   }
+  },
+  {
+   "agency": "Pennsylvania DEP",
+   "action": "Court petition to enforce the Upper Makefield jet fuel cleanup order against Sunoco Pipeline",
+   "date": "Reported Dec 8, 2026",
+   "status": "Filed",
+   "means": "Seeks compliance with a March order; jet fuel found in three monitoring wells in November.",
+   "source": {
+    "name": "FOX 29 Philadelphia",
+    "url": "https://fox29.com/news/upper-makefield-jet-fuel-leak-dep-files-court-petition-against-sunoco"
+   }
+  },
+  {
+   "agency": "Shell",
+   "action": "Sale of a majority stake in the idled Convent refinery",
+   "date": "Reported Dec 9, 2026",
+   "status": "Final bids due in December; Shell says nothing is confirmed",
+   "means": "Could return 211,000 b/d to service; restart cost put at $1 to $1.5 billion by one source.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/09/shell-in-talks-with-buyers-looking-to-restart-idled-louisiana-refinery-sources-say/"
+   }
+  },
+  {
+   "agency": "Federal Reserve",
+   "action": "Quarter point rate increase",
+   "date": "Dec 9, 2026",
+   "status": "In effect; range 4.00% to 4.25%",
+   "means": "Second increase of 2026; projections point to two more in 2027, which raises project borrowing costs.",
+   "source": {
+    "name": "The Library market report",
+    "url": "https://thelibraryestate.com/futures-options-market-report-oil-settles-lower-as-u-s-stock-builds-beat-forecasts-on-fed-hike-day-dec-9-2026/"
+   }
+  },
+  {
+   "agency": "Kinder Morgan board",
+   "action": "2027 budget: $4.4 billion discretionary spending",
+   "date": "Vote in January 2027",
+   "status": "Preliminary; fourth quarter results expected Jan 20",
+   "means": "Adjusted EPS of $1.50 and a $1.21 annual dividend.",
+   "source": {
+    "name": "Kinder Morgan (Business Wire)",
+    "url": "https://www.financialcontent.com/article/bizwire-2026-12-8-kinder-morgan-announces-2027-financial-outlook"
+   }
+  },
+  {
+   "agency": "FERC",
+   "action": "Southern Natural Gas Southeast Connector, $7.6 billion",
+   "date": "Pre filing planned Q4 2026",
+   "status": "Not yet certificated; application due Q3 2027",
+   "means": "Up to 2.6 Bcf/d and about 470 miles; another 1 Bcf/d under discussion.",
+   "source": {
+    "name": "Kinder Morgan Southeast Connector fact sheet",
+    "url": "https://www.kindermorgan.com/getattachment/b5350ca3-5ceb-4b3b-bb90-3caf41110bd2/11-06-26-Southeast-Connector-Fact-Sheet.pdf?lang=en-US"
+   }
+  },
+  {
+   "agency": "White House and New York",
+   "action": "Williams' Constitution Pipeline, 125 miles",
+   "date": "Reported Dec 9, 2026",
+   "status": "Federal support; New York objections and buyers unresolved",
+   "means": "Would carry Pennsylvania gas into New York.",
+   "source": {
+    "name": "OK Energy Today",
+    "url": "https://okenergytoday.com/2026/12/white-house-supports-williams-constitution-pipeline-effort-in-new-york/"
+   }
+  },
+  {
+   "agency": "US Treasury (OFAC) and State Department",
+   "action": "Sanctions on the Baranskyi network and two tankers moving Iranian oil",
+   "date": "Dec 8, 2026",
+   "status": "In effect",
+   "means": "Counterparties face blocking and secondary sanctions risk.",
+   "source": {
+    "name": "WBTV",
+    "url": "https://www.wbtv.com/2026/12/08/us-sanctions-shipping-network-over-iranian-oil-treasury-says/"
+   }
+  },
+  {
+   "agency": "EIA",
+   "action": "December Short-Term Energy Outlook",
+   "date": "Released Dec 8, 2026",
+   "status": "Published",
+   "means": "Brent $85 and Henry Hub $2.91 in 2027; US crude 14.3 million b/d.",
+   "source": {
+    "name": "Oil & Gas Journal",
+    "url": "https://www.ogj.com/general-interest/economics-markets/news/55423792/eia-brent-to-average-85-bbl-in-2027-as-global-oil-inventories-build"
+   }
+  },
+  {
+   "agency": "FERC",
+   "action": "WBI Energy application for the Bakken East pipeline",
+   "date": "Filed Dec 3, 2026",
+   "status": "Pending",
+   "means": "1.4 Bcf/d, about 350 miles, $2.8 to $3.1 billion; phase one late 2029.",
+   "source": {
+    "name": "MDU Resources",
+    "url": "https://www.prnewswire.com/news-releases/wbi-energy-files-ferc-application-for-bakken-east-pipeline-project-302957227.html"
+   }
+  },
+  {
+   "agency": "Competition Bureau (Canada)",
+   "action": "Ovintiv's C$1.7 billion purchase of CSV Midstream Solutions from Northleaf",
+   "date": "Announced Dec 7, 2026",
+   "status": "Pending; cannot close before Jan 4, 2027",
+   "means": "Five processing plants and one compression facility, 650 MMcf/d gross; close expected in Q1 2027.",
+   "source": {
+    "name": "Ovintiv",
+    "url": "https://investor.ovintiv.com/2026-12-07-Ovintiv-Announces-Agreement-to-Acquire-CSV-Midstream-Solutions-Corp"
+   }
+  },
+  {
+   "agency": "Regulators and BKV",
+   "action": "BKV's $2 billion purchase of SM Energy's remaining South Texas assets",
+   "date": "Announced Dec 7, 2026",
+   "status": "Pending; close expected Q1 2027",
+   "means": "About 46,000 boe/d in Webb and Dimmit counties; BKV is selling $475 million of stock.",
+   "source": {
+    "name": "SM Energy via BOE Report",
+    "url": "https://boereport.com/2026/12/07/sm-energy-to-divest-remaining-south-texas-assets-for-2-billion/"
+   }
+  },
+  {
+   "agency": "Avenrock Energy and Artis Exploration",
+   "action": "Acquisition of Artis, about 15,000 boe/d in the East Shale Duvernay",
+   "date": "Announced Dec 7, 2026",
+   "status": "Agreed; closing date not given",
+   "means": "Avenrock becomes the largest private Duvernay operator.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/07/carlyle-backed-avenrock-to-buy-canadas-artis-exploration/"
+   }
+  },
+  {
+   "agency": "California Public Utilities Commission",
+   "action": "Proposed decision allowing Rockpoint Gas Storage to take control of Wild Goose and Lodi storage",
+   "date": "Issued by Dec 7, 2026",
+   "status": "Proposed; final vote expected at the next regular meeting",
+   "means": "The application was unopposed; Rockpoint owns about 283 Bcf of storage across six facilities.",
+   "source": {
+    "name": "Rockpoint Gas Storage via BOE Report",
+    "url": "https://boereport.com/2026/12/07/rockpoint-gas-storage-inc-announces-receipt-of-proposed-decision-by-california-public-utilities-commission-regarding-potential-future-acquisition-of-controlling-interest-in-wild-goose-and-lodi/"
+   }
+  },
+  {
+   "agency": "QatarEnergy",
+   "action": "Force majeure on LNG supply declared in March; North Field South and West delayed",
+   "date": "Stated Dec 5, 2026",
+   "status": "In force; extended as shipping conditions require",
+   "means": "North Field East start still expected in the first half of 2027; two Ras Laffan trains back by mid to late 2029.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/05/hormuz-disruption-to-delay-qatars-north-field-expansion-minister-says/"
+   }
+  },
+  {
+   "agency": "FERC",
+   "action": "Certificate for Energy Transfer's 17.8 mile Green Chile lateral to Oracle's Project Jupiter",
+   "date": "Expedited approval requested Dec 3, 2026",
+   "status": "Pending; EA issued Sep 4",
+   "means": "Up to 400 MMcf/d; target service Feb 1, 2027. New Mexico's attorney general seeks a full EIS.",
+   "source": {
+    "name": "Transport Topics (Bloomberg)",
+    "url": "https://www.ttnews.com/articles/energy-transfer-seeks-approval"
+   }
+  },
+  {
+   "agency": "Saturn Oil & Gas and Baytex Energy",
+   "action": "Sale of Baytex's Viking assets to Saturn for C$253 million",
+   "date": "Announced Dec 4, 2026",
+   "status": "Pending; close expected around Dec 18",
+   "means": "About 9,600 boe/d changes hands; Baytex adds C$125 million to 2027 buybacks.",
+   "source": {
+    "name": "BOE Report",
+    "url": "https://boereport.com/2026/12/04/boe-report-daily-wrap-saturns-253-million-viking-acquisition-bps-oil-sands-exit-and-major-canadian-lng-developments/"
+   }
+  },
+  {
+   "agency": "Tidewater Midstream shareholders",
+   "action": "Share issuance to buy the rest of Tidewater Renewables, 0.88 shares each",
+   "date": "Meeting held Dec 14, 2026",
+   "status": "Result not yet seen at publication",
+   "means": "Consolidates the renewable diesel unit into the midstream parent.",
+   "source": {
+    "name": "BOE Report",
+    "url": "https://boereport.com/2026/12/04/boe-report-daily-wrap-saturns-253-million-viking-acquisition-bps-oil-sands-exit-and-major-canadian-lng-developments/"
+   }
+  },
+  {
+   "agency": "US Congress",
+   "action": "Senate passed manager's amendment revising the permitting law's National Historic Preservation Act changes",
+   "date": "House vote reported Dec 10, 2026",
+   "status": "House passed the changes and sent them to the president, The Hill reported",
+   "means": "Addresses tribal concerns; the law's historic preservation terms could change.",
+   "source": {
+    "name": "The Hill",
+    "url": "https://thehill.com/policy/energy-environment/6269638-baaja-permitting-reform-tribes-data-centers/"
+   }
+  },
+  {
+   "agency": "Capital Power shareholders and regulators",
+   "action": "Apollo Funds and CPP Investments acquisition of Capital Power, C$85 a share",
+   "date": "Announced Dec 3, 2026",
+   "status": "Pending",
+   "means": "Expected to close in the second half of 2027.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/03/apollo-funds-cpp-investments-to-buy-capital-power-in-9-8-billion-deal/"
+   }
+  },
+  {
+   "agency": "European Union",
+   "action": "Ban on Russian LNG under existing long term contracts",
+   "date": "From Jan 1, 2027",
+   "status": "Scheduled",
+   "means": "EU ports took about 81% of Yamal deliveries by volume this year; buyers must replace them.",
+   "source": {
+    "name": "Euronews",
+    "url": "https://euronews.com/2026/12/02/eus-russian-lng-bill-hits-10bn-as-import-ban-looms"
+   }
+  },
+  {
+   "agency": "Papua New Guinea government and partners",
+   "action": "Final investment decision on the $14.5 billion Papua LNG project",
+   "date": "Target Dec 15, 2026",
+   "status": "Lakatoi has sold its full 2.4 mtpa after a 15 year Marubeni deal on Dec 8; TotalEnergies expects FID in the coming weeks",
+   "means": "Exxon Mobil is taking over as operator; TotalEnergies and Santos are partners.",
+   "source": {
+    "name": "Offshore Technology",
+    "url": "https://offshore-technology.com/news/marubeni-papua-lng-project-deal"
+   }
+  },
+  {
+   "agency": "FTC/DOJ (HSR) and Kinetik shareholders",
+   "action": "Targa Resources' $13.3 billion acquisition of Kinetik",
+   "date": "Announced Nov 30, 2026",
+   "status": "Pending",
+   "means": "Needs the HSR waiting period to end and a Kinetik vote; close expected in Q1 2027.",
+   "source": {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/company-news/targa-resources-to-acquire-kinetik-in-133b-cashstock-deal-93CH-5055353"
+   }
+  },
+  {
+   "agency": "US Treasury (OFAC) and DFC",
+   "action": "Sale of Lukoil International to a consortium led by Eldridge",
+   "date": "Agreed Nov 25, 2026",
+   "status": "Agreement reached; OFAC review before and after closing",
+   "means": "Securities swap worth about $10 billion; DFC to hold 17.5%; officials say over $3.5 billion for the US; closing could take a year. OFAC authorization for talks on Kazakh assets runs to Dec 19.",
+   "source": {
+    "name": "AP via Transport Topics",
+    "url": "https://ttnews.com/articles/us-deal-assets-russia-lukoil"
+   }
+  },
+  {
+   "agency": "Norway Ministry of Energy",
+   "action": "Approval of Vår Energi's purchase of ConocoPhillips Skandinavia and the Teesside operator",
+   "date": "Agreed Nov 23, 2026",
+   "status": "Pending approval",
+   "means": "Closing expected by the end of the first quarter of 2027.",
+   "source": {
+    "name": "ConocoPhillips release",
+    "url": "https://www.conocophillips.com/news-media/story/conocophillips-announces-agreement-to-sell-norway-business-and-teesside-asset-to-var-energi-2/"
+   }
+  },
+  {
+   "agency": "NUPRC (Nigeria)",
+   "action": "2026 licensing round, 40 blocks",
+   "date": "Registration until Jan 15, 2027",
+   "status": "Open",
+   "means": "Pre-bid conference in Lagos on December 16.",
+   "source": {
+    "name": "BusinessDay",
+    "url": "https://businessday.ng/energy/article/nuprc-opens-portal-for-2026-oil-bid-round-as-40-blocks-go-on-offer/"
+   }
+  },
+  {
+   "agency": "BOEM",
+   "action": "Next Gulf of America lease sale required under the One Big Beautiful Bill Act",
+   "date": "By Mar 15, 2027",
+   "status": "Required by statute",
+   "means": "The law calls for at least two Gulf sales a year through 2039, by March 15 and August 15.",
+   "source": {
+    "name": "boem.gov",
+    "url": "https://www.boem.gov/oil-gas-energy/leasing/proposed-nos-bbg-3"
+   }
+  },
+  {
+   "agency": "FERC",
+   "action": "Blanket authorization program for LNG plants (RM26-2-001)",
+   "date": "Proposed Oct 15, 2026",
+   "status": "Comments due Dec 21",
+   "means": "60 or 90 day prior notice for in footprint growth and new trains, tanks or berths.",
+   "source": {
+    "name": "Beatty & Wozniak",
+    "url": "https://www.bwenergylaw.com/blog/2026/11/cos-face-uncertainty-over-parallel-updates-to-lng-rules/"
+   }
+  },
+  {
+   "agency": "PHMSA",
+   "action": "Revision of LNG safety rules, 49 CFR Part 193 (PHMSA-2019-0091)",
+   "date": "Proposed Oct 28, 2026",
+   "status": "Comments now due Jan 19, 2027, extended Dec 14",
+   "means": "Adopts newer industry standards; PHMSA granted 15 of the 30 extra days requested.",
+   "source": {
+    "name": "Federal Register via Justia",
+    "url": "https://regulations.justia.com/regulations/fedreg/2026/12/14/2026-25324.html"
+   }
+  },
+  {
+   "agency": "India DGH",
+   "action": "Revised terms for 18 deepwater and ultra deepwater blocks",
+   "date": "Issued Nov 26, 2026",
+   "status": "Bids due Dec 17",
+   "means": "Revenue share holiday in seven blocks and up to 50% drilling cost support.",
+   "source": {
+    "name": "Business Today",
+    "url": "https://businesstoday.in/latest/corporate/story/eight-deadline-extensions-150-million-per-well-why-india-is-sweetening-offshore-oil-exploration-deals-570150-2026-11-30"
+   }
+  }
+ ],
+ "basins": [
+  {
+   "name": "US Gulf Coast",
+   "setting": "Crude exports",
+   "line": "China deal floated; freight near $15/bbl.",
+   "source": {
+    "name": "gCaptain (Bloomberg)",
+    "url": "https://gcaptain.com/trump-eyes-restart-of-u-s-oil-shipments-to-china-as-high-tanker-rates-pose-hurdle/"
+   }
+  },
+  {
+   "name": "Ras Laffan, Qatar",
+   "setting": "LNG",
+   "line": "11 of 12 working trains show activity.",
+   "source": {
+    "name": "gCaptain (Bloomberg)",
+    "url": "https://gcaptain.com/qatar-appears-to-resume-nearly-all-operable-lng-production-units/"
+   }
+  },
+  {
+   "name": "Saudi Arabia",
+   "setting": "Onshore oil",
+   "line": "Self reported output 9.30 million b/d.",
+   "source": {
+    "name": "Reuters via BNN Bloomberg",
+    "url": "https://www.bnnbloomberg.ca/markets/oil/2026/12/14/saudi-arabia-cuts-oil-production-sharply-in-november/"
+   }
+  },
+  {
+   "name": "Haynesville",
+   "setting": "Shale gas",
+   "line": "SOCAR buys into a BPX development.",
+   "source": {
+    "name": "MarineLink",
+    "url": "https://www.marinelink.com/news/bp-us-shale-unite-sells-natural-gas-545051"
+   }
+  },
+  {
+   "name": "Strait of Hormuz",
+   "setting": "Crude and LNG shipping",
+   "line": "An LNG tanker was hit Monday.",
+   "source": {
+    "name": "gCaptain (Bloomberg)",
+    "url": "https://gcaptain.com/qatar-appears-to-resume-nearly-all-operable-lng-production-units/"
+   }
+  },
+  {
+   "name": "Permian Delaware",
+   "setting": "Produced water",
+   "line": "Pecos discharge permits still in comment.",
+   "source": {
+    "name": "Inside Climate News",
+    "url": "https://insideclimatenews.org/news/11122026/texas-oilfield-waste-discharge-permits/"
+   }
+  }
+ ],
+ "leader": {
+  "week_of": "Week of December 14, 2026",
+  "name": "Amin H. Nasser",
+  "role": "President and chief executive, Saudi Aramco",
+  "summary": "Nasser runs the company that owns the East-West pipeline, the line the Houthis say they hit on December 12. In March he told investors the 7 million b/d pipeline would run full within days as Aramco moved crude to Yanbu, and he called Hormuz shipping \"absolutely critical\" to resume.",
+  "path": "A petroleum engineer by training, with a bachelor's degree from King Fahd University of Petroleum and Minerals, he spent four decades at Aramco and led its upstream division as senior vice president, running the company's largest capital program. He was named acting president and chief executive in May 2015. He also sits on the boards of BlackRock and HUMAIN and the World Economic Forum's International Business Council.",
+  "why": "How much Saudi crude reaches buyers while Hormuz is disrupted depends on decisions his company makes about the pipeline, Yanbu loadings and which grades to move.",
+  "sources": [
+   {
+    "name": "Saudi Aramco",
+    "url": "https://aramco.com/en/about-us/our-leadership/amin-h-nasser"
+   },
+   {
+    "name": "S&P Global (Mar 10, 2026)",
+    "url": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/031026-aramcos-east-west-pipeline-to-hit-full-capacity-in-next-couple-of-days-ceo"
+   },
+   {
+    "name": "World Oil (May 1, 2015)",
+    "url": "https://worldoil.com/news/2015/5/1/saudi-aramco-names-nasser-as-acting-president-ceo"
+   },
+   {
+    "name": "South24 Center",
+    "url": "https://south24.net/news/newse.php?nid=5935"
+   }
+  ]
+ },
+ "events": [
+  {
+   "when": "Feb 2 to 4, 2027",
+   "name": "SPE Hydraulic Fracturing Technology Conference",
+   "where": "The Woodlands, Texas",
+   "note": "Completions and frac technology",
+   "url": "https://www.spe-events.org/hydraulicfracturing/about-the-conference"
+  },
+  {
+   "when": "Feb 3 to 5, 2027",
+   "name": "NAPE Summit",
+   "where": "Houston",
+   "note": "The upstream deal floor",
+   "url": "https://napeexpo.com/summit/exhibit"
+  },
+  {
+   "when": "Feb 8 to 11, 2027",
+   "name": "Produced Water Society 37th Annual Conference",
+   "where": "Sugar Land, Texas",
+   "note": "Water handling, disposal, reuse and minerals",
+   "url": "https://producedwatersociety.com/"
+  },
+  {
+   "when": "Mar 8 to 12, 2027",
+   "name": "CERAWeek by S&P Global",
+   "where": "Houston",
+   "note": "Executive conference; dates as listed by the organizer",
+   "url": "https://baxtel.com/events/ceraweek-2027"
+  },
+  {
+   "when": "May 3 to 5, 2027",
+   "name": "OTC with URTeC",
+   "where": "NRG Park, Houston",
+   "note": "Offshore and unconventional technology, co-located",
+   "url": "https://otcnet.org/"
+  },
+  {
+   "when": "Jun 6, 2027",
+   "name": "43rd OPEC and non-OPEC Ministerial Meeting",
+   "where": "OPEC+ ministers",
+   "note": "Decision on 2027 production levels, or earlier",
+   "url": "https://upstox.com/news/business-news/latest-updates/opec-fails-to-agree-on-2027-output-levels-defers-decision-to-june/article-204138"
+  },
+  {
+   "when": "Aug 3 to 5, 2027",
+   "name": "PWS Permian Basin Conference",
+   "where": "Bush Convention Center, Midland",
+   "note": "Produced water in the Permian",
+   "url": "https://producedwatersociety.com/"
+  },
+  {
+   "when": "Sep 14 to 17, 2027",
+   "name": "Gastech",
+   "where": "George R. Brown Convention Center, Houston",
+   "note": "Gas, LNG and hydrogen",
+   "url": "https://chemxplore.com/events/2027-gastech"
+  }
+ ],
+ "social": {
+  "kicker": "Morning: the flow",
+  "format": "versus",
+  "headline": "Trump floats US crude sales to China",
+  "points": [
+   "No US crude to China since Feb 2025",
+   "Freight near $30M a cargo",
+   "Valero, MPC, PSX turned lower"
+  ],
+  "watch": "Trump and Xi dinner, Tuesday.",
+  "stat": {
+   "value": "$30M",
+   "label": "What it costs to ship about 2 million barrels of crude to China now."
+  },
+  "versus": {
+   "title": "Freight for a 2M barrel crude cargo to China",
+   "a": {
+    "label": "Today",
+    "value": "$30M",
+    "n": 30
+   },
+   "b": {
+    "label": "Early 2020s, top of range",
+    "value": "$20M",
+    "n": 20
+   },
+   "note": "That is about $15 a barrel now. Brent's premium over WTI was $6.82 early Tuesday."
+  },
+  "caption": "$30 million a cargo. That is the freight bill US crude would face going to China, after President Trump said Monday he wants a deal to send US oil there for refining. China has bought none since February 2025.\n\nBeijing has not confirmed talks. Valero, Marathon and Phillips 66 slipped on the remarks.\n\nWatch Tuesday's Trump and Xi dinner.\n\nPrices and the full read: uticamidstream.com\n\n#CrudeOil #OilExports #Refining #China #Shale"
+ },
+ "social_slots": {
+  "midday": {
+   "kicker": "Midday: the money",
+   "format": "number",
+   "headline": "Baker Hughes sells subsea unit to Expro",
+   "points": [
+    "$1.925B cash, rest in Expro stock",
+    "Baker Hughes to own about 47%",
+    "Expro closed down 12.3% Monday"
+   ],
+   "watch": "Close expected 2H 2027.",
+   "stat": {
+    "value": "$3.5B",
+    "label": "What Expro will pay for Baker Hughes' subsea and surface pressure business, in cash and stock."
+   },
+   "caption": "Expro is buying Baker Hughes' subsea and surface pressure business for about $3.5 billion, and its shares fell 12.3% on the first day. Baker Hughes takes $1.925 billion in cash and ends up owning about 47% of Expro.\n\nBaker Hughes also slipped 3.8%. Expro expects $150 million a year in cost savings once the deal closes in the second half of 2027.\n\nDetails and sources: uticamidstream.com\n\n#OilfieldServices #Subsea #Offshore #MergersAndAcquisitions #Energy"
+  },
+  "evening": {
+   "kicker": "Evening: the world",
+   "format": "question",
+   "headline": "Did Saudi oil output fall in November?",
+   "points": [
+    "Riyadh says 9.30M b/d, down 12%",
+    "OPEC sources say 9.50M, up",
+    "Supply to market rose to 9.53M"
+   ],
+   "watch": "OPEC's next report, Jan 18.",
+   "stat": {
+    "value": "9.30M b/d",
+    "label": "Saudi Arabia's own count of its November crude output."
+   },
+   "question": {
+    "ask": "Which November figure for Saudi oil output do you trust?",
+    "a": "Riyadh: 9.30M b/d, down 12%",
+    "b": "OPEC's sources: 9.50M b/d, up",
+    "fact": "Both are in OPEC's December 14 report."
+   },
+   "caption": "Two numbers for the same barrels. Saudi Arabia told OPEC it pumped 9.30 million b/d in November, down 12% from October. The analysts OPEC relies on say 9.50 million, up 308,000.\n\nThe report also cut 2026 world demand growth to about 120,000 b/d.\n\nWhich November figure for Saudi oil output do you trust? A or B?\n\nuticamidstream.com\n\n#OPEC #SaudiArabia #CrudeOil #OilMarkets #Energy"
+  }
+ }
+}
