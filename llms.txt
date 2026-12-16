@@ -3,12 +3,11 @@
 > A free daily read on oil and gas from wellhead to market: prices, stocks, pipelines, policy, projects and people, with every fact sourced and dated. Each edition has a price board (crude, gas, products and calculated spreads), market and stock notes, a lead story traced through upstream, midstream, downstream and the market, briefs by segment, a regulatory docket, basin watch, a weekly leader profile and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [Trump says the US is working on a deal to ship crude to China for refining; freight runs $30 million a cargo](https://uticamidstream.com/): December 15, 2026. $30 million a cargo. That is the freight bill US crude would face going to China, after President Trump said Monday he wants a deal to send US oil there for refining. China has bought none since February 2025.
-- [Cross-industry: Baker Hughes sells its subsea and surface pressure business to Expro for $3.5 billion](https://uticamidstream.com/news/2026-12-15/baker-hughes-sells-its-subsea-and-surface-pressure-business-to-expro.html)
-- [Regulation: Saudi Arabia tells OPEC its November output fell 12%, but OPEC's own sources say it rose](https://uticamidstream.com/news/2026-12-15/saudi-arabia-tells-opec-its-november-output-fell-12-percent-but-opec-s.html)
-- [Gas and LNG: Satellite data show 11 of Qatar's 12 working LNG trains active, the most since March](https://uticamidstream.com/news/2026-12-15/satellite-data-show-11-of-qatar-s-12-working-lng-trains-active-the-most.html)
-- [Upstream: BP's shale unit sells SOCAR a stake in north Louisiana gas as Azerbaijan adds Haynesville exposure](https://uticamidstream.com/news/2026-12-15/bp-s-shale-unit-sells-socar-a-stake-in-north-louisiana-gas-as.html)
-- [Regulation: PHMSA gives commenters 15 more days on its LNG plant safety rewrite](https://uticamidstream.com/news/2026-12-15/phmsa-gives-commenters-15-more-days-on-its-lng-plant-safety-rewrite.html)
+- [PetroChina signs a 20 year US LNG deal with Venture Global while China's 15% tariff stays in place](https://uticamidstream.com/): December 16, 2026. Venture Global has its second Chinese buyer in three months. PetroChina agreed Tuesday to take 1 million tonnes of LNG a year for 20 years, starting in 2030.
+- [Cross-industry: Energy is the worst S&P 500 sector as oil closes at a four month low](https://uticamidstream.com/news/2026-12-16/energy-is-the-worst-s-and-p-500-sector-as-oil-closes-at-a-four-month-low.html)
+- [Midstream: Drone hits a tanker loading fuel at Iraq's Basra oil port; crew safe, ministry confirms attack](https://uticamidstream.com/news/2026-12-16/drone-hits-a-tanker-loading-fuel-at-iraq-s-basra-oil-port-crew-safe.html)
+- [Regulation: Exxon told senators a windfall profits tax would cut investment and raise fuel costs](https://uticamidstream.com/news/2026-12-16/exxon-told-senators-a-windfall-profits-tax-would-cut-investment-and.html)
+- [Gas and LNG: Papua LNG decision pushed two days to Thursday, PNG prime minister says](https://uticamidstream.com/news/2026-12-16/papua-lng-decision-pushed-two-days-to-thursday-png-prime-minister-says.html)
 
 ## About
 - [How we work](https://uticamidstream.com/method.html)
@@ -17,6 +16,7 @@
 - [Sitemap](https://uticamidstream.com/sitemap.xml)
 
 ## Recent editions
+- [December 16, 2026: PetroChina signs a 20 year US LNG deal with Venture Global while China's 15% tariff stays in place](https://uticamidstream.com/archive/2026-12-16.html)
 - [December 15, 2026: Trump says the US is working on a deal to ship crude to China for refining; freight runs $30 million a cargo](https://uticamidstream.com/archive/2026-12-15.html)
 - [December 14, 2026: Houthis say they hit a pump station on Saudi Arabia's Hormuz bypass pipeline; Brent climbs to $86](https://uticamidstream.com/archive/2026-12-14.html)
 - [December 13, 2026: Iran says mines hit three more tankers in Hormuz as Brent waits at $84.77 for Monday](https://uticamidstream.com/archive/2026-12-13.html)
