@@ -3,11 +3,13 @@
 > A free daily read on oil and gas from wellhead to market: prices, stocks, pipelines, policy, projects and people, with every fact sourced and dated. Each edition has a price board (crude, gas, products and calculated spreads), market and stock notes, a lead story traced through upstream, midstream, downstream and the market, briefs by segment, a regulatory docket, basin watch, a weekly leader profile and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [PetroChina signs a 20 year US LNG deal with Venture Global while China's 15% tariff stays in place](https://uticamidstream.com/): December 16, 2026. Venture Global has its second Chinese buyer in three months. PetroChina agreed Tuesday to take 1 million tonnes of LNG a year for 20 years, starting in 2030.
-- [Cross-industry: Energy is the worst S&P 500 sector as oil closes at a four month low](https://uticamidstream.com/news/2026-12-16/energy-is-the-worst-s-and-p-500-sector-as-oil-closes-at-a-four-month-low.html)
-- [Midstream: Drone hits a tanker loading fuel at Iraq's Basra oil port; crew safe, ministry confirms attack](https://uticamidstream.com/news/2026-12-16/drone-hits-a-tanker-loading-fuel-at-iraq-s-basra-oil-port-crew-safe.html)
-- [Regulation: Exxon told senators a windfall profits tax would cut investment and raise fuel costs](https://uticamidstream.com/news/2026-12-16/exxon-told-senators-a-windfall-profits-tax-would-cut-investment-and.html)
-- [Gas and LNG: Papua LNG decision pushed two days to Thursday, PNG prime minister says](https://uticamidstream.com/news/2026-12-16/papua-lng-decision-pushed-two-days-to-thursday-png-prime-minister-says.html)
+- [Exxon and partners approve Papua LNG, a 6 million tonne a year project costed at $13.85 billion](https://uticamidstream.com/): December 17, 2026. Exxon Mobil and its partners approved Papua LNG on Thursday, a project of about 6 million tonnes a year that Santos says will cost about $13.85 billion. First LNG is expected in 2031.
+- [Upstream: Canadian oil and gas deals top C$48.8 billion in 2026, the most since 2014](https://uticamidstream.com/news/2026-12-17/canadian-oil-and-gas-deals-top-c48-8-billion-in-2026-the-most-since-2014.html)
+- [Midstream: Iran says four tankers burn in Hormuz as a Saudi linked tanker sinks off Djibouti](https://uticamidstream.com/news/2026-12-17/iran-says-four-tankers-burn-in-hormuz-as-a-saudi-linked-tanker-sinks.html)
+- [Downstream: US crude stocks fall 2.1 million barrels while gasoline builds 3.1 million](https://uticamidstream.com/news/2026-12-17/us-crude-stocks-fall-2-1-million-barrels-while-gasoline-builds-3-1.html)
+- [Gas and LNG: US LNG feedgas averages 20.9 Bcf/d in early December, on track for a record month](https://uticamidstream.com/news/2026-12-17/us-lng-feedgas-averages-20-9-bcf-d-in-early-december-on-track-for-a.html)
+- [Midstream: Pembina lists C$13 billion of projects in development and trims 2027 capital to C$1.27 billion](https://uticamidstream.com/news/2026-12-17/pembina-lists-c13-billion-of-projects-in-development-and-trims-2027.html)
+- [Cross-industry: Texas grants air permits for Chevron's 2.67 GW gas plant serving Microsoft in Pecos](https://uticamidstream.com/news/2026-12-17/texas-grants-air-permits-for-chevron-s-2-67-gw-gas-plant-serving.html)
 
 ## About
 - [How we work](https://uticamidstream.com/method.html)
@@ -16,6 +18,7 @@
 - [Sitemap](https://uticamidstream.com/sitemap.xml)
 
 ## Recent editions
+- [December 17, 2026: Exxon and partners approve Papua LNG, a 6 million tonne a year project costed at $13.85 billion](https://uticamidstream.com/archive/2026-12-17.html)
 - [December 16, 2026: PetroChina signs a 20 year US LNG deal with Venture Global while China's 15% tariff stays in place](https://uticamidstream.com/archive/2026-12-16.html)
 - [December 15, 2026: Trump says the US is working on a deal to ship crude to China for refining; freight runs $30 million a cargo](https://uticamidstream.com/archive/2026-12-15.html)
 - [December 14, 2026: Houthis say they hit a pump station on Saudi Arabia's Hormuz bypass pipeline; Brent climbs to $86](https://uticamidstream.com/archive/2026-12-14.html)
