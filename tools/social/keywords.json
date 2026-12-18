@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "updated_by": "Daily trend and keyword tracker",
   "about": "Shared keyword and tagging bank for every brand's social posts. Raj, Dec 10, 2026: focus on tagging and keywords so posts are searchable and show up in their categories; keep tracking trends and keywords and use them in tags, hashtags and the content itself. Posting tasks read this file before writing captions. The daily trend tracker task rewrites the trending sections; the core sections change only when the weekly benchmark finds something better.",
   "rules": [
@@ -51,60 +51,60 @@
       ],
       "trending": [
         {
-          "term": "Dow erases 2026 gain",
-          "hashtag": "#DowJones",
-          "why": "The Dow fell about 1.3% on Dec 15 and slipped into the red for 2026",
-          "source": "https://pro.thestreet.com/stock-market-today/dow-erases-its-2026-gain",
-          "date": "2026-12-17"
+          "term": "Micron earnings",
+          "hashtag": "#Micron",
+          "why": "Micron reports after Thursday's close, a day after chipmakers gave the S&P 500 its best day since late November",
+          "source": "https://www.stl.news/stock-market-closing-report-december-16-2026/",
+          "date": "2026-12-18"
         },
         {
-          "term": "Fed rate hike January",
-          "hashtag": "#FederalReserve",
-          "why": "NY Fed's Williams said more tightening is likely next year; futures priced an 80 to 85% chance of a January hike",
-          "source": "https://pro.thestreet.com/stock-market-today/williams-sees-some-further-tightening-next-year-as-ai-has-become-a-persistent-inflation-driver",
-          "date": "2026-12-17"
+          "term": "stock market today",
+          "hashtag": "#StockMarket",
+          "why": "Chipmakers led the S&P 500's best session since late November on Dec 16",
+          "source": "https://www.stl.news/stock-market-closing-report-december-16-2026/",
+          "date": "2026-12-18"
         },
         {
-          "term": "producer price index",
-          "hashtag": "#Inflation",
-          "why": "Core PPI rose 0.4% in the Dec 15 report, double the 0.2% expected",
-          "source": "https://pro.thestreet.com/stock-market-today/dow-erases-its-2026-gain",
-          "date": "2026-12-17"
+          "term": "ECB rate decision",
+          "hashtag": "#ECB",
+          "why": "The ECB and the Bank of England both set rates on Dec 17",
+          "source": "https://www.narrowit.com/news/ecb-december-hike-preview-275-percent-2026-12-09",
+          "date": "2026-12-18"
         },
         {
-          "term": "Bank of England rate decision",
-          "hashtag": "#BankOfEngland",
-          "why": "MPC decision is due Thursday Dec 17 after UK inflation held at 3.6%",
-          "source": "https://www.financecalendar.com/event/bank-of-england-mpc-rate-decision-december-2026/",
-          "date": "2026-12-17"
+          "term": "Bank of Japan rate decision",
+          "hashtag": "#BankOfJapan",
+          "why": "The Bank of Japan decides on rates Friday, Dec 18, closing a week of central bank meetings",
+          "source": "https://www.narrowit.com/news/ecb-december-hike-preview-275-percent-2026-12-09",
+          "date": "2026-12-18"
         },
         {
-          "term": "UK inflation",
-          "hashtag": "#UKInflation",
-          "why": "ONS said inflation held at 3.6% in November",
-          "source": "https://www.leaprate.com/news/uk-inflation-holds-at-3-6-in-november-ons-says",
-          "date": "2026-12-17"
+          "term": "Imperial Brands takeover bid",
+          "hashtag": "#Imperial",
+          "why": "Imperial Brands rejected a third cash bid of about 28.8 billion pounds from Altria and Japan Tobacco",
+          "source": "https://kfgo.com/2026/12/17/imperial-brands-rejects-36-74-billion-takeover-bid-from-altria-japan-tobacco/",
+          "date": "2026-12-18"
         },
         {
-          "term": "AstraZeneca Rhythm acquisition",
-          "hashtag": "#AstraZeneca",
-          "why": "AstraZeneca agreed to buy Rhythm for up to $11.2 billion",
-          "source": "https://www.sec.gov/Archives/edgar/data/0000901832/000165495426010534/a3226h.htm",
-          "date": "2026-12-17"
+          "term": "US retail sales November",
+          "hashtag": "#RetailSales",
+          "why": "Retail sales were flat in November at $748.7 billion as cheaper gasoline cut spending at the pump",
+          "source": "https://qz.com/us-retail-sales-flat-november-gas-prices-holiday-121626",
+          "date": "2026-12-18"
         },
         {
-          "term": "Nvidia China chip exports",
-          "hashtag": "#Nvidia",
-          "why": "Beijing's readout says the US is willing to export more chips to China",
-          "source": "https://www.abc.net.au/news/2026-12-16/trump-says-us-willing-to-export-more-chips-to-china/107501932",
-          "date": "2026-12-17"
+          "term": "oil price today",
+          "hashtag": "#OilPrices",
+          "why": "Brent neared $88 on Dec 17 as Gulf shipping risk kept traders bidding",
+          "source": "https://sundayguardianlive.com/world/brent-crude-oil-price-today-17-december-2026-brent-crude-nears-88-after-fresh-tanker-attacks-in-the-strait-of-hormuz-will-prices-cross-100-per-barrel-check-goldman-sachs-latest-forecast-337370/",
+          "date": "2026-12-18"
         },
         {
-          "term": "Oracle stock",
-          "hashtag": "#Oracle",
-          "why": "Oracle rose about 10% after earnings while the broad market fell",
-          "source": "https://pro.thestreet.com/stock-market-today/dow-erases-its-2026-gain",
-          "date": "2026-12-17"
+          "term": "Daniela Amodei",
+          "hashtag": "#AI",
+          "why": "Google Trends US: CNBC reported the Anthropic cofounder is now the richest self made woman in America",
+          "source": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
+          "date": "2026-12-18"
         }
       ]
     },
@@ -148,58 +148,65 @@
         {
           "term": "oil price today",
           "hashtag": "#OilPrices",
-          "why": "WTI settled just over $76 on Dec 15 on glut worries, near a four month low",
-          "source": "https://news.bgov.com/international-trade/oil-near-four-month-low-as-glut-outlook-outweighs-hormuz-risks",
-          "date": "2026-12-17"
-        },
-        {
-          "term": "energy stocks",
-          "hashtag": "#EnergyStocks",
-          "why": "Energy was the worst S&P 500 sector as oil closed at its lowest since early August",
-          "source": "https://au.investing.com/news/economy-news/trading-day-sp-500-posts-lowest-close-since-april-4836310",
-          "date": "2026-12-17"
-        },
-        {
-          "term": "Venture Global PetroChina LNG deal",
-          "hashtag": "#LNG",
-          "why": "PetroChina signed a 20 year deal for 1 million tonnes a year from 2030",
-          "source": "https://ventureglobal.com/2026/12/15/venture-global-and-petrochina-announce-20-year-lng-sales-and-purchase-agreement/",
-          "date": "2026-12-17"
+          "why": "Brent neared $88 on Dec 17, up from a four month low earlier in the week",
+          "source": "https://sundayguardianlive.com/world/brent-crude-oil-price-today-17-december-2026-brent-crude-nears-88-after-fresh-tanker-attacks-in-the-strait-of-hormuz-will-prices-cross-100-per-barrel-check-goldman-sachs-latest-forecast-337370/",
+          "date": "2026-12-18"
         },
         {
           "term": "Papua LNG FID",
           "hashtag": "#PapuaLNG",
-          "why": "PNG's prime minister said the investment decision moved to Thursday Dec 17",
-          "source": "https://www.upstreamonline.com/field-development/fid-imminent-for-exxonmobil-led-papua-lng-project/2-1-2088327",
-          "date": "2026-12-17"
+          "why": "Exxon and partners approved the 6 million tonne a year Papua LNG project, costed at $13.85 billion",
+          "source": "https://finance.yahoo.com/energy/articles/exxonmobil-reaches-final-investment-decision-080000444.html",
+          "date": "2026-12-18"
         },
         {
-          "term": "windfall profits tax",
-          "hashtag": "#ExxonMobil",
-          "why": "Exxon told senators a windfall tax would cut investment and raise fuel costs",
-          "source": "https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html",
-          "date": "2026-12-17"
-        },
-        {
-          "term": "Strait of Hormuz oil flows",
-          "hashtag": "#StraitOfHormuz",
-          "why": "Tankers are resuming Fujairah and Sohar runs and crude flows through Hormuz held up",
-          "source": "https://news.bgov.com/international-trade/oil-near-four-month-low-as-glut-outlook-outweighs-hormuz-risks",
-          "date": "2026-12-17"
+          "term": "US LNG feedgas record",
+          "hashtag": "#LNG",
+          "why": "US LNG feedgas averaged 20.9 Bcf/d in early December, on track for a record month",
+          "source": "https://naturalgasintel.com/news/us-lng-feedgas-demand-poised-to-end-2026-at-record-levels",
+          "date": "2026-12-18"
         },
         {
           "term": "EIA crude inventories",
-          "hashtag": "#CrudeOil",
-          "why": "Industry data showed a surprise 1.43 million barrel draw ahead of the EIA weekly report",
-          "source": "https://au.investing.com/news/economy-news/trading-day-sp-500-posts-lowest-close-since-april-4836310",
-          "date": "2026-12-17"
+          "hashtag": "#EIA",
+          "why": "EIA: US crude stocks fell 2.1 million barrels while gasoline built 3.1 million",
+          "source": "https://boereport.com/2026/12/16/us-crude-stocks-fall-gasoline-and-distillate-inventories-rise-eia-says-5/",
+          "date": "2026-12-18"
         },
         {
-          "term": "data center power Georgia",
+          "term": "Canadian oil and gas M&A",
+          "hashtag": "#OilAndGas",
+          "why": "Canadian oil and gas deals topped C$48.8 billion in 2026, the most since 2014",
+          "source": "https://boereport.com/2026/12/16/canadian-oil-and-gas-ma-surges-in-2026-boosted-by-high-crude-prices-policy-shifts/",
+          "date": "2026-12-18"
+        },
+        {
+          "term": "Pembina Pipeline projects",
+          "hashtag": "#Pipelines",
+          "why": "Pembina listed C$13 billion of projects in development and trimmed 2027 capital",
+          "source": "https://bnnbloomberg.ca/business/company-news/2026/12/16/pembina-pipeline-details-13-billion-in-projects-it-has-in-development",
+          "date": "2026-12-18"
+        },
+        {
+          "term": "Chevron data center power plant",
           "hashtag": "#DataCenters",
-          "why": "Georgia regulators voted Dec 16 to shift more Georgia Power costs onto data centers, a gas demand story",
-          "source": "https://georgiarecorder.com/2026/12/16/georgia-power-deal-shifts-more-energy-costs-onto-data-centers/",
-          "date": "2026-12-17"
+          "why": "Texas granted air permits for Chevron's 2.67 GW gas plant serving Microsoft in Pecos County",
+          "source": "https://boereport.com/2026/12/16/chevron-wins-texas-regulator-permit-approval-for-data-center-power-plant/",
+          "date": "2026-12-18"
+        },
+        {
+          "term": "BP North Sea sale",
+          "hashtag": "#NorthSea",
+          "why": "BP agreed to sell its UK North Sea business to Serica Energy for $2.45 billion plus contingent payments",
+          "source": "https://oilprice.com/Energy/Crude-Oil/Brent-Buckles-Under-the-Weight-of-2027-Oversupply-Fears.html",
+          "date": "2026-12-18"
+        },
+        {
+          "term": "oil oversupply 2027",
+          "hashtag": "#OPEC",
+          "why": "Traders are pricing a 2027 glut and OPEC+ has postponed new quotas",
+          "source": "https://oilprice.com/Energy/Crude-Oil/Brent-Buckles-Under-the-Weight-of-2027-Oversupply-Fears.html",
+          "date": "2026-12-18"
         }
       ]
     },
@@ -237,60 +244,67 @@
       ],
       "trending": [
         {
-          "term": "Fervo Energy DOE loan",
-          "hashtag": "#Geothermal",
-          "why": "DOE offered Fervo up to $4.8 billion for 1 GW at Cape Station, Utah, on Dec 16",
-          "source": "https://www.energy.gov/articles/energy-department-announces-43-billion-loan-fervo-energy-worlds-largest-enhanced",
-          "date": "2026-12-17"
-        },
-        {
-          "term": "enhanced geothermal",
-          "hashtag": "#EnhancedGeothermal",
-          "why": "DOE called Cape Station the world's largest enhanced geothermal project",
-          "source": "https://www.energy.gov/articles/energy-department-announces-43-billion-loan-fervo-energy-worlds-largest-enhanced",
-          "date": "2026-12-17"
-        },
-        {
-          "term": "data center electricity costs",
-          "hashtag": "#DataCenters",
-          "why": "Georgia PSC voted unanimously Dec 16 to make data centers carry more Georgia Power costs from 2027",
-          "source": "https://georgiarecorder.com/2026/12/16/georgia-power-deal-shifts-more-energy-costs-onto-data-centers/",
-          "date": "2026-12-17"
-        },
-        {
-          "term": "Congo copper cobalt exports",
-          "hashtag": "#Copper",
-          "why": "Congo put exports from 45 copper and cobalt firms on hold over fuel records",
-          "source": "https://www.northernminer.com/news/congo-customs-orders-export-hold-on-45-miners/1003903551/",
-          "date": "2026-12-17"
-        },
-        {
-          "term": "Class VI well permit Texas",
+          "term": "UK carbon capture funding",
           "hashtag": "#CarbonCapture",
-          "why": "Texas issued a draft permit for six CO2 storage wells in Kleberg County",
-          "source": "https://www.rrc.state.tx.us/oil-and-gas/applications-and-permits/injection-storage-permits/co2-storage/co2-notices/",
-          "date": "2026-12-17"
+          "why": "The UK moved 20 billion pounds of future carbon capture funding to housing; Acorn and Viking must find other money",
+          "source": "https://oilprice.com/Latest-Energy-News/World-News/Britain-Reverses-Course-on-Carbon-Capture-Redirects-26-Billion-to-Housing.html",
+          "date": "2026-12-18"
         },
         {
-          "term": "East Anglia THREE",
+          "term": "Frontier carbon removal",
+          "hashtag": "#CarbonRemoval",
+          "why": "Frontier signed its largest deal: $84 million for 170,771 tonnes of rock based removal from Arca in Quebec",
+          "source": "https://www.axios.com/2026/12/17/frontier-carbon-removal-deal-arca",
+          "date": "2026-12-18"
+        },
+        {
+          "term": "Brazil rare earths",
+          "hashtag": "#RareEarths",
+          "why": "Brazil is weighing holding back rare earth licences or taxing shipments to the US in reply to tariffs",
+          "source": "https://mining.com.au/brazil-weighs-rare-earth-export-curbs-us-tariffs/",
+          "date": "2026-12-18"
+        },
+        {
+          "term": "Meta data center Louisiana",
+          "hashtag": "#DataCenters",
+          "why": "Louisiana regulators approved Entergy's 5,300 MW build for Meta's Richland Parish data center",
+          "source": "https://bigenergynews.com/2026/12/louisiana-regulators-approve-entergys-meta-data-center-power-deal/",
+          "date": "2026-12-18"
+        },
+        {
+          "term": "New Jersey battery storage",
+          "hashtag": "#EnergyStorage",
+          "why": "New Jersey awarded 810 MW of grid batteries to five projects, beating its first phase target",
+          "source": "https://www.ess-news.com/2026/12/17/new-jersey-awards-810-mw-of-grid-scale-batteries-to-five-projects/",
+          "date": "2026-12-18"
+        },
+        {
+          "term": "Orsted Morgan offshore wind",
           "hashtag": "#OffshoreWind",
-          "why": "The wind farm sent first power to the UK grid with 85 of 95 turbines up",
-          "source": "https://power-technology.com/news/east-anglia-three-first-power-uk-grid",
-          "date": "2026-12-17"
+          "why": "A Crown Estate auction kept the 1.5 GW Morgan site with Orsted",
+          "source": "https://news.europawire.eu/orsted-selected-in-crown-estate-auction-for-1-5-gw-morgan-offshore-wind-project/2026/12/17/21/40/04/195369/",
+          "date": "2026-12-18"
         },
         {
-          "term": "ChatGPT water use",
-          "hashtag": "#AIWater",
-          "why": "OpenAI put indirect water at 11 mL per average query",
-          "source": "https://www.techtarget.com/news/openai-details-water-and-energy-use-for-ai-inference/877186/",
-          "date": "2026-12-17"
+          "term": "data center water use Texas",
+          "hashtag": "#WaterEnergyNexus",
+          "why": "Four planned data centers in Caldwell County, Texas, could need 25 million gallons a day for their power",
+          "source": "https://texastribune.org/2026/12/17/texas-data-center-water-use-power-closed-loop-cooling-caldwell",
+          "date": "2026-12-18"
         },
         {
-          "term": "battery storage financing",
-          "hashtag": "#BatteryStorage",
-          "why": "Yanara closed A$1.1 billion for 333 MW of solar and a 1,200 MWh battery in Victoria",
-          "source": "https://www.ess-news.com/2026/12/16/yanara-reaches-financial-close-on-solar-and-1-2-gwh-battery-project/",
-          "date": "2026-12-17"
+          "term": "copper price",
+          "hashtag": "#Copper",
+          "why": "LME copper rose 2.14% to $11,886.50, its highest since Nov 27",
+          "source": "https://www.brecorder.com/news/40454056/copper-hits-20-day-high-as-equities-rally",
+          "date": "2026-12-18"
+        },
+        {
+          "term": "Greenland rare earths",
+          "hashtag": "#CriticalMinerals",
+          "why": "HS Orka and Greenland Mines signed a letter of intent to study processing Greenland NdPr in Iceland",
+          "source": "https://icelandreview.com/news/iceland-greenland-critical-metals-hs-orka-helguvik",
+          "date": "2026-12-18"
         }
       ]
     },
@@ -333,60 +347,53 @@
       "people_note": "Produced water and Permian stories: tag the founders, executives and engineers the story names when their person URN is known. On Dec 10, 2026 the Aquafortus post with six people tagged drew 290 impressions against 12 to 52 for other posts.",
       "trending": [
         {
+          "term": "New York PFAS bill",
+          "hashtag": "#PFAS",
+          "why": "The governor has until Dec 18 to act on a bill cutting PFOA and PFOS limits to 4 parts per trillion",
+          "source": "https://www.wshu.org/long-island-news/2026-12-16/ny-bill-would-lower-pfas-in-drinking-water",
+          "date": "2026-12-18"
+        },
+        {
           "term": "American Water Essential Utilities merger",
-          "hashtag": "#AmericanWater",
-          "why": "New Jersey approved the $63 billion merger on Dec 16; three states remain",
+          "hashtag": "#WaterUtilities",
+          "why": "New Jersey approved the $63 billion merger on Dec 16, the fifth state approval",
           "source": "https://newsroom.amwater.com/2026-12-16-American-Water-and-Essential-Utilities-Proposed-Merger-Progresses-with-Approval-from-the-NJ-Board-of-Public-Utilities",
-          "date": "2026-12-17"
+          "date": "2026-12-18"
         },
         {
           "term": "Veralto dividend",
           "hashtag": "#Veralto",
-          "why": "Veralto raised its quarterly dividend 15% to 15 cents",
+          "why": "Veralto raised its quarterly dividend 15% to 15 cents after $1.1 billion of water deals this year",
           "source": "https://stockhouse.com/news/press-releases/2026/12/16/veralto-announces-increase-in-quarterly-dividend",
-          "date": "2026-12-17"
-        },
-        {
-          "term": "New York PFAS bill",
-          "hashtag": "#PFAS",
-          "why": "The governor has until Dec 18 to act on 4 ppt PFOA and PFOS limits",
-          "source": "https://www.wshu.org/long-island-news/2026-12-16/ny-bill-would-lower-pfas-in-drinking-water",
-          "date": "2026-12-17"
-        },
-        {
-          "term": "EU PFAS restriction",
-          "hashtag": "#ForeverChemicals",
-          "why": "ECHA's committees backed an EU wide PFAS restriction on Dec 14",
-          "source": "https://smartwatermagazine.com/news/smart-water-magazine/eu-chemicals-agencys-scientific-committees-back-an-eu-wide-restriction-on-pfas-forever-chemicals",
-          "date": "2026-12-17"
-        },
-        {
-          "term": "data center water use",
-          "hashtag": "#DataCenters",
-          "why": "Salt Lake City drafted rules making mid sized data centers return water to the Great Salt Lake",
-          "source": "https://sltrib.com/news/2026/12/16/slc-proposes-new-data-center-rules",
-          "date": "2026-12-17"
-        },
-        {
-          "term": "ChatGPT water per query",
-          "hashtag": "#WaterFootprint",
-          "why": "OpenAI disclosed 11 mL of indirect water and 0.97 mL on site per average query",
-          "source": "https://www.techtarget.com/news/openai-details-water-and-energy-use-for-ai-inference/877186/",
-          "date": "2026-12-17"
+          "date": "2026-12-18"
         },
         {
           "term": "Paradise Dam",
-          "hashtag": "#Infrastructure",
-          "why": "Canberra pulled A$600 million from the Queensland dam rebuild",
+          "hashtag": "#WaterInfrastructure",
+          "why": "Canberra pulled A$600 million from Queensland's Paradise Dam rebuild",
           "source": "https://bundabergtoday.com.au/news/2026/12/11/federal-government-pulls-600m-in-funding-for-paradise-dam/",
-          "date": "2026-12-17"
+          "date": "2026-12-18"
         },
         {
-          "term": "Watec IPO",
-          "hashtag": "#Desalination",
-          "why": "The Moroccan desalination builder's $76 million Casablanca offer closes Dec 18",
-          "source": "https://www.riotimesonline.com/watec-ipo-casablanca-bourse-opens-december-2026",
-          "date": "2026-12-17"
+          "term": "Salt Lake City data center rules",
+          "hashtag": "#DataCenterWater",
+          "why": "Salt Lake City drafted rules that make mid sized data centers return water to the Great Salt Lake",
+          "source": "https://sltrib.com/news/2026/12/16/slc-proposes-new-data-center-rules",
+          "date": "2026-12-18"
+        },
+        {
+          "term": "data center water use",
+          "hashtag": "#DataCenterWater",
+          "why": "Four planned data centers in drought prone Caldwell County, Texas, could need 25 million gallons a day for power",
+          "source": "https://texastribune.org/2026/12/17/texas-data-center-water-use-power-closed-loop-cooling-caldwell",
+          "date": "2026-12-18"
+        },
+        {
+          "term": "PFAS treatment",
+          "hashtag": "#PFAS",
+          "why": "California regulators held up San Jose Water's PFAS treatment system as a model on Dec 8",
+          "source": "https://www.cpuc.ca.gov/news-and-updates/all-news/san-jose-water-pfas-treatment-system-a-model-of-success",
+          "date": "2026-12-18"
         }
       ]
     },
@@ -446,37 +453,37 @@
         {
           "term": "Ursid meteor shower",
           "hashtag": "#Ursids",
-          "why": "Peaks the night of Dec 21 into Dec 22",
-          "source": "https://www.popsci.com/science/skygazing-guide-december-2026/",
-          "date": "2026-12-17"
+          "why": "The year's last meteor shower peaks around the winter solstice",
+          "source": "https://starwalk.space/en/news/B6DD3988-D899-109B-BDD3-0B6270C3A084",
+          "date": "2026-12-18"
+        },
+        {
+          "term": "meteor shower for kids",
+          "hashtag": "#Stargazing",
+          "why": "Families are looking up how and when to watch the Ursids this week",
+          "source": "https://earthsky.org/astronomy-essentials/ursid-meteor-shower-active-around-winter-solstice/",
+          "date": "2026-12-18"
         },
         {
           "term": "winter solstice for kids",
           "hashtag": "#WinterSolstice",
-          "why": "Solstice is Dec 21 at 3:50 p.m. EST, the shortest day of the year",
-          "source": "https://www.popsci.com/science/skygazing-guide-december-2026/",
-          "date": "2026-12-17"
+          "why": "The shortest day of the year is Dec 21 and teachers are planning lessons around it",
+          "source": "https://newsela.com/blog/read/winter-solstice",
+          "date": "2026-12-18"
         },
         {
-          "term": "Cold Moon supermoon",
-          "hashtag": "#ColdMoon",
-          "why": "Full Cold Supermoon on Dec 23, the biggest supermoon of 2026",
-          "source": "https://www.popsci.com/science/skygazing-guide-december-2026/",
-          "date": "2026-12-17"
+          "term": "winter solstice activities",
+          "hashtag": "#KidsActivities",
+          "why": "Light themed crafts and science for the solstice are popular with parents this week",
+          "source": "https://littlebinsforlittlehands.com/winter-solstice-activities-kids/",
+          "date": "2026-12-18"
         },
         {
-          "term": "December night sky",
-          "hashtag": "#Stargazing",
-          "why": "National Geographic listed six December sky events for families to watch",
-          "source": "https://nationalgeographic.com/science/article/december-2026-night-sky-events",
-          "date": "2026-12-17"
-        },
-        {
-          "term": "meteor shower for kids",
-          "hashtag": "#MeteorShower",
-          "why": "Viewing guides for the Ursids are out ahead of the Dec 21 to 22 peak",
-          "source": "https://fox5dc.com/news/december-2026-meteor-showers-when-watch-geminids-ursids-more",
-          "date": "2026-12-17"
+          "term": "winter break activities for kids",
+          "hashtag": "#WinterBreak",
+          "why": "Most US schools start winter break this weekend",
+          "source": "https://theeverymom.com/winter-break-activities/",
+          "date": "2026-12-18"
         }
       ]
     }
