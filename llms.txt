@@ -3,13 +3,13 @@
 > A free daily read on oil and gas from wellhead to market: prices, stocks, pipelines, policy, projects and people, with every fact sourced and dated. Each edition has a price board (crude, gas, products and calculated spreads), market and stock notes, a lead story traced through upstream, midstream, downstream and the market, briefs by segment, a regulatory docket, basin watch, a weekly leader profile and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [Exxon and partners approve Papua LNG, a 6 million tonne a year project costed at $13.85 billion](https://uticamidstream.com/): December 17, 2026. Exxon Mobil and its partners approved Papua LNG on Thursday, a project of about 6 million tonnes a year that Santos says will cost about $13.85 billion. First LNG is expected in 2031.
-- [Upstream: Canadian oil and gas deals top C$48.8 billion in 2026, the most since 2014](https://uticamidstream.com/news/2026-12-17/canadian-oil-and-gas-deals-top-c48-8-billion-in-2026-the-most-since-2014.html)
-- [Midstream: Iran says four tankers burn in Hormuz as a Saudi linked tanker sinks off Djibouti](https://uticamidstream.com/news/2026-12-17/iran-says-four-tankers-burn-in-hormuz-as-a-saudi-linked-tanker-sinks.html)
-- [Downstream: US crude stocks fall 2.1 million barrels while gasoline builds 3.1 million](https://uticamidstream.com/news/2026-12-17/us-crude-stocks-fall-2-1-million-barrels-while-gasoline-builds-3-1.html)
-- [Gas and LNG: US LNG feedgas averages 20.9 Bcf/d in early December, on track for a record month](https://uticamidstream.com/news/2026-12-17/us-lng-feedgas-averages-20-9-bcf-d-in-early-december-on-track-for-a.html)
-- [Midstream: Pembina lists C$13 billion of projects in development and trims 2027 capital to C$1.27 billion](https://uticamidstream.com/news/2026-12-17/pembina-lists-c13-billion-of-projects-in-development-and-trims-2027.html)
-- [Cross-industry: Texas grants air permits for Chevron's 2.67 GW gas plant serving Microsoft in Pecos](https://uticamidstream.com/news/2026-12-17/texas-grants-air-permits-for-chevron-s-2-67-gw-gas-plant-serving.html)
+- [FERC approves Energy Transfer's Green Chile pipeline to fuel the $165 billion Project Jupiter campus](https://uticamidstream.com/): December 18, 2026. Doña Ana County, New Mexico is getting a 400,000 Dth/d gas line built for one customer: Oracle's Project Jupiter AI campus. FERC approved Energy Transfer's Green Chile lateral on Thursday.
+- [Midstream: South Bow buys PetroChina's half of the Grand Rapids oil sands pipeline for $920 million](https://uticamidstream.com/news/2026-12-18/south-bow-buys-petrochina-s-half-of-the-grand-rapids-oil-sands-pipeline.html)
+- [Cross-industry: Brent settles up 4% at $89.66 after reports Iran hit at least eight tankers in a day](https://uticamidstream.com/news/2026-12-18/brent-settles-up-4-percent-at-89-66-after-reports-iran-hit-at-least.html)
+- [Gas and LNG: US gas storage falls 55 Bcf, about half the usual December draw](https://uticamidstream.com/news/2026-12-18/us-gas-storage-falls-55-bcf-about-half-the-usual-december-draw.html)
+- [Upstream: Five oil majors head for $178.5 billion of 2026 profit, up 109%](https://uticamidstream.com/news/2026-12-18/five-oil-majors-head-for-178-5-billion-of-2026-profit-up-109-percent.html)
+- [Regulation: Canada's Building Canada Strong Act becomes law with a one year review clock](https://uticamidstream.com/news/2026-12-18/canada-s-building-canada-strong-act-becomes-law-with-a-one-year-review.html)
+- [Upstream: Kelt raises 2027 spending 19% to C$470 million and guides output up 31%](https://uticamidstream.com/news/2026-12-18/kelt-raises-2027-spending-19-percent-to-c470-million-and-guides-output.html)
 
 ## About
 - [How we work](https://uticamidstream.com/method.html)
@@ -18,6 +18,7 @@
 - [Sitemap](https://uticamidstream.com/sitemap.xml)
 
 ## Recent editions
+- [December 18, 2026: FERC approves Energy Transfer's Green Chile pipeline to fuel the $165 billion Project Jupiter campus](https://uticamidstream.com/archive/2026-12-18.html)
 - [December 17, 2026: Exxon and partners approve Papua LNG, a 6 million tonne a year project costed at $13.85 billion](https://uticamidstream.com/archive/2026-12-17.html)
 - [December 16, 2026: PetroChina signs a 20 year US LNG deal with Venture Global while China's 15% tariff stays in place](https://uticamidstream.com/archive/2026-12-16.html)
 - [December 15, 2026: Trump says the US is working on a deal to ship crude to China for refining; freight runs $30 million a cargo](https://uticamidstream.com/archive/2026-12-15.html)
@@ -47,4 +48,3 @@
 - [November 21, 2026: Bakken producers truck crude to Dakota Access as Enbridge's North Dakota line stays curtailed](https://uticamidstream.com/archive/2026-11-21.html)
 - [November 20, 2026: FERC approves Cheniere's three train Sabine Pass expansion and two new feed pipelines](https://uticamidstream.com/archive/2026-11-20.html)
 - [November 19, 2026: Bakken crude backs up as Enbridge's North Dakota line stays down over contamination](https://uticamidstream.com/archive/2026-11-19.html)
-- [November 18, 2026: Crude slips toward $84 as a supply glut outruns the Hormuz war premium](https://uticamidstream.com/archive/2026-11-18.html)
