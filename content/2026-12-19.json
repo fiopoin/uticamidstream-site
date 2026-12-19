@@ -1,0 +1,1351 @@
+{
+ "date": "2026-12-19",
+ "date_long": "December 19, 2026",
+ "edition": 32,
+ "prices": {
+  "asof": "Quotes as shown on OilPrice.com's price table in a copy of the page taken at about 18:54 Central on Friday, December 18, 2026, after the week's last session. Markets are shut for the weekend, so these are the latest quotes until Sunday evening. Rows carry the delay label the page showed; Murban and the OPEC basket were stale.",
+  "rows": [
+   {
+    "group": "Crude",
+    "name": "WTI (NYMEX)",
+    "value": "80.69",
+    "unit": "$/bbl",
+    "change": "-0.22",
+    "pct": "-0.27%",
+    "note": "2 hour delay label. Reuters reported the January contract settled at $81.25.",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "Brent (ICE)",
+    "value": "90.02",
+    "unit": "$/bbl",
+    "change": "+0.36",
+    "pct": "+0.40%",
+    "note": "1 hour delay label. Reuters settlement: $90.01.",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "WTI Midland",
+    "value": "82.75",
+    "unit": "$/bbl",
+    "change": "-0.26",
+    "pct": "-0.31%",
+    "note": "9 hour delay label",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "Murban",
+    "value": "85.37",
+    "unit": "$/bbl",
+    "change": "+3.46",
+    "pct": "+4.22%",
+    "note": "Stale: last updated December 17",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "OPEC basket",
+    "value": "80.05",
+    "unit": "$/bbl",
+    "change": "+3.75",
+    "pct": "+4.91%",
+    "note": "Stale: 1 day delay label",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Gas",
+    "name": "Henry Hub (NYMEX)",
+    "value": "3.571",
+    "unit": "$/MMBtu",
+    "change": "-0.036",
+    "pct": "-1.00%",
+    "note": "2 hour delay label",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Products",
+    "name": "RBOB gasoline (NYMEX)",
+    "value": "2.453",
+    "unit": "$/gal",
+    "change": "-0.010",
+    "pct": "-0.39%",
+    "note": "2 hour delay label",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Products",
+    "name": "ULSD heating oil (NYMEX)",
+    "value": "3.332",
+    "unit": "$/gal",
+    "change": "-0.013",
+    "pct": "-0.38%",
+    "note": "2 hour delay label",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   }
+  ],
+  "spreads": [
+   {
+    "name": "Brent over WTI",
+    "value": "$9.33/bbl",
+    "note": "Calculated from the two quotes above. On Reuters settlements the gap was $8.76."
+   },
+   {
+    "name": "Diesel over gasoline",
+    "value": "$36.92/bbl",
+    "note": "ULSD less RBOB, times 42 gallons. Calculated."
+   },
+   {
+    "name": "NYMEX 3-2-1 crack",
+    "value": "$34.64/bbl",
+    "note": "Two barrels of gasoline plus one of diesel, less three of WTI, per barrel. Calculated from the quotes above."
+   }
+  ]
+ },
+ "markets": {
+  "asof": "Close, Friday, December 18, 2026, the last US session.",
+  "indexes": [
+   {
+    "name": "S&P 500",
+    "value": "7,301.33",
+    "change": "+104.73",
+    "pct": "+1.5%"
+   },
+   {
+    "name": "Dow Jones Industrial Average",
+    "value": "49,574.63",
+    "change": "+600.84",
+    "pct": "+1.2%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "value": "24,888.18",
+    "change": "+468.00",
+    "pct": "+1.9%"
+   }
+  ],
+  "index_source": {
+   "name": "AP via myMotherLode",
+   "url": "https://mymotherlode.com/news/national/11401032/how-major-us-stock-indexes-fared-friday-12-18-2026.html"
+  },
+  "read": "US stocks rose again Friday, and the S&P 500 had its best three day run in years, AP reported; it finished the week up 3.3% and within 6.6% of its record after sitting nearly 12% below it earlier in the week. Oil did better still: Brent settled at $90.01, up 6.2% on the week, and WTI at $81.25, up 5.3%, on Reuters data.",
+  "read_source": {
+   "name": "AP via myMotherLode",
+   "url": "https://mymotherlode.com/news/national/11401032/how-major-us-stock-indexes-fared-friday-12-18-2026.html"
+  },
+  "stocks": [
+   {
+    "ticker": "ET",
+    "name": "Energy Transfer",
+    "segment": "Midstream",
+    "note": "Agreed with Charif Souki's Phoenix Energy to revive Lake Charles LNG and build a 600 mile pipeline from Waha.",
+    "source": {
+     "name": "Hart Energy",
+     "url": "https://www.hartenergy.com/energy-market-transactions/lng/he-energy-transfer-souki-lake-charles/"
+    }
+   },
+   {
+    "ticker": "FANG",
+    "name": "Diamondback Energy",
+    "segment": "Upstream",
+    "note": "Closed its $2.15 billion cash and stock purchase of Double Eagle's Midland Basin assets.",
+    "source": {
+     "name": "Diamondback release via BOE Report",
+     "url": "https://boereport.com/2026/12/18/diamondback-energy-inc-announces-closing-of-double-eagle-acquisition-2/"
+    }
+   },
+   {
+    "ticker": "EPD",
+    "name": "Enterprise Products Partners",
+    "segment": "Midstream",
+    "note": "Surrendered its federal license for SPOT, the 2 million b/d offshore crude export terminal it never built.",
+    "source": {
+     "name": "gCaptain",
+     "url": "https://gcaptain.com/enterprise-abandons-spot-offshore-oil-export-project-surrenders-federal-license/"
+    }
+   },
+   {
+    "ticker": "TWM",
+    "name": "Tidewater Midstream",
+    "segment": "Midstream",
+    "note": "Closed its takeover of Tidewater Renewables and guided 2027 adjusted EBITDA to C$330 to 360 million.",
+    "source": {
+     "name": "Tidewater release via BOE Report",
+     "url": "https://boereport.com/2026/12/18/tidewater-midstream-and-tidewater-renewables-announce-closing-of-combination-transaction-debt-refinancing-director-appointment-and-2027-guidance/"
+    }
+   },
+   {
+    "ticker": "BKR",
+    "name": "Baker Hughes",
+    "segment": "Services",
+    "note": "Its count showed 612 US rigs, the most since April 2024, with oil rigs at 476.",
+    "source": {
+     "name": "Reuters via BOE Report (rig count)",
+     "url": "https://boereport.com/2026/12/18/us-energy-firms-drilling-rig-count-rises-to-highest-since-april-2024-says-baker-hughes/"
+    }
+   }
+  ]
+ },
+ "lead": {
+  "kicker": "LNG: from Waha to Louisiana",
+  "chain": [
+   "upstream",
+   "midstream",
+   "downstream",
+   "market"
+  ],
+  "headline": "Charif Souki and Energy Transfer revive Lake Charles LNG with a 600 mile pipeline from the Permian",
+  "dek": "Phoenix Energy would build the 16.5 million tonne a year plant; Energy Transfer would lay the pipe from Waha. First LNG is targeted for the second half of 2032.",
+  "body": [
+   "Phoenix Energy, the company Cheniere founder Charif Souki created through his family investment firm, said on December 17 it signed an agreement with Energy Transfer to restart the shelved Lake Charles LNG project in Louisiana, Hart Energy reported. Phoenix would develop the 16.5 million tonne a year export plant and Energy Transfer would build a 600 mile pipeline from the Waha hub in West Texas. First LNG is targeted for the second half of 2032, Natural Gas Intelligence reported.",
+   "The offer is built for Permian producers, who would buy pipeline transport and liquefaction as one package, NGI said. Waha is where Permian gas has been hardest to sell: spot prices there were below zero on 46 of the first 59 flow days of 2026, NGI reported in March, after a record 158 negative days in 2024 counted by Aegis Hedging.",
+   "Energy Transfer suspended Lake Charles on December 18, 2025, saying it would put capital into its gas pipeline backlog and stay open to a third party taking the project on. At that point it had a preliminary deal for MidOcean Energy to fund 30% and take about 5 million tonnes a year, plus contracts with Chevron for 3 million and Kyushu Electric for 1 million, Hellenic Shipping News reported. The reports on the new agreement did not give ownership, cost or buyers."
+  ],
+  "flow": {
+   "upstream": "Permian gas, priced below zero at Waha on most days early in 2026.",
+   "midstream": "A new 600 mile Energy Transfer pipeline from Waha to Lake Charles, sold together with liquefaction.",
+   "downstream": "16.5 million tonnes a year of liquefaction at Lake Charles, Louisiana; first LNG targeted for 2H 2032.",
+   "market": "DOE says the plant can export up to 2.33 Bcf/d once fully built. Buyers for the revived plan are not yet named."
+  },
+  "use": [
+   {
+    "who": "Permian producers",
+    "text": "A bundled pipe and liquefaction deal would let gas sellers reach LNG pricing instead of Waha. Terms for producers have not been published."
+   },
+   {
+    "who": "LNG buyers",
+    "text": "Another Gulf Coast supply option for the 2030s. Earlier Lake Charles buyers included Chevron and Kyushu Electric; whether those deals carry over has not been reported."
+   },
+   {
+    "who": "Pipeline builders and contractors",
+    "text": "A 600 mile line is a multi year job across Texas and Louisiana. No investment decision date has been reported yet."
+   },
+   {
+    "who": "Gas marketers",
+    "text": "Watch Waha basis: a direct path to export would add a new outlet for gas that has often sold below zero."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Hart Energy",
+    "url": "https://www.hartenergy.com/energy-market-transactions/lng/he-energy-transfer-souki-lake-charles/"
+   },
+   {
+    "name": "Natural Gas Intelligence",
+    "url": "https://naturalgasintel.com/news/lake-charles-lng-revived-as-soukis-phoenix-partners-with-energy-transfer/"
+   },
+   {
+    "name": "Natural Gas Intelligence (Mar 2, 2026)",
+    "url": "https://naturalgasintel.com/news/is-waha-natural-gas-on-pace-to-shatter-annual-record-for-negative-prices/"
+   },
+   {
+    "name": "Hellenic Shipping News (Dec 20, 2025)",
+    "url": "https://www.hellenicshippingnews.com/energy-transfer-suspends-development-of-lake-charles-lng-export-project-in-louisianax/"
+   },
+   {
+    "name": "Energy Transfer (Dec 18, 2025)",
+    "url": "https://ir.energytransfer.com/news-releases/news-release-details/energy-transfer-announces-suspension-development-lake-charles"
+   }
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "How we got here",
+     "paras": [
+      "The Department of Energy gave Lake Charles LNG more time to start exports in August 2025 and said the plant could ship up to 2.33 Bcf/d once built. Energy Transfer then stacked up buyers, but on December 18, 2025 it suspended development to put money into gas pipelines. Souki founded Cheniere in 1996 and ran it until December 2015, then founded Tellurian in 2016 to develop Driftwood LNG, which Woodside bought in October 2024. His family firm Ajax Holdings created Phoenix Energy. On December 17, 2026 Phoenix said it had agreed with Energy Transfer to bring Lake Charles back."
+     ]
+    },
+    {
+     "title": "The numbers in context",
+     "paras": [
+      "At 16.5 million tonnes a year, Lake Charles is the same size Energy Transfer was planning before the suspension, when it was close to 15 to 15.5 million tonnes under long term contract. It is almost three times Papua LNG, the roughly 6 million tonne project Exxon Mobil approved on December 17. US developers took investment decisions on about 60 million tonnes a year of LNG in 2025, out of about 84 million worldwide, Hellenic Shipping News reported. China alone has contracted an estimated 20 million tonnes a year of US LNG, Energy Intelligence reported on December 18."
+     ]
+    },
+    {
+     "title": "Who is exposed",
+     "paras": [
+      "Energy Transfer would own the pipeline and keep a stake in a project it had walked away from. Permian producers selling into Waha gain a possible outlet; NGI counted about 4.5 Bcf/d of new Permian gas pipeline capacity due in late 2026 and early 2027 even before this line. Calcasieu Parish and Louisiana contractors would see construction return if the project reaches a final decision. Whether earlier buyers Chevron, Kyushu Electric and MidOcean, which is backed by Saudi Aramco, stay with the project has not been reported."
+     ]
+    },
+    {
+     "title": "What comes next",
+     "paras": [
+      "The partners target first LNG in the second half of 2032. They have not said when they expect a final investment decision or how they will split ownership. Energy Transfer's Desert Southwest pipeline, a separate Permian outlet of up to 2.3 Bcf/d, was due in service in the fourth quarter of 2029 as of December 2025."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Energy Transfer (Dec 18, 2025)",
+     "url": "https://ir.energytransfer.com/news-releases/news-release-details/energy-transfer-announces-suspension-development-lake-charles"
+    },
+    {
+     "name": "US Department of Energy (Aug 2025)",
+     "url": "https://www.energy.gov/articles/doe-grants-lake-charles-lng-additional-time-commence-exports"
+    },
+    {
+     "name": "Columbia Center on Global Energy Policy",
+     "url": "https://www.energypolicy.columbia.edu/charif-souki/"
+    },
+    {
+     "name": "Hellenic Shipping News (Dec 20, 2025)",
+     "url": "https://www.hellenicshippingnews.com/energy-transfer-suspends-development-of-lake-charles-lng-export-project-in-louisianax/"
+    },
+    {
+     "name": "Energy Intelligence",
+     "url": "https://www.energyintel.com/000001a2-8582-d6f4-ada7-8daae0a30000"
+    },
+    {
+     "name": "Natural Gas Intelligence (Mar 2, 2026)",
+     "url": "https://naturalgasintel.com/news/is-waha-natural-gas-on-pace-to-shatter-annual-record-for-negative-prices/"
+    },
+    {
+     "name": "ExxonMobil release via Yahoo Finance",
+     "url": "https://finance.yahoo.com/energy/articles/exxonmobil-reaches-final-investment-decision-080000444.html"
+    }
+   ]
+  }
+ },
+ "briefs": [
+  {
+   "id": "money",
+   "segment": "Upstream",
+   "setting": "Onshore",
+   "region": "Permian",
+   "headline": "Diamondback closes its $2.15 billion cash and stock buyout of Double Eagle's Midland Basin assets",
+   "text": "Diamondback Energy said on December 18 it had completed the purchase of Double Eagle IV and V subsidiaries. It paid $2.15 billion in cash plus about 15.56 million Diamondback shares for about 176,000 net acres in the Midland Basin, about 495 net horizontal locations and expected 2027 output of 92,000 boe/d, including about 35,000 b/d of oil. The deal buys the 40% of a partnership formed in 2022 that Diamondback did not already own, World Oil reported. The cash came from cash on hand, its credit facility and possible term loans, JPT reported.",
+   "why": "It is a bet on the Barnett zone under the Midland Basin: four 10,000 foot Barnett laterals at Spanish Trail peaked at about 7,500 b/d of oil and 37 MMcf/d of gas, and full field development is planned from 2027.",
+   "sources": [
+    {
+     "name": "Diamondback release via BOE Report",
+     "url": "https://boereport.com/2026/12/18/diamondback-energy-inc-announces-closing-of-double-eagle-acquisition-2/"
+    },
+    {
+     "name": "BOE Report daily wrap (Dec 18, 2026)",
+     "url": "https://boereport.com/2026/12/18/boe-report-daily-wrap-b-c-opens-door-to-natural-gas-power-generation-tidewater-unveils-2027-guidance-and-diamondback-closes-double-eagle-acquisition/"
+    },
+    {
+     "name": "World Oil (Nov 16, 2026)",
+     "url": "https://www.worldoil.com/news/2026/11/16/diamondback-buys-out-double-eagle-partnership-adding-176-000-net-midland-basin-acres/"
+    },
+    {
+     "name": "Journal of Petroleum Technology (Nov 20, 2026)",
+     "url": "https://jpt.spe.org/diamondback-energy-makes-2-15-billion-acquisition-in-the-permian-basin"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Diamondback and Double Eagle formed their partnership in 2022 as Diamondback started to study the Barnett, World Oil reported. In 2025 Diamondback bought other Double Eagle subsidiaries in a deal valued at more than $4 billion, JPT reported. On November 12, 2026 it agreed with KKR to buy Five Point Infrastructure's 70% of the Deep Blue water business, and on November 16 it agreed to buy out Double Eagle's remaining 40%. That deal closed on Friday."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "The deal was valued at about 4.0 times estimated 2027 EBITDA, World Oil reported. About 68% of the 176,000 net acres is undeveloped, with more than 1,200 gross locations averaging over 11,500 feet of lateral and 101 gross drilled but uncompleted wells. Deep Blue, the water company Diamondback is taking over with KKR, moves nearly 2 million barrels of water a day, mostly for Diamondback. Across the US, oil rigs rose to 476 in the week to December 18, the most since April 2025, Baker Hughes data reported by Reuters shows. Diamondback paid for the cash portion with cash on hand, its revolving credit facility and possible term loan proceeds, JPT reported."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Diamondback shareholders absorb about 15.56 million new shares. Chief executive Kaes Van't Hof said Diamondback does not need to add a rig or materially change its plan, so the deal adds inventory rather than near term activity. Double Eagle's co-chief executives Cody Campbell and John Sellers said they will keep a multi rig program on the company's remaining Reagan County acreage. Midland Basin water and gas gatherers carry the added volumes, including the 37 MMcf/d the Barnett test wells made at peak. KKR is funding its share of Deep Blue mainly through its Global Infrastructure Investors V fund, and the two partners have said they see room to sell Permian water to industrial users too."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "Diamondback plans full field Barnett development from 2027. The Deep Blue purchase with KKR was expected to close in the fourth quarter of 2026, World Oil reported in November."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "World Oil (Nov 16, 2026)",
+      "url": "https://www.worldoil.com/news/2026/11/16/diamondback-buys-out-double-eagle-partnership-adding-176-000-net-midland-basin-acres/"
+     },
+     {
+      "name": "Journal of Petroleum Technology (Nov 20, 2026)",
+      "url": "https://jpt.spe.org/diamondback-energy-makes-2-15-billion-acquisition-in-the-permian-basin"
+     },
+     {
+      "name": "World Oil (Nov 12, 2026)",
+      "url": "https://www.worldoil.com/news/2026/11/12/diamondback-teams-with-kkr-on-deep-blue-water-infrastructure-deal-in-the-permian"
+     },
+     {
+      "name": "Reuters via BOE Report (rig count)",
+      "url": "https://boereport.com/2026/12/18/us-energy-firms-drilling-rig-count-rises-to-highest-since-april-2024-says-baker-hughes/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "world",
+   "segment": "Cross-industry",
+   "setting": "Shipping",
+   "region": "Middle East",
+   "headline": "Brent ends the week up 6.2% at $90.01 as tanker attacks lift the risk premium",
+   "text": "Brent February futures settled at $90.01 on Friday, December 18, up 35 cents on the day and $5.24, or 6.18%, on the week, EnergyNow reported from Reuters settlement data. WTI January settled at $81.25, down 26 cents, and up 5.25% on the week. Both rose about 3% Wednesday and 4% Thursday after Iran hit at least eight tankers in a day, Reuters reported. Goldman Sachs said Friday that tanker costs will stay high until the conflict ends and forecast a Brent premium over WTI averaging $7 a barrel in 2027.",
+   "why": "The Brent premium over WTI widened to $8.76 from $7.57 a week earlier, which helps US crude exporters. KCM Trade's Tim Waterer said the attacks look to be adding risk premium rather than materially cutting Hormuz flows.",
+   "sources": [
+    {
+     "name": "EnergyNow (Reuters settlements)",
+     "url": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
+    },
+    {
+     "name": "Reuters via BOE Report",
+     "url": "https://boereport.com/2026/12/18/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium/"
+    },
+    {
+     "name": "Reuters via BOE Report (Goldman Sachs)",
+     "url": "https://boereport.com/2026/12/18/shipping-costs-to-stay-elevated-until-mideast-conflict-ends-goldman-sachs-says/"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Brent settled at $84.77 on December 11 and fell to $83.17 on December 15, a four month low. It then rose to $86.18 on December 16 and $89.66 on December 17 as reports of tanker strikes piled up, before edging to $90.01 on Friday. WTI followed the same path, from $77.20 on December 11 to $76.08 on December 15 and $81.25 on Friday."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "The $8.76 Brent premium is above the $7 Goldman Sachs expects for 2027. Estimates of how much Gulf oil still moves differ: Goldman put November Gulf exports above 80% of prewar levels, while JPMorgan estimates Middle East crude exports at about 110% of prewar, EnergyNow reported. Crude through Hormuz averaged 9.7 million b/d in early December, against a 10.3 million b/d peak in September, Reuters columnist Ron Bousso wrote. Russian refinery runs averaged about 450,000 tonnes a day in the first half of December, around half of capacity, Reuters reported. Russian oil output fell almost 9% between October and November, IEA data released December 11 showed, Reuters reported."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "US Gulf Coast exporters gain from the wider Brent premium. Charterers pay more: Goldman said Gulf Coast to Europe crude freight will ease through 2027 but stay above its historical average, and more vessels are needed for ship to ship transfers in the Gulf of Oman. Iraq is exposed after two tankers were hit near Basra and a third carrying Iraqi crude was hit more than 100 nautical miles out. Chinese and Indian refiners are asking for more flexibility in their 2027 crude contracts, EnergyNow reported."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "Christmas trading is usually thin, which can exaggerate moves, and the WTI January contract rolls off, EnergyNow noted. The EIA's next gas storage report is due December 23, the EU ban on Russian LNG under long term contracts starts January 1, and OPEC's next monthly report is due January 18. Goldman expects tanker rates to moderate during 2027 as the fleet adapts and new ships enter service."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "EnergyNow (Reuters settlements)",
+      "url": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
+     },
+     {
+      "name": "Reuters via BOE Report (Goldman Sachs)",
+      "url": "https://boereport.com/2026/12/18/shipping-costs-to-stay-elevated-until-mideast-conflict-ends-goldman-sachs-says/"
+     },
+     {
+      "name": "Reuters column by Ron Bousso via BOE Report (Dec 17)",
+      "url": "https://boereport.com/2026/12/17/has-the-oil-industry-cracked-the-hormuz-chokepoint-bousso/"
+     },
+     {
+      "name": "Reuters via BOE Report",
+      "url": "https://boereport.com/2026/12/18/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "spot",
+   "segment": "Midstream",
+   "setting": "Offshore",
+   "region": "Texas Gulf Coast",
+   "headline": "Enterprise surrenders the license for SPOT, its 2 million b/d offshore crude export terminal",
+   "text": "Enterprise Products Partners' SPOT Terminal Services told the Maritime Administration on November 30 it would not build the Sea Port Oil Terminal, and the license surrender took effect December 11, a Federal Register notice published December 17 shows. MARAD also rescinded its 2022 approval. SPOT would have loaded very large crude carriers about 30 nautical miles off Brazoria County at up to 85,000 barrels an hour, gCaptain reported. Enterprise applied in 2019 and got the license in April 2024, but never found enough customer commitments.",
+   "why": "Without SPOT, VLCC loadings off Texas keep relying on ship to ship transfers, about 900 a year by Enterprise's 2024 estimate. The pipeline overlap that sank rival Texas GulfLink's approval in court is now gone, The Maritime Executive reported.",
+   "sources": [
+    {
+     "name": "Federal Register (MARAD notice, Dec 17, 2026)",
+     "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/pdf/2026-25682.pdf"
+    },
+    {
+     "name": "gCaptain",
+     "url": "https://gcaptain.com/enterprise-abandons-spot-offshore-oil-export-project-surrenders-federal-license/"
+    },
+    {
+     "name": "The Maritime Executive",
+     "url": "https://maritime-executive.com/article/enterprise-withdraws-its-marad-license-for-offshore-vlcc-terminal"
+    }
+   ]
+  },
+  {
+   "id": "rigs",
+   "segment": "Upstream",
+   "setting": "Onshore",
+   "region": "United States",
+   "headline": "US rig count reaches 612, the most since April 2024",
+   "text": "US drillers added 4 rigs in the week to December 18, taking the total to 612, the second weekly rise in a row and the highest since April 2024, Baker Hughes data reported by Reuters shows. Oil rigs rose 4 to 476, the most since April 2025, and gas rigs held at 126. The total is up 70 rigs, or 13%, from a year earlier. The count fell 7% in 2025, 5% in 2024 and 20% in 2023.",
+   "why": "Oil rigs made up the whole weekly gain with WTI above $80. EIA expects US crude output of 13.9 million b/d in 2026 and gas output of 113.2 Bcf/d.",
+   "sources": [
+    {
+     "name": "Reuters via BOE Report (rig count)",
+     "url": "https://boereport.com/2026/12/18/us-energy-firms-drilling-rig-count-rises-to-highest-since-april-2024-says-baker-hughes/"
+    }
+   ]
+  },
+  {
+   "id": "chloride",
+   "segment": "Upstream",
+   "setting": "Onshore",
+   "region": "Bakken",
+   "headline": "Organic chloride contamination still keeps 20,000 to 50,000 b/d of North Dakota oil offline",
+   "text": "About 2% to 5% of North Dakota's oil output, roughly 20,000 to 50,000 b/d, remains shut in because of organic chloride contamination, the state Department of Mineral Resources said on December 18, Reuters reported. As much as 100,000 b/d was affected earlier this month. The regulator said organic chloride problems are also turning up in the Permian Basin. No cause or restart timeline was given.",
+   "why": "North Dakota is the third largest US oil state, and the regulator says the problem is not confined to the Bakken.",
+   "sources": [
+    {
+     "name": "Reuters via BOE Report (North Dakota)",
+     "url": "https://boereport.com/2026/12/18/around-2-5-of-north-dakota-oil-output-still-offline-due-to-organic-chloride-contamination-state-regulator-says/"
+    },
+    {
+     "name": "BOE Report daily wrap (Dec 18, 2026)",
+     "url": "https://boereport.com/2026/12/18/boe-report-daily-wrap-b-c-opens-door-to-natural-gas-power-generation-tidewater-unveils-2027-guidance-and-diamondback-closes-double-eagle-acquisition/"
+    }
+   ]
+  },
+  {
+   "id": "bcpower",
+   "segment": "Regulation",
+   "setting": "Power",
+   "region": "British Columbia",
+   "headline": "British Columbia opens the door to gas fired power by cutting its clean electricity rule to 93%",
+   "text": "British Columbia will amend its Clean Energy Act to lower the required share of clean or renewable electricity from 100% to 93%, the Ministry of Energy, Mines and Petroleum Resources said on December 18, The Canadian Press reported. The changes drop a clean energy acquisition objective so BC Hydro and FortisBC can choose sources such as natural gas, remove the cap tying BC Hydro rate increases to inflation, and end the priority of greenhouse gas goals over other energy objectives. Energy Minister Larry Neufeld said the changes will help deliver prosperity.",
+   "why": "In-province gas fired generation would add a new home for Montney gas. The effective date was not given.",
+   "sources": [
+    {
+     "name": "Canadian Press via BOE Report",
+     "url": "https://boereport.com/2026/12/18/b-c-government-to-amend-clean-energy-act-remove-green-power-generation-requirement/"
+    },
+    {
+     "name": "BOE Report daily wrap (Dec 18, 2026)",
+     "url": "https://boereport.com/2026/12/18/boe-report-daily-wrap-b-c-opens-door-to-natural-gas-power-generation-tidewater-unveils-2027-guidance-and-diamondback-closes-double-eagle-acquisition/"
+    }
+   ]
+  }
+ ],
+ "docket": [
+  {
+   "agency": "US Maritime Administration",
+   "action": "Surrender of the deepwater port license for Enterprise's Sea Port Oil Terminal (SPOT)",
+   "date": "Effective Dec 11, 2026; notice Dec 17",
+   "status": "License surrendered; 2022 record of decision rescinded",
+   "means": "The 2 million b/d offshore crude terminal will not be built.",
+   "source": {
+    "name": "Federal Register (MARAD notice, Dec 17, 2026)",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-17/pdf/2026-25682.pdf"
+   }
+  },
+  {
+   "agency": "Phoenix Energy and Energy Transfer",
+   "action": "Agreement to revive Lake Charles LNG, 16.5 Mt/y, with a 600 mile pipeline from Waha",
+   "date": "Announced Dec 17, 2026",
+   "status": "Agreement signed; no investment decision",
+   "means": "First LNG targeted for the second half of 2032.",
+   "source": {
+    "name": "Hart Energy",
+    "url": "https://www.hartenergy.com/energy-market-transactions/lng/he-energy-transfer-souki-lake-charles/"
+   }
+  },
+  {
+   "agency": "Diamondback Energy",
+   "action": "Purchase of Double Eagle IV and V subsidiaries, $2.15 billion cash plus about 15.56 million shares",
+   "date": "Closed Dec 18, 2026",
+   "status": "Closed",
+   "means": "About 176,000 net Midland Basin acres and 92,000 boe/d expected in 2027.",
+   "source": {
+    "name": "Diamondback release via BOE Report",
+    "url": "https://boereport.com/2026/12/18/diamondback-energy-inc-announces-closing-of-double-eagle-acquisition-2/"
+   }
+  },
+  {
+   "agency": "British Columbia Ministry of Energy, Mines and Petroleum Resources",
+   "action": "Five amendments to the Clean Energy Act",
+   "date": "Announced Dec 18, 2026",
+   "status": "Announced; effective date not given",
+   "means": "Clean electricity requirement falls from 100% to 93%; gas fired generation allowed.",
+   "source": {
+    "name": "Canadian Press via BOE Report",
+    "url": "https://boereport.com/2026/12/18/b-c-government-to-amend-clean-energy-act-remove-green-power-generation-requirement/"
+   }
+  },
+  {
+   "agency": "North Dakota Department of Mineral Resources",
+   "action": "Update on organic chloride contamination",
+   "date": "Dec 18, 2026",
+   "status": "20,000 to 50,000 b/d still offline",
+   "means": "Down from as much as 100,000 b/d earlier in December; also seen in the Permian.",
+   "source": {
+    "name": "Reuters via BOE Report (North Dakota)",
+    "url": "https://boereport.com/2026/12/18/around-2-5-of-north-dakota-oil-output-still-offline-due-to-organic-chloride-contamination-state-regulator-says/"
+   }
+  },
+  {
+   "agency": "Tidewater Midstream and Tidewater Renewables",
+   "action": "Combination at 0.88 Tidewater Midstream shares per Renewables share",
+   "date": "Closed Dec 18, 2026",
+   "status": "Closed; credit facilities raised to C$350 million",
+   "means": "2027 adjusted EBITDA guided to C$330 to 360 million.",
+   "source": {
+    "name": "Tidewater release via BOE Report",
+    "url": "https://boereport.com/2026/12/18/tidewater-midstream-and-tidewater-renewables-announce-closing-of-combination-transaction-debt-refinancing-director-appointment-and-2027-guidance/"
+   }
+  },
+  {
+   "agency": "FERC",
+   "action": "Certificate for Transwestern's 17.77 mile Green Chile lateral to Project Jupiter",
+   "date": "Approved Dec 17, 2026",
+   "status": "Approved; emissions review request denied",
+   "means": "Up to 400,000 Dth/d for a 2.45 GW fuel cell plant; state air permit still pending.",
+   "source": {
+    "name": "FERC",
+    "url": "https://www.ferc.gov/news-events/news/ferc-approves-pipeline-projects-boost-supply-improve-reliability-and-lower-costs"
+   }
+  },
+  {
+   "agency": "FERC",
+   "action": "Columbia Gas NKY Gate Enhancement (KY, OH) and Texas Eastern Athens Optimization (OH)",
+   "date": "Approved Dec 17, 2026",
+   "status": "Approved",
+   "means": "Pipe replacement in Kentucky; 50,000 Dth/d of new firm service to a Kentucky utility.",
+   "source": {
+    "name": "FERC",
+    "url": "https://www.ferc.gov/news-events/news/ferc-approves-pipeline-projects-boost-supply-improve-reliability-and-lower-costs"
+   }
+  },
+  {
+   "agency": "Parliament of Canada",
+   "action": "Bill C-39, the Building Canada Strong Act",
+   "date": "Royal Assent Dec 16, 2026",
+   "status": "Law",
+   "means": "One year federal review and decision timeline for major projects.",
+   "source": {
+    "name": "BOE Report daily wrap (Dec 17, 2026)",
+    "url": "https://boereport.com/2026/12/17/boe-report-daily-wrap-building-canada-strong-act-becomes-law-kelt-unveils-2027-capital-budget-and-waseca-oil-production-surges-fivefold/"
+   }
+  },
+  {
+   "agency": "South Bow and PetroChina",
+   "action": "South Bow's $920 million purchase of PetroChina's 50% of Grand Rapids Pipeline",
+   "date": "Agreed Dec 17, 2026",
+   "status": "Pending; close expected Q1 2027",
+   "means": "Settles all litigation and arbitration over ownership.",
+   "source": {
+    "name": "Canadian Press via BOE Report",
+    "url": "https://boereport.com/2026/12/17/south-bow-to-acquire-50-per-cent-interest-in-alberta-pipeline-from-petrochina/"
+   }
+  },
+  {
+   "agency": "EIA",
+   "action": "Weekly Natural Gas Storage Report, week ended Dec 11",
+   "date": "Released Dec 17, 2026",
+   "status": "Published; next report Dec 23",
+   "means": "55 Bcf draw; stocks 6.2% above the five year average.",
+   "source": {
+    "name": "American Gas Association (EIA data)",
+    "url": "https://www.aga.org/research-policy/resource-library/natural-gas-market-indicators-december-17-2026/"
+   }
+  },
+  {
+   "agency": "Glenfarne",
+   "action": "Final investment decision on Texas LNG at Brownsville",
+   "date": "Expected Q1 2027",
+   "status": "Pending; Centalion offtake raised to 1.5 Mt/y",
+   "means": "Early work is under way.",
+   "source": {
+    "name": "Natural Gas Intelligence",
+    "url": "https://naturalgasintel.com/news/texas-lng-eyes-early-2027-fid-as-centalion-triples-offtake-commitment"
+   }
+  },
+  {
+   "agency": "New Brunswick government",
+   "action": "Review of the natural gas fracking moratorium in place since 2014",
+   "date": "Extended to Mar 31, 2027",
+   "status": "Under review",
+   "means": "Six town halls and two virtual sessions planned.",
+   "source": {
+    "name": "BOE Report daily wrap (Dec 17, 2026)",
+    "url": "https://boereport.com/2026/12/17/boe-report-daily-wrap-building-canada-strong-act-becomes-law-kelt-unveils-2027-capital-budget-and-waseca-oil-production-surges-fivefold/"
+   }
+  },
+  {
+   "agency": "Texas Commission on Environmental Quality",
+   "action": "Air quality and emissions permits for Chevron's Project Kilby gas power plant",
+   "date": "Issued Dec 16, 2026",
+   "status": "Granted; two hearing requests and a reconsideration request denied",
+   "means": "Clears a 2.67 GW plant for Microsoft's Pecos campus; Chevron targets FID by end of 2026.",
+   "source": {
+    "name": "Reuters via BOE Report (Kilby)",
+    "url": "https://boereport.com/2026/12/16/chevron-wins-texas-regulator-permit-approval-for-data-center-power-plant/"
+   }
+  },
+  {
+   "agency": "US Senate",
+   "action": "Strengthening American Fuel Security Act of 2026, introduced by Sen. Katie Britt",
+   "date": "Introduced Dec 16, 2026",
+   "status": "Introduced",
+   "means": "Refineries that qualified as small in 2023 to 2026 keep small refinery RFS treatment below 90,000 b/d from 2027.",
+   "source": {
+    "name": "Office of Sen. Katie Britt",
+    "url": "https://www.britt.senate.gov/news/press-releases/u-s-senator-katie-britt-introduces-legislation-to-bolster-domestic-refining-capacity-lower-american-gas-prices/"
+   }
+  },
+  {
+   "agency": "Canada Energy Regulator",
+   "action": "Regulatory application for the Pacific Link oil pipeline",
+   "date": "Filing planned early 2027",
+   "status": "Not yet filed",
+   "means": "Pembina would hold 10% through construction, with an option on another 10%.",
+   "source": {
+    "name": "Canadian Press via BNN Bloomberg",
+    "url": "https://bnnbloomberg.ca/business/company-news/2026/12/16/pembina-pipeline-details-13-billion-in-projects-it-has-in-development"
+   }
+  },
+  {
+   "agency": "Venture Global and PetroChina",
+   "action": "20 year LNG sales and purchase agreement, 1 million tonnes a year",
+   "date": "Announced Dec 15, 2026",
+   "status": "Signed; deliveries from 2030",
+   "means": "China's 15% tariff on US LNG still applies; plant and price not disclosed.",
+   "source": {
+    "name": "Venture Global release",
+    "url": "https://ventureglobal.com/2026/12/15/venture-global-and-petrochina-announce-20-year-lng-sales-and-purchase-agreement/"
+   }
+  },
+  {
+   "agency": "Iraq Ministry of Oil",
+   "action": "Confirmed drone attack on the tanker Pure Point at Basra",
+   "date": "Dec 15, 2026",
+   "status": "Attacker not identified; crew safe",
+   "means": "Minor bow damage; a second drone fell into the sea near the port.",
+   "source": {
+    "name": "Reuters via Business Recorder (Basra)",
+    "url": "https://www.brecorder.com/news/40453749/drone-hits-tanker-near-iraqs-basra-oil-port-officials-say"
+   }
+  },
+  {
+   "agency": "US Senate",
+   "action": "Big Oil Windfall Profits Tax Act (S. 4111) and the Warren and Whitehouse profit inquiry",
+   "date": "Exxon letter reported Dec 15, 2026",
+   "status": "Bill introduced in March; inquiry ongoing",
+   "means": "Would tax 50% of the gap between quarterly Brent and its 2025 average.",
+   "source": {
+    "name": "MLQ.ai summary of CNBC",
+    "url": "https://mlq.ai/news/exxon-told-senators-an-oil-windfall-tax-would-raise-fuel-costs/"
+   }
+  },
+  {
+   "agency": "OPEC Secretariat",
+   "action": "December Monthly Oil Market Report",
+   "date": "Released Dec 14, 2026",
+   "status": "Published; next report Jan 18, 2027",
+   "means": "Saudi Arabia reported November output of 9.30 million b/d; secondary sources put it at 9.502 million.",
+   "source": {
+    "name": "Edge Consultancy (OPEC MOMR summary)",
+    "url": "https://edgeconsultancykw.com/opec-momr-december-2026/"
+   }
+  },
+  {
+   "agency": "Expro shareholders, antitrust and foreign investment regulators",
+   "action": "Expro's $3.5 billion purchase of Baker Hughes' Subsea and Surface Pressure Systems business",
+   "date": "Announced Dec 13, 2026",
+   "status": "Pending; close expected 2H 2027",
+   "means": "Baker Hughes would own about 47% of Expro and name three of seven directors.",
+   "source": {
+    "name": "Baker Hughes release (SEC 8-K)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001701605/000121390026129095/ea031529101ex99-2.htm"
+   }
+  },
+  {
+   "agency": "White House and China",
+   "action": "Possible deal to export US crude to China for refining",
+   "date": "Raised Dec 14, 2026",
+   "status": "No terms announced; Trump hosted Xi at dinner Dec 15",
+   "means": "Would be the first US crude to China since February 2025.",
+   "source": {
+    "name": "Reuters via Investing.com",
+    "url": "https://www.investing.com/news/commodities-news/trump-says-he-is-working-on-oil-deal-with-china-5085707"
+   }
+  },
+  {
+   "agency": "BPX Energy and SOCAR",
+   "action": "Sale of a non operated stake in a north Louisiana gas development",
+   "date": "Signed Dec 13 to 14, 2026",
+   "status": "Agreed; terms not disclosed",
+   "means": "A framework also covers about 12,000 acres in East Texas.",
+   "source": {
+    "name": "MarineLink",
+    "url": "https://www.marinelink.com/news/bp-us-shale-unite-sells-natural-gas-545051"
+   }
+  },
+  {
+   "agency": "Saudi Arabia, Iran IRGC navy, US CENTCOM and UKMTO",
+   "action": "Houthi and Iranian claims of attacks on Saudi energy sites and Hormuz tankers",
+   "date": "Dec 12 to 14, 2026",
+   "status": "Houthi and IRGC claims unverified; CENTCOM calls mine claims false; UKMTO confirmed a projectile strike off Limah on Dec 14",
+   "means": "Houthis claim a hit on East-West pipeline Pumping Station No. 9; Saudi Arabia has not confirmed damage.",
+   "source": {
+    "name": "South24 Center",
+    "url": "https://south24.net/news/newse.php?nid=5935"
+   }
+  },
+  {
+   "agency": "Texas Commission on Environmental Quality",
+   "action": "Draft permits for treated produced water discharges by NGL, Western Midstream and Texas Pacific Water Resources",
+   "date": "Released week of Dec 7, 2026",
+   "status": "30 day comment period; public meetings in January",
+   "means": "Up to about 33.7 million gallons a day combined into waters feeding the Pecos River.",
+   "source": {
+    "name": "Inside Climate News",
+    "url": "https://insideclimatenews.org/news/11122026/texas-oilfield-waste-discharge-permits/"
+   }
+  },
+  {
+   "agency": "UK government and regulators",
+   "action": "BP's sale of its UK North Sea business to Serica Energy, up to $3.6 billion",
+   "date": "Agreed Dec 13, 2026",
+   "status": "Pending approvals; close expected by end of 2027",
+   "means": "About 80,000 boe/d and 1,000 staff move to Serica; BP keeps the Andrew hub.",
+   "source": {
+    "name": "World Oil",
+    "url": "https://www.worldoil.com/news/2026/12/13/bp-to-sell-north-sea-business-to-serica-energy-for-up-to-3-6-billion/"
+   }
+  },
+  {
+   "agency": "British Columbia Ministry of Energy",
+   "action": "New oil and gas royalty framework",
+   "date": "Announced Dec 11, 2026; effective Jan 1, 2027",
+   "status": "Announced",
+   "means": "5% minimum during cost recovery, then 5% to 40% depending on price.",
+   "source": {
+    "name": "Canadian Press via BOE Report",
+    "url": "https://boereport.com/2026/12/11/oil-and-gas-royalties-in-b-c-to-go-up-as-prices-rise-under-new-system/"
+   }
+  },
+  {
+   "agency": "ERCOT and Public Utility Commission of Texas",
+   "action": "Review of proposed data centers seeking grid connection",
+   "date": "Released Dec 10, 2026; PUC meeting Dec 17",
+   "status": "234 viable, 18 disqualified",
+   "means": "Developers project 184.3 GW of peak demand by 2032 and about $4 trillion of investment.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/11/texas-power-demand-could-triple-over-next-8-years-on-data-center-boom-grid-operator-says/"
+   }
+  },
+  {
+   "agency": "EPA Region 5",
+   "action": "Draft permits for changes to ADM's Decatur carbon storage operation (EPA-R05-OW-2026-10297)",
+   "date": "Comment period opened by Dec 10, 2026",
+   "status": "Open for public comment",
+   "means": "Could support CO2 storage for the Broadwing gas plant; follows a 2024 leak and 2025 compliance order.",
+   "source": {
+    "name": "WAND",
+    "url": "https://www.wandtv.com/2026/12/10/epa-opens-public-comment-adm-carbon-storage-proposal-decatur/"
+   }
+  },
+  {
+   "agency": "Greenfire Resources shareholders",
+   "action": "Special meeting on Strathcona Resources' acquisition of Greenfire",
+   "date": "Jan 12, 2027",
+   "status": "Founder Robert Logan opposes the terms",
+   "means": "Logan says the deal values Greenfire at about C$2.7 to 2.9 billion and that no market check was run.",
+   "source": {
+    "name": "Robert Logan release (CNW) via BOE Report",
+    "url": "https://boereport.com/2026/12/11/strathcona-is-acquiring-greenfire-on-the-cheap/"
+   }
+  },
+  {
+   "agency": "Shell",
+   "action": "Sale of a majority stake in the idled Convent refinery",
+   "date": "Reported Dec 9, 2026",
+   "status": "Final bids due in December; Shell says nothing is confirmed",
+   "means": "Could return 211,000 b/d to service; restart cost put at $1 to $1.5 billion by one source.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/09/shell-in-talks-with-buyers-looking-to-restart-idled-louisiana-refinery-sources-say/"
+   }
+  },
+  {
+   "agency": "Kinder Morgan board",
+   "action": "2027 budget: $4.4 billion discretionary spending",
+   "date": "Vote in January 2027",
+   "status": "Preliminary; fourth quarter results expected Jan 20",
+   "means": "Adjusted EPS of $1.50 and a $1.21 annual dividend.",
+   "source": {
+    "name": "Kinder Morgan (Business Wire)",
+    "url": "https://www.financialcontent.com/article/bizwire-2026-12-8-kinder-morgan-announces-2027-financial-outlook"
+   }
+  },
+  {
+   "agency": "FERC",
+   "action": "Southern Natural Gas Southeast Connector, $7.6 billion",
+   "date": "Pre filing planned Q4 2026",
+   "status": "Not yet certificated; application due Q3 2027",
+   "means": "Up to 2.6 Bcf/d and about 470 miles; another 1 Bcf/d under discussion.",
+   "source": {
+    "name": "Kinder Morgan Southeast Connector fact sheet",
+    "url": "https://www.kindermorgan.com/getattachment/b5350ca3-5ceb-4b3b-bb90-3caf41110bd2/11-06-26-Southeast-Connector-Fact-Sheet.pdf?lang=en-US"
+   }
+  },
+  {
+   "agency": "White House and New York",
+   "action": "Williams' Constitution Pipeline, 125 miles",
+   "date": "Expert report filed Dec 16, 2026",
+   "status": "Pending; Earthjustice says it will not lower New York costs",
+   "means": "Would carry Pennsylvania gas into New York.",
+   "source": {
+    "name": "OK Energy Today",
+    "url": "https://okenergytoday.com/2026/12/groups-argue-williams-cos-pipeline-wont-lower-utility-costs-in-new-york/"
+   }
+  },
+  {
+   "agency": "FERC",
+   "action": "WBI Energy application for the Bakken East pipeline",
+   "date": "Filed Dec 3, 2026",
+   "status": "Pending",
+   "means": "1.4 Bcf/d, about 350 miles, $2.8 to $3.1 billion; phase one late 2029.",
+   "source": {
+    "name": "MDU Resources",
+    "url": "https://www.prnewswire.com/news-releases/wbi-energy-files-ferc-application-for-bakken-east-pipeline-project-302957227.html"
+   }
+  },
+  {
+   "agency": "Competition Bureau (Canada)",
+   "action": "Ovintiv's C$1.7 billion purchase of CSV Midstream Solutions from Northleaf",
+   "date": "Announced Dec 7, 2026",
+   "status": "Pending; cannot close before Jan 4, 2027",
+   "means": "Five processing plants and one compression facility, 650 MMcf/d gross; close expected in Q1 2027.",
+   "source": {
+    "name": "Ovintiv",
+    "url": "https://investor.ovintiv.com/2026-12-07-Ovintiv-Announces-Agreement-to-Acquire-CSV-Midstream-Solutions-Corp"
+   }
+  },
+  {
+   "agency": "Regulators and BKV",
+   "action": "BKV's $2 billion purchase of SM Energy's remaining South Texas assets",
+   "date": "Announced Dec 7, 2026",
+   "status": "Pending; close expected Q1 2027; Banpu committed $300 million of convertible preferred to fund it",
+   "means": "About 46,000 boe/d in Webb and Dimmit counties; BKV is selling $475 million of stock.",
+   "source": {
+    "name": "BKV release via Finviz",
+    "url": "https://finviz.com/news/434282/bkv-corporation-announces-300-million-series-a-mandatory-convertible-preferred-stock-investment-by-banpu"
+   }
+  },
+  {
+   "agency": "Avenrock Energy and Artis Exploration",
+   "action": "Acquisition of Artis, about 15,000 boe/d in the East Shale Duvernay",
+   "date": "Announced Dec 7, 2026",
+   "status": "Agreed; closing date not given",
+   "means": "Avenrock becomes the largest private Duvernay operator.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/07/carlyle-backed-avenrock-to-buy-canadas-artis-exploration/"
+   }
+  },
+  {
+   "agency": "California Public Utilities Commission",
+   "action": "Proposed decision allowing Rockpoint Gas Storage to take control of Wild Goose and Lodi storage",
+   "date": "Issued by Dec 7, 2026",
+   "status": "Proposed; final vote expected at the next regular meeting",
+   "means": "The application was unopposed; Rockpoint owns about 283 Bcf of storage across six facilities.",
+   "source": {
+    "name": "Rockpoint Gas Storage via BOE Report",
+    "url": "https://boereport.com/2026/12/07/rockpoint-gas-storage-inc-announces-receipt-of-proposed-decision-by-california-public-utilities-commission-regarding-potential-future-acquisition-of-controlling-interest-in-wild-goose-and-lodi/"
+   }
+  },
+  {
+   "agency": "QatarEnergy",
+   "action": "Force majeure on LNG supply declared in March; North Field South and West delayed",
+   "date": "Stated Dec 5, 2026",
+   "status": "In force; extended as shipping conditions require",
+   "means": "North Field East start still expected in the first half of 2027; two Ras Laffan trains back by mid to late 2029.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/05/hormuz-disruption-to-delay-qatars-north-field-expansion-minister-says/"
+   }
+  },
+  {
+   "agency": "Saturn Oil & Gas and Baytex Energy",
+   "action": "Sale of Baytex's Viking assets to Saturn for C$253 million",
+   "date": "Announced Dec 4, 2026",
+   "status": "Pending; close expected around Dec 18",
+   "means": "About 9,600 boe/d changes hands; Baytex adds C$125 million to 2027 buybacks.",
+   "source": {
+    "name": "BOE Report",
+    "url": "https://boereport.com/2026/12/04/boe-report-daily-wrap-saturns-253-million-viking-acquisition-bps-oil-sands-exit-and-major-canadian-lng-developments/"
+   }
+  },
+  {
+   "agency": "Capital Power shareholders and regulators",
+   "action": "Apollo Funds and CPP Investments acquisition of Capital Power, C$85 a share",
+   "date": "Announced Dec 3, 2026",
+   "status": "Pending",
+   "means": "Expected to close in the second half of 2027.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/03/apollo-funds-cpp-investments-to-buy-capital-power-in-9-8-billion-deal/"
+   }
+  },
+  {
+   "agency": "European Union",
+   "action": "Ban on Russian LNG under existing long term contracts",
+   "date": "From Jan 1, 2027",
+   "status": "Scheduled",
+   "means": "EU ports took about 81% of Yamal deliveries by volume this year; buyers must replace them.",
+   "source": {
+    "name": "Euronews",
+    "url": "https://euronews.com/2026/12/02/eus-russian-lng-bill-hits-10bn-as-import-ban-looms"
+   }
+  },
+  {
+   "agency": "Papua New Guinea government and partners",
+   "action": "Final investment decision on the Papua LNG project, about 6 Mt/y",
+   "date": "Taken Dec 17, 2026",
+   "status": "FID taken; startup expected 2031",
+   "means": "Gross capex about $13.85 billion, per Santos; Exxon operates with 34.1%.",
+   "source": {
+    "name": "ExxonMobil release via Yahoo Finance",
+    "url": "https://finance.yahoo.com/energy/articles/exxonmobil-reaches-final-investment-decision-080000444.html"
+   }
+  },
+  {
+   "agency": "FTC/DOJ (HSR) and Kinetik shareholders",
+   "action": "Targa Resources' $13.3 billion acquisition of Kinetik",
+   "date": "Announced Nov 30, 2026",
+   "status": "Pending",
+   "means": "Needs the HSR waiting period to end and a Kinetik vote; close expected in Q1 2027.",
+   "source": {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/company-news/targa-resources-to-acquire-kinetik-in-133b-cashstock-deal-93CH-5055353"
+   }
+  },
+  {
+   "agency": "US Treasury (OFAC) and DFC",
+   "action": "Sale of Lukoil International to a consortium led by Eldridge",
+   "date": "Agreed Nov 25, 2026",
+   "status": "Agreement reached; OFAC review before and after closing",
+   "means": "Securities swap worth about $10 billion; DFC to hold 17.5%; officials say over $3.5 billion for the US; closing could take a year. OFAC authorization for talks on Kazakh assets runs to Dec 19.",
+   "source": {
+    "name": "AP via Transport Topics",
+    "url": "https://ttnews.com/articles/us-deal-assets-russia-lukoil"
+   }
+  },
+  {
+   "agency": "Norway Ministry of Energy",
+   "action": "Approval of Vår Energi's purchase of ConocoPhillips Skandinavia and the Teesside operator",
+   "date": "Agreed Nov 23, 2026",
+   "status": "Pending approval",
+   "means": "Closing expected by the end of the first quarter of 2027.",
+   "source": {
+    "name": "ConocoPhillips release",
+    "url": "https://www.conocophillips.com/news-media/story/conocophillips-announces-agreement-to-sell-norway-business-and-teesside-asset-to-var-energi-2/"
+   }
+  },
+  {
+   "agency": "NUPRC (Nigeria)",
+   "action": "2026 licensing round, 40 blocks",
+   "date": "Registration until Jan 15, 2027",
+   "status": "Open",
+   "means": "Pre-bid conference in Lagos on December 16.",
+   "source": {
+    "name": "BusinessDay",
+    "url": "https://businessday.ng/energy/article/nuprc-opens-portal-for-2026-oil-bid-round-as-40-blocks-go-on-offer/"
+   }
+  },
+  {
+   "agency": "BOEM",
+   "action": "Next Gulf of America lease sale required under the One Big Beautiful Bill Act",
+   "date": "By Mar 15, 2027",
+   "status": "Required by statute",
+   "means": "The law calls for at least two Gulf sales a year through 2039, by March 15 and August 15.",
+   "source": {
+    "name": "boem.gov",
+    "url": "https://www.boem.gov/oil-gas-energy/leasing/proposed-nos-bbg-3"
+   }
+  },
+  {
+   "agency": "FERC",
+   "action": "Blanket authorization program for LNG plants (RM26-2-001)",
+   "date": "Proposed Oct 15, 2026",
+   "status": "Comments due Dec 21",
+   "means": "60 or 90 day prior notice for in footprint growth and new trains, tanks or berths.",
+   "source": {
+    "name": "Beatty & Wozniak",
+    "url": "https://www.bwenergylaw.com/blog/2026/11/cos-face-uncertainty-over-parallel-updates-to-lng-rules/"
+   }
+  },
+  {
+   "agency": "PHMSA",
+   "action": "Revision of LNG safety rules, 49 CFR Part 193 (PHMSA-2019-0091)",
+   "date": "Proposed Oct 28, 2026",
+   "status": "Comments now due Jan 19, 2027, extended Dec 14",
+   "means": "Adopts newer industry standards; PHMSA granted 15 of the 30 extra days requested.",
+   "source": {
+    "name": "Federal Register via Justia",
+    "url": "https://regulations.justia.com/regulations/fedreg/2026/12/14/2026-25324.html"
+   }
+  },
+  {
+   "agency": "India DGH",
+   "action": "Revised terms for 18 deepwater and ultra deepwater blocks",
+   "date": "Issued Nov 26, 2026",
+   "status": "Bid deadline passed Dec 17; results not reported",
+   "means": "Revenue share holiday in seven blocks and up to 50% drilling cost support.",
+   "source": {
+    "name": "Business Today",
+    "url": "https://businesstoday.in/latest/corporate/story/eight-deadline-extensions-150-million-per-well-why-india-is-sweetening-offshore-oil-exploration-deals-570150-2026-11-30"
+   }
+  }
+ ],
+ "basins": [
+  {
+   "name": "Permian (Waha)",
+   "setting": "Gas",
+   "line": "600 mile LNG pipe proposed.",
+   "source": {
+    "name": "Natural Gas Intelligence",
+    "url": "https://naturalgasintel.com/news/lake-charles-lng-revived-as-soukis-phoenix-partners-with-energy-transfer/"
+   }
+  },
+  {
+   "name": "Lake Charles, LA",
+   "setting": "LNG",
+   "line": "Shelved plant revived.",
+   "source": {
+    "name": "Hart Energy",
+    "url": "https://www.hartenergy.com/energy-market-transactions/lng/he-energy-transfer-souki-lake-charles/"
+   }
+  },
+  {
+   "name": "Midland Basin",
+   "setting": "Unconventional",
+   "line": "Double Eagle deal closed.",
+   "source": {
+    "name": "Diamondback release via BOE Report",
+    "url": "https://boereport.com/2026/12/18/diamondback-energy-inc-announces-closing-of-double-eagle-acquisition-2/"
+   }
+  },
+  {
+   "name": "Offshore Brazoria County, TX",
+   "setting": "Offshore",
+   "line": "SPOT license surrendered.",
+   "source": {
+    "name": "gCaptain",
+    "url": "https://gcaptain.com/enterprise-abandons-spot-offshore-oil-export-project-surrenders-federal-license/"
+   }
+  },
+  {
+   "name": "Bakken",
+   "setting": "Unconventional",
+   "line": "20,000 to 50,000 b/d offline.",
+   "source": {
+    "name": "Reuters via BOE Report (North Dakota)",
+    "url": "https://boereport.com/2026/12/18/around-2-5-of-north-dakota-oil-output-still-offline-due-to-organic-chloride-contamination-state-regulator-says/"
+   }
+  },
+  {
+   "name": "Strait of Hormuz",
+   "setting": "Offshore",
+   "line": "Brent up 6.2% on the week.",
+   "source": {
+    "name": "EnergyNow (Reuters settlements)",
+    "url": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
+   }
+  }
+ ],
+ "leader": {
+  "week_of": "Week of December 14, 2026",
+  "name": "Amin H. Nasser",
+  "role": "President and chief executive, Saudi Aramco",
+  "summary": "Nasser runs the company that owns the East-West pipeline, the line the Houthis say they hit on December 12. In March he told investors the 7 million b/d pipeline would run full within days as Aramco moved crude to Yanbu, and he called Hormuz shipping \"absolutely critical\" to resume.",
+  "path": "A petroleum engineer by training, with a bachelor's degree from King Fahd University of Petroleum and Minerals, he spent four decades at Aramco and led its upstream division as senior vice president, running the company's largest capital program. He was named acting president and chief executive in May 2015. He also sits on the boards of BlackRock and HUMAIN and the World Economic Forum's International Business Council.",
+  "why": "How much Saudi crude reaches buyers while Hormuz is disrupted depends on decisions his company makes about the pipeline, Yanbu loadings and which grades to move.",
+  "sources": [
+   {
+    "name": "Saudi Aramco",
+    "url": "https://aramco.com/en/about-us/our-leadership/amin-h-nasser"
+   },
+   {
+    "name": "S&P Global (Mar 10, 2026)",
+    "url": "https://www.spglobal.com/energy/en/news-research/latest-news/crude-oil/031026-aramcos-east-west-pipeline-to-hit-full-capacity-in-next-couple-of-days-ceo"
+   },
+   {
+    "name": "World Oil (May 1, 2015)",
+    "url": "https://worldoil.com/news/2015/5/1/saudi-aramco-names-nasser-as-acting-president-ceo"
+   },
+   {
+    "name": "South24 Center",
+    "url": "https://south24.net/news/newse.php?nid=5935"
+   }
+  ]
+ },
+ "events": [
+  {
+   "when": "Feb 2 to 4, 2027",
+   "name": "SPE Hydraulic Fracturing Technology Conference",
+   "where": "The Woodlands, Texas",
+   "note": "Completions and frac technology",
+   "url": "https://www.spe-events.org/hydraulicfracturing/about-the-conference"
+  },
+  {
+   "when": "Feb 3 to 5, 2027",
+   "name": "NAPE Summit",
+   "where": "Houston",
+   "note": "The upstream deal floor",
+   "url": "https://napeexpo.com/summit/exhibit"
+  },
+  {
+   "when": "Feb 8 to 11, 2027",
+   "name": "Produced Water Society 37th Annual Conference",
+   "where": "Sugar Land, Texas",
+   "note": "Water handling, disposal, reuse and minerals",
+   "url": "https://producedwatersociety.com/"
+  },
+  {
+   "when": "Mar 8 to 12, 2027",
+   "name": "CERAWeek by S&P Global",
+   "where": "Houston",
+   "note": "Executive conference; dates as listed by the organizer",
+   "url": "https://baxtel.com/events/ceraweek-2027"
+  },
+  {
+   "when": "May 3 to 5, 2027",
+   "name": "OTC with URTeC",
+   "where": "NRG Park, Houston",
+   "note": "Offshore and unconventional technology, co-located",
+   "url": "https://otcnet.org/"
+  },
+  {
+   "when": "Jun 6, 2027",
+   "name": "43rd OPEC and non-OPEC Ministerial Meeting",
+   "where": "OPEC+ ministers",
+   "note": "Decision on 2027 production levels, or earlier",
+   "url": "https://upstox.com/news/business-news/latest-updates/opec-fails-to-agree-on-2027-output-levels-defers-decision-to-june/article-204138"
+  },
+  {
+   "when": "Aug 3 to 5, 2027",
+   "name": "PWS Permian Basin Conference",
+   "where": "Bush Convention Center, Midland",
+   "note": "Produced water in the Permian",
+   "url": "https://producedwatersociety.com/"
+  },
+  {
+   "when": "Sep 14 to 17, 2027",
+   "name": "Gastech",
+   "where": "George R. Brown Convention Center, Houston",
+   "note": "Gas, LNG and hydrogen",
+   "url": "https://chemxplore.com/events/2027-gastech"
+  }
+ ],
+ "social": {
+  "kicker": "Morning: the flow",
+  "format": "number",
+  "headline": "Souki and Energy Transfer revive Lake Charles LNG",
+  "points": [
+   "600 mile pipe from Waha",
+   "First LNG targeted for 2H 2032",
+   "Shelved by Energy Transfer in 2025"
+  ],
+  "watch": "Who signs on to buy the LNG.",
+  "stat": {
+   "value": "16.5 Mt/y",
+   "label": "Export capacity Phoenix Energy plans at Lake Charles, fed by a new Permian pipeline."
+  },
+  "caption": "Energy Transfer is back on Lake Charles LNG a year after shelving it. It would build a 600 mile pipeline from Waha so Permian gas can feed a 16.5 Mt/y plant led by Cheniere founder Charif Souki's Phoenix Energy, Hart Energy and NGI reported.\n\nProducers would buy transport and liquefaction as one package. The target for first cargoes is the second half of 2032.\n\nNo buyers, cost or investment date yet.\n\nFull edition: uticamidstream.com\n\n#LNG #NaturalGas #Permian #EnergyTransfer #Louisiana"
+ },
+ "social_slots": {
+  "midday": {
+   "kicker": "Midday: the money",
+   "format": "timeline",
+   "headline": "Diamondback closes its $2.15B Double Eagle buyout",
+   "points": [
+    "176,000 net Midland Basin acres",
+    "92,000 boe/d expected in 2027",
+    "No extra rig needed, CEO says"
+   ],
+   "watch": "Full field Barnett wells from 2027.",
+   "stat": {
+    "value": "$2.15B",
+    "label": "Cash Diamondback paid for Double Eagle's Midland Basin assets, plus about 15.56 million shares."
+   },
+   "timeline": [
+    {
+     "when": "2025",
+     "what": "Buys other Double Eagle units for over $4B"
+    },
+    {
+     "when": "Nov 16",
+     "what": "Agrees to buy the last 40% for $2.15B plus stock"
+    },
+    {
+     "when": "Dec 18",
+     "what": "Deal closes: 176,000 net acres"
+    },
+    {
+     "when": "2027",
+     "what": "Full field Barnett development starts"
+    }
+   ],
+   "caption": "Diamondback Energy closed its $2.15 billion cash and stock buyout of Double Eagle's Midland Basin assets on Friday, the company said. Shareholders take on about 15.56 million new shares.\n\nThe acreage, about 176,000 net acres, is expected to make 92,000 boe/d in 2027. The bigger prize sits underneath: four Barnett test wells peaked near 7,500 b/d of oil.\n\nWhat to watch: full field Barnett development, planned from 2027.\n\nDetails and sources: uticamidstream.com\n\n#Permian #Shale #OilAndGas #Diamondback #Barnett"
+  },
+  "evening": {
+   "kicker": "Evening: the world",
+   "format": "versus",
+   "headline": "Brent tops $90 on a 6% weekly gain",
+   "points": [
+    "Up $5.24 on the week",
+    "Eight tankers hit in one day",
+    "Freight stays high, Goldman says"
+   ],
+   "watch": "Thin holiday trade and the WTI roll.",
+   "stat": {
+    "value": "$90.01",
+    "label": "Brent's Friday settlement, up 6.18% on the week."
+   },
+   "versus": {
+    "title": "Friday settlements, $/bbl",
+    "a": {
+     "label": "WTI, January",
+     "value": "$81.25",
+     "n": 81.25
+    },
+    "b": {
+     "label": "Brent, February",
+     "value": "$90.01",
+     "n": 90.01
+    },
+    "note": "The $8.76 gap is up from $7.57 a week ago. Goldman Sachs expects it to average $7 in 2027."
+   },
+   "caption": "Brent settled at $90.01 on Friday, up 6.2% for the week, after Iran hit at least eight tankers in a single day. Settlement data is from Reuters.\n\nWTI closed at $81.25, leaving an $8.76 gap that favors US crude exports. Goldman Sachs expects freight to stay high until the conflict ends.\n\nPrices and the full read: uticamidstream.com\n\n#OilPrices #Brent #WTI #Shipping #Hormuz"
+  }
+ }
+}

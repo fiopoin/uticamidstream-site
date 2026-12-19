@@ -3,13 +3,13 @@
 > A free daily read on oil and gas from wellhead to market: prices, stocks, pipelines, policy, projects and people, with every fact sourced and dated. Each edition has a price board (crude, gas, products and calculated spreads), market and stock notes, a lead story traced through upstream, midstream, downstream and the market, briefs by segment, a regulatory docket, basin watch, a weekly leader profile and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [FERC approves Energy Transfer's Green Chile pipeline to fuel the $165 billion Project Jupiter campus](https://uticamidstream.com/): December 18, 2026. Doña Ana County, New Mexico is getting a 400,000 Dth/d gas line built for one customer: Oracle's Project Jupiter AI campus. FERC approved Energy Transfer's Green Chile lateral on Thursday.
-- [Midstream: South Bow buys PetroChina's half of the Grand Rapids oil sands pipeline for $920 million](https://uticamidstream.com/news/2026-12-18/south-bow-buys-petrochina-s-half-of-the-grand-rapids-oil-sands-pipeline.html)
-- [Cross-industry: Brent settles up 4% at $89.66 after reports Iran hit at least eight tankers in a day](https://uticamidstream.com/news/2026-12-18/brent-settles-up-4-percent-at-89-66-after-reports-iran-hit-at-least.html)
-- [Gas and LNG: US gas storage falls 55 Bcf, about half the usual December draw](https://uticamidstream.com/news/2026-12-18/us-gas-storage-falls-55-bcf-about-half-the-usual-december-draw.html)
-- [Upstream: Five oil majors head for $178.5 billion of 2026 profit, up 109%](https://uticamidstream.com/news/2026-12-18/five-oil-majors-head-for-178-5-billion-of-2026-profit-up-109-percent.html)
-- [Regulation: Canada's Building Canada Strong Act becomes law with a one year review clock](https://uticamidstream.com/news/2026-12-18/canada-s-building-canada-strong-act-becomes-law-with-a-one-year-review.html)
-- [Upstream: Kelt raises 2027 spending 19% to C$470 million and guides output up 31%](https://uticamidstream.com/news/2026-12-18/kelt-raises-2027-spending-19-percent-to-c470-million-and-guides-output.html)
+- [Charif Souki and Energy Transfer revive Lake Charles LNG with a 600 mile pipeline from the Permian](https://uticamidstream.com/): December 19, 2026. Energy Transfer is back on Lake Charles LNG a year after shelving it. It would build a 600 mile pipeline from Waha so Permian gas can feed a 16.5 Mt/y plant led by Cheniere founder Charif Souki's Phoenix Energy, Hart Energy and NGI reported.
+- [Upstream: Diamondback closes its $2.15 billion cash and stock buyout of Double Eagle's Midland Basin assets](https://uticamidstream.com/news/2026-12-19/diamondback-closes-its-2-15-billion-cash-and-stock-buyout-of-double.html)
+- [Cross-industry: Brent ends the week up 6.2% at $90.01 as tanker attacks lift the risk premium](https://uticamidstream.com/news/2026-12-19/brent-ends-the-week-up-6-2-percent-at-90-01-as-tanker-attacks-lift-the.html)
+- [Midstream: Enterprise surrenders the license for SPOT, its 2 million b/d offshore crude export terminal](https://uticamidstream.com/news/2026-12-19/enterprise-surrenders-the-license-for-spot-its-2-million-b-d-offshore.html)
+- [Upstream: US rig count reaches 612, the most since April 2024](https://uticamidstream.com/news/2026-12-19/us-rig-count-reaches-612-the-most-since-april-2024.html)
+- [Upstream: Organic chloride contamination still keeps 20,000 to 50,000 b/d of North Dakota oil offline](https://uticamidstream.com/news/2026-12-19/organic-chloride-contamination-still-keeps-20-000-to-50-000-b-d-of.html)
+- [Regulation: British Columbia opens the door to gas fired power by cutting its clean electricity rule to 93%](https://uticamidstream.com/news/2026-12-19/british-columbia-opens-the-door-to-gas-fired-power-by-cutting-its-clean.html)
 
 ## About
 - [How we work](https://uticamidstream.com/method.html)
@@ -18,6 +18,7 @@
 - [Sitemap](https://uticamidstream.com/sitemap.xml)
 
 ## Recent editions
+- [December 19, 2026: Charif Souki and Energy Transfer revive Lake Charles LNG with a 600 mile pipeline from the Permian](https://uticamidstream.com/archive/2026-12-19.html)
 - [December 18, 2026: FERC approves Energy Transfer's Green Chile pipeline to fuel the $165 billion Project Jupiter campus](https://uticamidstream.com/archive/2026-12-18.html)
 - [December 17, 2026: Exxon and partners approve Papua LNG, a 6 million tonne a year project costed at $13.85 billion](https://uticamidstream.com/archive/2026-12-17.html)
 - [December 16, 2026: PetroChina signs a 20 year US LNG deal with Venture Global while China's 15% tariff stays in place](https://uticamidstream.com/archive/2026-12-16.html)
@@ -47,4 +48,3 @@
 - [November 22, 2026: Ohio permits 2,150 MW of gas power for data centers as Rockies Express seeks bids for a new lateral](https://uticamidstream.com/archive/2026-11-22.html)
 - [November 21, 2026: Bakken producers truck crude to Dakota Access as Enbridge's North Dakota line stays curtailed](https://uticamidstream.com/archive/2026-11-21.html)
 - [November 20, 2026: FERC approves Cheniere's three train Sabine Pass expansion and two new feed pipelines](https://uticamidstream.com/archive/2026-11-20.html)
-- [November 19, 2026: Bakken crude backs up as Enbridge's North Dakota line stays down over contamination](https://uticamidstream.com/archive/2026-11-19.html)
