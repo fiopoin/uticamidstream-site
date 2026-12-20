@@ -3,13 +3,12 @@
 > A free daily read on oil and gas from wellhead to market: prices, stocks, pipelines, policy, projects and people, with every fact sourced and dated. Each edition has a price board (crude, gas, products and calculated spreads), market and stock notes, a lead story traced through upstream, midstream, downstream and the market, briefs by segment, a regulatory docket, basin watch, a weekly leader profile and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [Charif Souki and Energy Transfer revive Lake Charles LNG with a 600 mile pipeline from the Permian](https://uticamidstream.com/): December 19, 2026. Energy Transfer is back on Lake Charles LNG a year after shelving it. It would build a 600 mile pipeline from Waha so Permian gas can feed a 16.5 Mt/y plant led by Cheniere founder Charif Souki's Phoenix Energy, Hart Energy and NGI reported.
-- [Upstream: Diamondback closes its $2.15 billion cash and stock buyout of Double Eagle's Midland Basin assets](https://uticamidstream.com/news/2026-12-19/diamondback-closes-its-2-15-billion-cash-and-stock-buyout-of-double.html)
-- [Cross-industry: Brent ends the week up 6.2% at $90.01 as tanker attacks lift the risk premium](https://uticamidstream.com/news/2026-12-19/brent-ends-the-week-up-6-2-percent-at-90-01-as-tanker-attacks-lift-the.html)
-- [Midstream: Enterprise surrenders the license for SPOT, its 2 million b/d offshore crude export terminal](https://uticamidstream.com/news/2026-12-19/enterprise-surrenders-the-license-for-spot-its-2-million-b-d-offshore.html)
-- [Upstream: US rig count reaches 612, the most since April 2024](https://uticamidstream.com/news/2026-12-19/us-rig-count-reaches-612-the-most-since-april-2024.html)
-- [Upstream: Organic chloride contamination still keeps 20,000 to 50,000 b/d of North Dakota oil offline](https://uticamidstream.com/news/2026-12-19/organic-chloride-contamination-still-keeps-20-000-to-50-000-b-d-of.html)
-- [Regulation: British Columbia opens the door to gas fired power by cutting its clean electricity rule to 93%](https://uticamidstream.com/news/2026-12-19/british-columbia-opens-the-door-to-gas-fired-power-by-cutting-its-clean.html)
+- [Energy Transfer, Enbridge and Kinder Morgan seek long term contracts on existing oil pipeline space](https://uticamidstream.com/): December 20, 2026. Month to month space on older US oil pipelines could become multiyear contracts if six operators get their way. Energy Transfer, Enbridge and Kinder Morgan are among those who asked lawmakers on Dec 16 to push FERC for a rule, Bloomberg reported.
+- [Gas and LNG: TotalEnergies takes 25% of NextDecade's next Rio Grande LNG trains and buys $121 million of stock](https://uticamidstream.com/news/2026-12-20/totalenergies-takes-25-percent-of-nextdecade-s-next-rio-grande-lng.html)
+- [Cross-industry: Iran says four more tankers burned near Hormuz and puts ship to ship oil transfers under watch](https://uticamidstream.com/news/2026-12-20/iran-says-four-more-tankers-burned-near-hormuz-and-puts-ship-to-ship.html)
+- [Midstream: Mercuria backed Black Bayou reaches FID on a 44.4 Bcf Louisiana gas storage hub after closing $1.4 billion](https://uticamidstream.com/news/2026-12-20/mercuria-backed-black-bayou-reaches-fid-on-a-44-4-bcf-louisiana-gas.html)
+- [Gas and LNG: US LNG approvals fell by more than half in 2026, to about 4 Bcf/d from 9 Bcf/d](https://uticamidstream.com/news/2026-12-20/us-lng-approvals-fell-by-more-than-half-in-2026-to-about-4-bcf-d-from-9.html)
+- [Downstream: Russian refineries run at about half capacity as drone strikes keep 10 of 35 major plants down](https://uticamidstream.com/news/2026-12-20/russian-refineries-run-at-about-half-capacity-as-drone-strikes-keep-10.html)
 
 ## About
 - [How we work](https://uticamidstream.com/method.html)
@@ -18,6 +17,7 @@
 - [Sitemap](https://uticamidstream.com/sitemap.xml)
 
 ## Recent editions
+- [December 20, 2026: Energy Transfer, Enbridge and Kinder Morgan seek long term contracts on existing oil pipeline space](https://uticamidstream.com/archive/2026-12-20.html)
 - [December 19, 2026: Charif Souki and Energy Transfer revive Lake Charles LNG with a 600 mile pipeline from the Permian](https://uticamidstream.com/archive/2026-12-19.html)
 - [December 18, 2026: FERC approves Energy Transfer's Green Chile pipeline to fuel the $165 billion Project Jupiter campus](https://uticamidstream.com/archive/2026-12-18.html)
 - [December 17, 2026: Exxon and partners approve Papua LNG, a 6 million tonne a year project costed at $13.85 billion](https://uticamidstream.com/archive/2026-12-17.html)
@@ -47,4 +47,3 @@
 - [November 23, 2026: A tanker incident at the US blockade line tests oil's calm as Iran stages tankers at Kharg](https://uticamidstream.com/archive/2026-11-23.html)
 - [November 22, 2026: Ohio permits 2,150 MW of gas power for data centers as Rockies Express seeks bids for a new lateral](https://uticamidstream.com/archive/2026-11-22.html)
 - [November 21, 2026: Bakken producers truck crude to Dakota Access as Enbridge's North Dakota line stays curtailed](https://uticamidstream.com/archive/2026-11-21.html)
-- [November 20, 2026: FERC approves Cheniere's three train Sabine Pass expansion and two new feed pipelines](https://uticamidstream.com/archive/2026-11-20.html)
