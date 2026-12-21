@@ -1,563 +1,563 @@
 {
- "updated": "2026-12-21",
- "updated_by": "Daily trend and keyword tracker",
- "about": "Shared keyword and tagging bank for every brand's social posts. Raj, Dec 10, 2026: focus on tagging and keywords so posts are searchable and show up in their categories; keep tracking trends and keywords and use them in tags, hashtags and the content itself. Posting tasks read this file before writing captions. The daily trend tracker task rewrites the trending sections; the core sections change only when the weekly benchmark finds something better.",
- "rules": [
-  "SEARCH LINE: the first sentence carries the plain words a reader would type into search: the company name, the place, the topic (for example 'produced water', 'desalination', 'Permian', 'Fed rate hike', 'kids science activity'). Never stuff keywords; it must read like a person wrote it.",
-  "KEYWORD IN BODY: work one or two phrases from this brand's search_phrases or trending list into the body naturally, only when they are true to the story.",
-  "HASHTAGS: one or two from the brand's core list, one or two that name the exact topic, and one from trending when it fits. Instagram 5 to 10, LinkedIn 3 to 5, Facebook 3 to 5, X 1 or 2. Put specific tags before broad ones. Never use a hashtag that does not match the post.",
-  "TAGS: LinkedIn: tag every company, agency or institution the post names (confirmed official page only). Also tag named people when their LinkedIn person URN is already known from an earlier post or the brand's people list; people tags drew 6 times the normal reach on Water Capital Wire on Dec 10, 2026. Instagram: add the official handle of a named organization only when verified on its own website. Never tag outlets cited only as sources.",
-  "ALT TEXT: every image gets alt text that names the topic, the place and the number, since platforms index it.",
-  "PACING: never post more than one item per account inside 4 hours, and never more than 3 per account per day counting scheduled posts. A missed news post is not caught up after its day (news goes stale); report it instead. A missed evergreen post (Evan & Aama jokes, Time Fixers, parent posts, weekly features) is caught up one at a time, 4 to 8 hours after that account's last post, at most one catch up per day, never in a burst."
- ],
- "brands": {
-  "fiopoin": {
-   "name": "FIOPO Intelligence",
-   "core_hashtags": [
-    "#Markets",
-    "#Economy",
-    "#Investing",
-    "#StockMarket",
-    "#Business",
-    "#FinancialNews",
-    "#GlobalMarkets"
-   ],
-   "topic_hashtags": [
-    "#FederalReserve",
-    "#InterestRates",
-    "#Inflation",
-    "#Earnings",
-    "#MergersAndAcquisitions",
-    "#PrivateEquity",
-    "#OilPrices",
-    "#AI",
-    "#Semiconductors",
-    "#Tariffs",
-    "#Bonds",
-    "#Crypto"
-   ],
-   "search_phrases": [
-    "stock market today",
-    "Fed rate decision",
-    "earnings report",
-    "biggest deals this week",
-    "oil price today",
-    "inflation report",
-    "what moved markets",
-    "stock market this week",
-    "ECB rate hike",
-    "Bank of Japan rate hike",
-    "Bank of England rate decision"
-   ],
-   "trending": [
-    {
-     "term": "Anthropic Nasdaq 100",
-     "hashtag": "#Anthropic",
-     "why": "Joins the Nasdaq 100 on Monday Dec 21 after closing above $2 trillion in market value; 'anthropic stock forecast 2027' is rising in US search",
-     "source": "https://thecompanychronicle.com/story/anthropic-record-12-8-percent-2-07-trillion-nasdaq-100-monday-december-18-2026",
-     "date": "2026-12-21"
+  "updated": "2026-12-21",
+  "updated_by": "Daily trend and keyword tracker",
+  "about": "Shared keyword and tagging bank for every brand's social posts. Raj, Dec 10, 2026: focus on tagging and keywords so posts are searchable and show up in their categories; keep tracking trends and keywords and use them in tags, hashtags and the content itself. Posting tasks read this file before writing captions. The daily trend tracker task rewrites the trending sections; the core sections change only when the weekly benchmark finds something better.",
+  "rules": [
+    "SEARCH LINE: the first sentence carries the plain words a reader would type into search: the company name, the place, the topic (for example 'produced water', 'desalination', 'Permian', 'Fed rate hike', 'kids science activity'). Never stuff keywords; it must read like a person wrote it.",
+    "KEYWORD IN BODY: work one or two phrases from this brand's search_phrases or trending list into the body naturally, only when they are true to the story.",
+    "HASHTAGS: one or two from the brand's core list, one or two that name the exact topic, and one from trending when it fits. Instagram 5 to 10, LinkedIn 3 to 5, Facebook 3 to 5, X 1 or 2. Put specific tags before broad ones. Never use a hashtag that does not match the post.",
+    "TAGS: LinkedIn: tag every company, agency or institution the post names (confirmed official page only). Also tag named people when their LinkedIn person URN is already known from an earlier post or the brand's people list; people tags drew 6 times the normal reach on Water Capital Wire on Dec 10, 2026. Instagram: add the official handle of a named organization only when verified on its own website. Never tag outlets cited only as sources.",
+    "ALT TEXT: every image gets alt text that names the topic, the place and the number, since platforms index it.",
+    "PACING: never post more than one item per account inside 4 hours, and never more than 3 per account per day counting scheduled posts. A missed news post is not caught up after its day (news goes stale); report it instead. A missed evergreen post (Evan & Aama jokes, Time Fixers, parent posts, weekly features) is caught up one at a time, 4 to 8 hours after that account's last post, at most one catch up per day, never in a burst."
+  ],
+  "brands": {
+    "fiopoin": {
+      "name": "FIOPO Intelligence",
+      "core_hashtags": [
+        "#Markets",
+        "#Economy",
+        "#Investing",
+        "#StockMarket",
+        "#Business",
+        "#FinancialNews",
+        "#GlobalMarkets"
+      ],
+      "topic_hashtags": [
+        "#FederalReserve",
+        "#InterestRates",
+        "#Inflation",
+        "#Earnings",
+        "#MergersAndAcquisitions",
+        "#PrivateEquity",
+        "#OilPrices",
+        "#AI",
+        "#Semiconductors",
+        "#Tariffs",
+        "#Bonds",
+        "#Crypto"
+      ],
+      "search_phrases": [
+        "stock market today",
+        "Fed rate decision",
+        "earnings report",
+        "biggest deals this week",
+        "oil price today",
+        "inflation report",
+        "what moved markets",
+        "stock market this week",
+        "ECB rate hike",
+        "Bank of Japan rate hike",
+        "Bank of England rate decision"
+      ],
+      "trending": [
+        {
+          "term": "Anthropic Nasdaq 100",
+          "hashtag": "#Anthropic",
+          "why": "Joins the Nasdaq 100 on Monday Dec 21 after closing above $2 trillion in market value; 'anthropic stock forecast 2027' is rising in US search",
+          "source": "https://thecompanychronicle.com/story/anthropic-record-12-8-percent-2-07-trillion-nasdaq-100-monday-december-18-2026",
+          "date": "2026-12-21"
+        },
+        {
+          "term": "PCE inflation",
+          "hashtag": "#PCE",
+          "why": "November PCE and the final Q3 GDP estimate land Wednesday Dec 23 in a holiday shortened week",
+          "source": "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week",
+          "date": "2026-12-21"
+        },
+        {
+          "term": "Santa Claus rally",
+          "hashtag": "#SantaClausRally",
+          "why": "The seasonal window runs Dec 24 to Jan 5, with the S&P 500 on pace for a fourth straight monthly decline",
+          "source": "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week",
+          "date": "2026-12-21"
+        },
+        {
+          "term": "Fed rate hike",
+          "hashtag": "#FederalReserve",
+          "why": "Fed raised rates Dec 9; markets price about two more hikes in 2027",
+          "source": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+          "date": "2026-12-21"
+        },
+        {
+          "term": "SFR acquisition",
+          "hashtag": "#MergersAndAcquisitions",
+          "why": "Bouygues Telecom, Free and Orange signed a binding EUR 20.35 billion deal to split SFR on Dec 19",
+          "source": "https://www.globenewswire.com/news-release/2026/12/19/3424769/0/en/acquisition-of-sfr-bouygues-telecom-free-iliad-group-and-orange-sign-a-binding-agreement-with-altice-france-and-a-collective-agreement-with-trade-unions.html",
+          "date": "2026-12-21"
+        },
+        {
+          "term": "Nvidia stock",
+          "hashtag": "#Nvidia",
+          "why": "'nvidia stock' queries rising in US Google Trends over the last 24 hours",
+          "source": "https://trends.firecrawl.dev/explore?q=nvidia+stock+unusual+market+trend&geo=US&date=now+1-d",
+          "date": "2026-12-21"
+        },
+        {
+          "term": "oil price today",
+          "hashtag": "#OilPrices",
+          "why": "Brent settled at $90.01 on Friday and futures reopen into a short Christmas week",
+          "source": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/",
+          "date": "2026-12-21"
+        }
+      ]
     },
-    {
-     "term": "PCE inflation",
-     "hashtag": "#PCE",
-     "why": "November PCE and the final Q3 GDP estimate land Wednesday Dec 23 in a holiday shortened week",
-     "source": "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week",
-     "date": "2026-12-21"
+    "uticamidstream": {
+      "name": "Utica Midstream",
+      "core_hashtags": [
+        "#OilAndGas",
+        "#Midstream",
+        "#Energy",
+        "#NaturalGas",
+        "#CrudeOil"
+      ],
+      "topic_hashtags": [
+        "#Permian",
+        "#LNG",
+        "#Pipelines",
+        "#Upstream",
+        "#Downstream",
+        "#Refining",
+        "#OPEC",
+        "#ProducedWater",
+        "#Offshore",
+        "#Utica",
+        "#Appalachia",
+        "#EnergyMarkets",
+        "#WTI",
+        "#NaturalGas"
+      ],
+      "search_phrases": [
+        "oil and gas news today",
+        "pipeline project",
+        "LNG export",
+        "Permian production",
+        "natural gas prices",
+        "midstream deal",
+        "Utica shale",
+        "WTI crude price",
+        "oil price today"
+      ],
+      "trending": [
+        {
+          "term": "oil price today",
+          "hashtag": "#OilPrices",
+          "why": "Brent $90.01 and WTI $81.25 at Friday's settle; first trade of Christmas week sets the tone",
+          "source": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/",
+          "date": "2026-12-21"
+        },
+        {
+          "term": "oil pipeline contracts FERC",
+          "hashtag": "#FERC",
+          "why": "Energy Transfer, Enbridge, Kinder Morgan and three others asked lawmakers on Dec 16 to push FERC toward multiyear contracts on existing oil lines",
+          "source": "https://rigzone.com/news/wire/oil_pipeline_cos_push_to_overhaul_contracting_rules-18-dec-2026-185351-article",
+          "date": "2026-12-21"
+        },
+        {
+          "term": "Rio Grande LNG Train 6",
+          "hashtag": "#LNG",
+          "why": "TotalEnergies takes 25% of NextDecade's next trains and buys $121 million of stock; Train 6 FID targeted for 2H 2027",
+          "source": "https://www.sec.gov/Archives/edgar/data/0001612720/000161272026000066/a20261217pressrelease.htm",
+          "date": "2026-12-21"
+        },
+        {
+          "term": "Black Bayou gas storage",
+          "hashtag": "#NaturalGas",
+          "why": "Mercuria backed hub reaches FID on 44.4 Bcf in Louisiana after closing $1.4 billion",
+          "source": "https://worldoil.com/news/2026/12/17/mercuria-backed-black-bayou-closes-1-4-billion-to-build-gulf-coast-gas-storage/",
+          "date": "2026-12-21"
+        },
+        {
+          "term": "US LNG FID 2026",
+          "hashtag": "#LNGExports",
+          "why": "US LNG capacity reaching FID fell by more than half in 2026, to about 4 Bcf/d from 9 Bcf/d",
+          "source": "https://www.ogj.com/pipelines-transportation/lng/news/55426288/us-lng-capacity-reaching-fid-fell-by-more-than-half-in-2026",
+          "date": "2026-12-21"
+        },
+        {
+          "term": "Papua LNG",
+          "hashtag": "#PapuaLNG",
+          "why": "ExxonMobil, TotalEnergies and Santos approved the $14 billion, 5.6 Mt/yr project on Dec 17; first gas end 2031",
+          "source": "https://totalenergies.com/newsroom/papua-new-guinea-totalenergies-approves-final-investment-decision-for-papua-lng/?lang=eng",
+          "date": "2026-12-21"
+        },
+        {
+          "term": "Russian oil refining",
+          "hashtag": "#Refining",
+          "why": "Runs are near post Soviet lows with about 10 of 35 major plants offline, tightening diesel export supply",
+          "source": "https://themoscowtimes.com/2026/12/18/russian-oil-refining-remains-at-post-soviet-lows-sources-say-a812566",
+          "date": "2026-12-21"
+        }
+      ]
     },
-    {
-     "term": "Santa Claus rally",
-     "hashtag": "#SantaClausRally",
-     "why": "The seasonal window runs Dec 24 to Jan 5, with the S&P 500 on pace for a fourth straight monthly decline",
-     "source": "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week",
-     "date": "2026-12-21"
+    "carbonenergynexus": {
+      "name": "Carbon Energy Nexus",
+      "core_hashtags": [
+        "#Energy",
+        "#EnergyExpansion",
+        "#CarbonCapture",
+        "#CCUS",
+        "#WaterEnergyNexus"
+      ],
+      "topic_hashtags": [
+        "#Hydrogen",
+        "#Geothermal",
+        "#Nuclear",
+        "#DataCenters",
+        "#CriticalMinerals",
+        "#RareEarths",
+        "#Lithium",
+        "#Copper",
+        "#CarbonMarkets",
+        "#BatteryStorage",
+        "#Grid",
+        "#ProducedWater"
+      ],
+      "search_phrases": [
+        "carbon capture project",
+        "data center power demand",
+        "critical minerals deal",
+        "hydrogen project FID",
+        "geothermal energy",
+        "rare earths supply",
+        "energy and water"
+      ],
+      "trending": [
+        {
+          "term": "data center water use",
+          "hashtag": "#DataCenters",
+          "why": "Four planned Caldwell County, Texas data centers could draw 25 million gallons a day through the power plants that feed them",
+          "source": "https://www.texastribune.org/2026/12/17/texas-data-center-water-use-power-closed-loop-cooling-caldwell/",
+          "date": "2026-12-21"
+        },
+        {
+          "term": "L10 CCS",
+          "hashtag": "#CCS",
+          "why": "Dutch permit lets the Eni, ExxonMobil, Tenaz and EBN project store almost 100 million tonnes of CO2 under the North Sea",
+          "source": "https://carbonherald.com/eni-netherlands-ccus-receives-permanent-co2-storage-permit/",
+          "date": "2026-12-21"
+        },
+        {
+          "term": "Papua LNG FID",
+          "hashtag": "#LNG",
+          "why": "$14 billion project approved Dec 17; TotalEnergies says new tenders cut close to $4 billion from 2024 costs",
+          "source": "https://totalenergies.com/newsroom/papua-new-guinea-totalenergies-approves-final-investment-decision-for-papua-lng/?lang=eng",
+          "date": "2026-12-21"
+        },
+        {
+          "term": "Los Bronces copper mine",
+          "hashtag": "#Copper",
+          "why": "Chile's environmental court ordered a 10 day halt at Anglo American's mine",
+          "source": "https://www.riotimesonline.com/chile-asks-court-to-halt-los-bronces-mine/",
+          "date": "2026-12-21"
+        },
+        {
+          "term": "battery storage contract",
+          "hashtag": "#BatteryStorage",
+          "why": "Jupiter Power's 700 MW Trimount battery in Everett, Massachusetts wins a 20 year, $280 million deal",
+          "source": "https://ess-news.com/2026/12/18/jupiter-power-secures-20-year-deal-for-700-mw-us-battery-project",
+          "date": "2026-12-21"
+        },
+        {
+          "term": "SBTi net zero standard",
+          "hashtag": "#NetZero",
+          "why": "SBTi says its guidance adds no new rules before validations open Feb 1, including on carbon removals",
+          "source": "https://carbonherald.com/sbti-clarifies-carbon-removal-rules-companies-net-zero-requirements/",
+          "date": "2026-12-21"
+        },
+        {
+          "term": "power outage map",
+          "hashtag": "#Grid",
+          "why": "Outage map searches rising in the US, led by Seattle City Light and PUD outage maps during Pacific Northwest weather",
+          "source": "https://trends.firecrawl.dev/explore?q=power+outage+map&geo=US&date=now+1-d",
+          "date": "2026-12-21"
+        }
+      ]
     },
-    {
-     "term": "Fed rate hike",
-     "hashtag": "#FederalReserve",
-     "why": "Fed raised rates Dec 9; markets price about two more hikes in 2027",
-     "source": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-     "date": "2026-12-21"
+    "watercapitalwire": {
+      "name": "Water Capital Wire",
+      "core_hashtags": [
+        "#Water",
+        "#WaterIndustry",
+        "#WaterInvestment",
+        "#WaterSecurity",
+        "#WaterUtilities"
+      ],
+      "topic_hashtags": [
+        "#ProducedWater",
+        "#Desalination",
+        "#WaterReuse",
+        "#PFAS",
+        "#WaterTech",
+        "#Wastewater",
+        "#ColoradoRiver",
+        "#Drought",
+        "#DataCenters",
+        "#Infrastructure",
+        "#PrivateEquity",
+        "#WaterRates",
+        "#Permian"
+      ],
+      "search_phrases": [
+        "produced water",
+        "desalination plant",
+        "water reuse",
+        "PFAS rule",
+        "water utility rates",
+        "water infrastructure funding",
+        "water for data centers",
+        "Colorado River",
+        "water utility cybersecurity",
+        "water rate increase",
+        "data center water use"
+      ],
+      "people_note": "Produced water and Permian stories: tag the founders, executives and engineers the story names when their person URN is known. On Dec 10, 2026 the Aquafortus post with six people tagged drew 290 impressions against 12 to 52 for other posts.",
+      "trending": [
+        {
+          "term": "New York PFAS limit",
+          "hashtag": "#PFAS",
+          "why": "New York proposed 4 parts per trillion limits for PFOA and PFOS on Dec 18, down from 10",
+          "source": "https://www.governor.ny.gov/news/governor-hochul-advances-stronger-drinking-water-protections-statewide",
+          "date": "2026-12-21"
+        },
+        {
+          "term": "Veolia contract France",
+          "hashtag": "#Veolia",
+          "why": "EUR 120 million, eight year contract to rebuild the Lys plant serving about 900,000 people",
+          "source": "https://www.wateronline.com/doc/veolia-and-smael-strengthen-water-security-for-people-in-the-hauts-de-france-region-with-cutting-edge-technologies-0001",
+          "date": "2026-12-21"
+        },
+        {
+          "term": "SK hynix wastewater",
+          "hashtag": "#Semiconductors",
+          "why": "Yongin chip cluster wastewater gets a 23 km pipe past a farm reservoir, not before end 2031",
+          "source": "https://en.sedaily.com/economy/2026/12/18/sk-hynix-to-reroute-chip-plant-wastewater-on-farmers",
+          "date": "2026-12-21"
+        },
+        {
+          "term": "DC Water billing",
+          "hashtag": "#WaterUtilities",
+          "why": "A cyber incident at billing vendor CSG stopped DC Water bills; the utility suspended late fees",
+          "source": "https://wjla.com/news/local/dc-water-says-customer-data-not-compromised-in-csg-cybersecurity-billing-incident",
+          "date": "2026-12-21"
+        },
+        {
+          "term": "South East Water bond",
+          "hashtag": "#UKWater",
+          "why": "South East Water postponed a GBP 250 million bond after investor talks",
+          "source": "https://www.watermagazine.co.uk/2026/12/15/south-east-water-postpones-250m-bond-issue-after-investor-talks/",
+          "date": "2026-12-21"
+        },
+        {
+          "term": "PFAS cleanup Cannon Air Force Base",
+          "hashtag": "#PFAS",
+          "why": "New Mexico and the Air Force signed a deal on Dec 18 to finish mapping the plume",
+          "source": "https://sourcenm.com/2026/12/18/new-mexico-environment-department-announces-pfas-agreement-with-us-air-force",
+          "date": "2026-12-21"
+        },
+        {
+          "term": "data center water use",
+          "hashtag": "#DataCenters",
+          "why": "Texas Tribune: four Caldwell County data centers tied to 25 million gallons a day at the power plants",
+          "source": "https://www.texastribune.org/2026/12/17/texas-data-center-water-use-power-closed-loop-cooling-caldwell/",
+          "date": "2026-12-21"
+        }
+      ]
     },
-    {
-     "term": "SFR acquisition",
-     "hashtag": "#MergersAndAcquisitions",
-     "why": "Bouygues Telecom, Free and Orange signed a binding EUR 20.35 billion deal to split SFR on Dec 19",
-     "source": "https://www.globenewswire.com/news-release/2026/12/19/3424769/0/en/acquisition-of-sfr-bouygues-telecom-free-iliad-group-and-orange-sign-a-binding-agreement-with-altice-france-and-a-collective-agreement-with-trade-unions.html",
-     "date": "2026-12-21"
-    },
-    {
-     "term": "Nvidia stock",
-     "hashtag": "#Nvidia",
-     "why": "'nvidia stock' queries rising in US Google Trends over the last 24 hours",
-     "source": "https://trends.firecrawl.dev/explore?q=nvidia+stock+unusual+market+trend&geo=US&date=now+1-d",
-     "date": "2026-12-21"
-    },
-    {
-     "term": "oil price today",
-     "hashtag": "#OilPrices",
-     "why": "Brent settled at $90.01 on Friday and futures reopen into a short Christmas week",
-     "source": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/",
-     "date": "2026-12-21"
+    "evanaama": {
+      "name": "Evan & Aama",
+      "audience": "Kids 3 to 9 laugh at the jokes; parents, grandparents and teachers are the ones on social media and the ones who search. Jokes stay kid first; the evening parent post speaks to adults.",
+      "core_hashtags": [
+        "#EvanAndAama",
+        "#KidsJokes",
+        "#STEMforKids",
+        "#LearningThroughPlay"
+      ],
+      "topic_hashtags": [
+        "#TimeFixers",
+        "#KidsScience",
+        "#KidsHistory",
+        "#Inventors",
+        "#KidsActivities",
+        "#Homeschool",
+        "#Preschool",
+        "#Kindergarten",
+        "#ParentingTips",
+        "#ScreenTime",
+        "#LifeSkillsForKids",
+        "#KidsWhoBuild",
+        "#FamilyTime",
+        "#Montessori",
+        "#KitchenScience",
+        "#WomenInventors",
+        "#Stargazing",
+        "#Ursids",
+        "#Geminids",
+        "#WinterSolstice",
+        "#WinterBreak",
+        "#SnowDay",
+        "#ColdMoon"
+      ],
+      "search_phrases": [
+        "free educational games for kids",
+        "screen time that teaches",
+        "jokes for kids",
+        "STEM activities for kids",
+        "life skills for kids",
+        "what to do with kids this weekend",
+        "kids science experiment at home",
+        "no ads kids games",
+        "meteor shower for kids",
+        "winter break activities for kids",
+        "Christmas science experiments",
+        "winter solstice for kids",
+        "Ursid meteor shower",
+        "snow day activities for kids",
+        "Cold Moon supermoon"
+      ],
+      "parent_hook": "Free, no ads, no sign up",
+      "trending": [
+        {
+          "term": "winter solstice 2026",
+          "hashtag": "#WinterSolstice",
+          "why": "Shortest day of the year is today, Dec 21; 'solstice 2026' is trending in US search",
+          "source": "https://www.popsci.com/science/skygazing-guide-december-2026/",
+          "date": "2026-12-21"
+        },
+        {
+          "term": "Ursid meteor shower",
+          "hashtag": "#Ursids",
+          "why": "Peaks the night of Dec 21 into Dec 22",
+          "source": "https://www.popsci.com/science/skygazing-guide-december-2026/",
+          "date": "2026-12-21"
+        },
+        {
+          "term": "Cold Moon supermoon",
+          "hashtag": "#ColdMoon",
+          "why": "Full Cold Supermoon on Dec 23 at 8:28 p.m. EST, the closest full moon of 2026",
+          "source": "https://www.popsci.com/science/skygazing-guide-december-2026/",
+          "date": "2026-12-21"
+        },
+        {
+          "term": "NORAD Santa tracker",
+          "hashtag": "#NORADTracksSanta",
+          "why": "NORAD Tracks Santa runs Christmas Eve, Dec 24",
+          "source": "https://www.fox5ny.com/news/norad-santa-tracker-2026-how-track-santa-phone-number-history-behind",
+          "date": "2026-12-21"
+        },
+        {
+          "term": "northern lights forecast",
+          "hashtag": "#NorthernLights",
+          "why": "Rising in US Google Trends in the last 24 hours",
+          "source": "https://trends.firecrawl.dev/explore?q=northern+lights+forecast&geo=US&date=now+1-d",
+          "date": "2026-12-21"
+        },
+        {
+          "term": "Christmas lights",
+          "hashtag": "#ChristmasLights",
+          "why": "Searches rising in the US this week before Christmas",
+          "source": "https://trends.firecrawl.dev/explore?q=christmas+lights&geo=US&date=now+1-d",
+          "date": "2026-12-21"
+        },
+        {
+          "term": "winter break activities for kids",
+          "hashtag": "#WinterBreak",
+          "why": "Solstice, Ursids and the supermoon all fall in Christmas week, easy at home sky activities",
+          "source": "https://www.popsci.com/science/skygazing-guide-december-2026/",
+          "date": "2026-12-21"
+        }
+      ]
     }
-   ]
   },
-  "uticamidstream": {
-   "name": "Utica Midstream",
-   "core_hashtags": [
-    "#OilAndGas",
-    "#Midstream",
-    "#Energy",
-    "#NaturalGas",
-    "#CrudeOil"
-   ],
-   "topic_hashtags": [
-    "#Permian",
-    "#LNG",
-    "#Pipelines",
-    "#Upstream",
-    "#Downstream",
-    "#Refining",
-    "#OPEC",
-    "#ProducedWater",
-    "#Offshore",
-    "#Utica",
-    "#Appalachia",
-    "#EnergyMarkets",
-    "#WTI",
-    "#NaturalGas"
-   ],
-   "search_phrases": [
-    "oil and gas news today",
-    "pipeline project",
-    "LNG export",
-    "Permian production",
-    "natural gas prices",
-    "midstream deal",
-    "Utica shale",
-    "WTI crude price",
-    "oil price today"
-   ],
-   "trending": [
+  "history": [
     {
-     "term": "oil price today",
-     "hashtag": "#OilPrices",
-     "why": "Brent $90.01 and WTI $81.25 at Friday's settle; first trade of Christmas week sets the tone",
-     "source": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/",
-     "date": "2026-12-21"
+      "date": "2026-12-13",
+      "brand": "fiopoin",
+      "top_terms": [
+        "Fed rate hike",
+        "oil price today",
+        "stock market this week"
+      ]
     },
     {
-     "term": "oil pipeline contracts FERC",
-     "hashtag": "#FERC",
-     "why": "Energy Transfer, Enbridge, Kinder Morgan and three others asked lawmakers on Dec 16 to push FERC toward multiyear contracts on existing oil lines",
-     "source": "https://rigzone.com/news/wire/oil_pipeline_cos_push_to_overhaul_contracting_rules-18-dec-2026-185351-article",
-     "date": "2026-12-21"
+      "date": "2026-12-13",
+      "brand": "uticamidstream",
+      "top_terms": [
+        "oil price today",
+        "natural gas prices",
+        "ERCOT data center demand"
+      ]
     },
     {
-     "term": "Rio Grande LNG Train 6",
-     "hashtag": "#LNG",
-     "why": "TotalEnergies takes 25% of NextDecade's next trains and buys $121 million of stock; Train 6 FID targeted for 2H 2027",
-     "source": "https://www.sec.gov/Archives/edgar/data/0001612720/000161272026000066/a20261217pressrelease.htm",
-     "date": "2026-12-21"
+      "date": "2026-12-13",
+      "brand": "carbonenergynexus",
+      "top_terms": [
+        "Broadwing carbon capture",
+        "data center power",
+        "nuclear new build"
+      ]
     },
     {
-     "term": "Black Bayou gas storage",
-     "hashtag": "#NaturalGas",
-     "why": "Mercuria backed hub reaches FID on 44.4 Bcf in Louisiana after closing $1.4 billion",
-     "source": "https://worldoil.com/news/2026/12/17/mercuria-backed-black-bayou-closes-1-4-billion-to-build-gulf-coast-gas-storage/",
-     "date": "2026-12-21"
+      "date": "2026-12-13",
+      "brand": "watercapitalwire",
+      "top_terms": [
+        "water utility cybersecurity",
+        "water rate increase",
+        "PFAS"
+      ]
     },
     {
-     "term": "US LNG FID 2026",
-     "hashtag": "#LNGExports",
-     "why": "US LNG capacity reaching FID fell by more than half in 2026, to about 4 Bcf/d from 9 Bcf/d",
-     "source": "https://www.ogj.com/pipelines-transportation/lng/news/55426288/us-lng-capacity-reaching-fid-fell-by-more-than-half-in-2026",
-     "date": "2026-12-21"
+      "date": "2026-12-13",
+      "brand": "evanaama",
+      "top_terms": [
+        "Geminid meteor shower",
+        "meteor shower for kids",
+        "winter break activities for kids"
+      ]
     },
     {
-     "term": "Papua LNG",
-     "hashtag": "#PapuaLNG",
-     "why": "ExxonMobil, TotalEnergies and Santos approved the $14 billion, 5.6 Mt/yr project on Dec 17; first gas end 2031",
-     "source": "https://totalenergies.com/newsroom/papua-new-guinea-totalenergies-approves-final-investment-decision-for-papua-lng/?lang=eng",
-     "date": "2026-12-21"
+      "date": "2026-12-20",
+      "brand": "fiopoin",
+      "top_terms": [
+        "oil price today",
+        "stock market today",
+        "bank of japan rate hike"
+      ]
     },
     {
-     "term": "Russian oil refining",
-     "hashtag": "#Refining",
-     "why": "Runs are near post Soviet lows with about 10 of 35 major plants offline, tightening diesel export supply",
-     "source": "https://themoscowtimes.com/2026/12/18/russian-oil-refining-remains-at-post-soviet-lows-sources-say-a812566",
-     "date": "2026-12-21"
+      "date": "2026-12-20",
+      "brand": "uticamidstream",
+      "top_terms": [
+        "oil price today",
+        "papua lng fid",
+        "eia crude inventories"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "brand": "carbonenergynexus",
+      "top_terms": [
+        "rare earths supply",
+        "brazil rare earths",
+        "humber co2 pipeline"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "brand": "watercapitalwire",
+      "top_terms": [
+        "data center water use",
+        "new york pfas bill",
+        "american water essential utilities merger"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "brand": "evanaama",
+      "top_terms": [
+        "winter solstice for kids",
+        "ursid meteor shower",
+        "winter break activities for kids"
+      ]
     }
-   ]
-  },
-  "carbonenergynexus": {
-   "name": "Carbon Energy Nexus",
-   "core_hashtags": [
-    "#Energy",
-    "#EnergyExpansion",
-    "#CarbonCapture",
-    "#CCUS",
-    "#WaterEnergyNexus"
-   ],
-   "topic_hashtags": [
-    "#Hydrogen",
-    "#Geothermal",
-    "#Nuclear",
-    "#DataCenters",
-    "#CriticalMinerals",
-    "#RareEarths",
-    "#Lithium",
-    "#Copper",
-    "#CarbonMarkets",
-    "#BatteryStorage",
-    "#Grid",
-    "#ProducedWater"
-   ],
-   "search_phrases": [
-    "carbon capture project",
-    "data center power demand",
-    "critical minerals deal",
-    "hydrogen project FID",
-    "geothermal energy",
-    "rare earths supply",
-    "energy and water"
-   ],
-   "trending": [
-    {
-     "term": "data center water use",
-     "hashtag": "#DataCenters",
-     "why": "Four planned Caldwell County, Texas data centers could draw 25 million gallons a day through the power plants that feed them",
-     "source": "https://www.texastribune.org/2026/12/17/texas-data-center-water-use-power-closed-loop-cooling-caldwell/",
-     "date": "2026-12-21"
-    },
-    {
-     "term": "L10 CCS",
-     "hashtag": "#CCS",
-     "why": "Dutch permit lets the Eni, ExxonMobil, Tenaz and EBN project store almost 100 million tonnes of CO2 under the North Sea",
-     "source": "https://carbonherald.com/eni-netherlands-ccus-receives-permanent-co2-storage-permit/",
-     "date": "2026-12-21"
-    },
-    {
-     "term": "Papua LNG FID",
-     "hashtag": "#LNG",
-     "why": "$14 billion project approved Dec 17; TotalEnergies says new tenders cut close to $4 billion from 2024 costs",
-     "source": "https://totalenergies.com/newsroom/papua-new-guinea-totalenergies-approves-final-investment-decision-for-papua-lng/?lang=eng",
-     "date": "2026-12-21"
-    },
-    {
-     "term": "Los Bronces copper mine",
-     "hashtag": "#Copper",
-     "why": "Chile's environmental court ordered a 10 day halt at Anglo American's mine",
-     "source": "https://www.riotimesonline.com/chile-asks-court-to-halt-los-bronces-mine/",
-     "date": "2026-12-21"
-    },
-    {
-     "term": "battery storage contract",
-     "hashtag": "#BatteryStorage",
-     "why": "Jupiter Power's 700 MW Trimount battery in Everett, Massachusetts wins a 20 year, $280 million deal",
-     "source": "https://ess-news.com/2026/12/18/jupiter-power-secures-20-year-deal-for-700-mw-us-battery-project",
-     "date": "2026-12-21"
-    },
-    {
-     "term": "SBTi net zero standard",
-     "hashtag": "#NetZero",
-     "why": "SBTi says its guidance adds no new rules before validations open Feb 1, including on carbon removals",
-     "source": "https://carbonherald.com/sbti-clarifies-carbon-removal-rules-companies-net-zero-requirements/",
-     "date": "2026-12-21"
-    },
-    {
-     "term": "power outage map",
-     "hashtag": "#Grid",
-     "why": "Outage map searches rising in the US, led by Seattle City Light and PUD outage maps during Pacific Northwest weather",
-     "source": "https://trends.firecrawl.dev/explore?q=power+outage+map&geo=US&date=now+1-d",
-     "date": "2026-12-21"
-    }
-   ]
-  },
-  "watercapitalwire": {
-   "name": "Water Capital Wire",
-   "core_hashtags": [
-    "#Water",
-    "#WaterIndustry",
-    "#WaterInvestment",
-    "#WaterSecurity",
-    "#WaterUtilities"
-   ],
-   "topic_hashtags": [
-    "#ProducedWater",
-    "#Desalination",
-    "#WaterReuse",
-    "#PFAS",
-    "#WaterTech",
-    "#Wastewater",
-    "#ColoradoRiver",
-    "#Drought",
-    "#DataCenters",
-    "#Infrastructure",
-    "#PrivateEquity",
-    "#WaterRates",
-    "#Permian"
-   ],
-   "search_phrases": [
-    "produced water",
-    "desalination plant",
-    "water reuse",
-    "PFAS rule",
-    "water utility rates",
-    "water infrastructure funding",
-    "water for data centers",
-    "Colorado River",
-    "water utility cybersecurity",
-    "water rate increase",
-    "data center water use"
-   ],
-   "people_note": "Produced water and Permian stories: tag the founders, executives and engineers the story names when their person URN is known. On Dec 10, 2026 the Aquafortus post with six people tagged drew 290 impressions against 12 to 52 for other posts.",
-   "trending": [
-    {
-     "term": "New York PFAS limit",
-     "hashtag": "#PFAS",
-     "why": "New York proposed 4 parts per trillion limits for PFOA and PFOS on Dec 18, down from 10",
-     "source": "https://www.governor.ny.gov/news/governor-hochul-advances-stronger-drinking-water-protections-statewide",
-     "date": "2026-12-21"
-    },
-    {
-     "term": "Veolia contract France",
-     "hashtag": "#Veolia",
-     "why": "EUR 120 million, eight year contract to rebuild the Lys plant serving about 900,000 people",
-     "source": "https://www.wateronline.com/doc/veolia-and-smael-strengthen-water-security-for-people-in-the-hauts-de-france-region-with-cutting-edge-technologies-0001",
-     "date": "2026-12-21"
-    },
-    {
-     "term": "SK hynix wastewater",
-     "hashtag": "#Semiconductors",
-     "why": "Yongin chip cluster wastewater gets a 23 km pipe past a farm reservoir, not before end 2031",
-     "source": "https://en.sedaily.com/economy/2026/12/18/sk-hynix-to-reroute-chip-plant-wastewater-on-farmers",
-     "date": "2026-12-21"
-    },
-    {
-     "term": "DC Water billing",
-     "hashtag": "#WaterUtilities",
-     "why": "A cyber incident at billing vendor CSG stopped DC Water bills; the utility suspended late fees",
-     "source": "https://wjla.com/news/local/dc-water-says-customer-data-not-compromised-in-csg-cybersecurity-billing-incident",
-     "date": "2026-12-21"
-    },
-    {
-     "term": "South East Water bond",
-     "hashtag": "#UKWater",
-     "why": "South East Water postponed a GBP 250 million bond after investor talks",
-     "source": "https://www.watermagazine.co.uk/2026/12/15/south-east-water-postpones-250m-bond-issue-after-investor-talks/",
-     "date": "2026-12-21"
-    },
-    {
-     "term": "PFAS cleanup Cannon Air Force Base",
-     "hashtag": "#PFAS",
-     "why": "New Mexico and the Air Force signed a deal on Dec 18 to finish mapping the plume",
-     "source": "https://sourcenm.com/2026/12/18/new-mexico-environment-department-announces-pfas-agreement-with-us-air-force",
-     "date": "2026-12-21"
-    },
-    {
-     "term": "data center water use",
-     "hashtag": "#DataCenters",
-     "why": "Texas Tribune: four Caldwell County data centers tied to 25 million gallons a day at the power plants",
-     "source": "https://www.texastribune.org/2026/12/17/texas-data-center-water-use-power-closed-loop-cooling-caldwell/",
-     "date": "2026-12-21"
-    }
-   ]
-  },
-  "evanaama": {
-   "name": "Evan & Aama",
-   "audience": "Kids 3 to 9 laugh at the jokes; parents, grandparents and teachers are the ones on social media and the ones who search. Jokes stay kid first; the evening parent post speaks to adults.",
-   "core_hashtags": [
-    "#EvanAndAama",
-    "#KidsJokes",
-    "#STEMforKids",
-    "#LearningThroughPlay"
-   ],
-   "topic_hashtags": [
-    "#TimeFixers",
-    "#KidsScience",
-    "#KidsHistory",
-    "#Inventors",
-    "#KidsActivities",
-    "#Homeschool",
-    "#Preschool",
-    "#Kindergarten",
-    "#ParentingTips",
-    "#ScreenTime",
-    "#LifeSkillsForKids",
-    "#KidsWhoBuild",
-    "#FamilyTime",
-    "#Montessori",
-    "#KitchenScience",
-    "#WomenInventors",
-    "#Stargazing",
-    "#Ursids",
-    "#Geminids",
-    "#WinterSolstice",
-    "#WinterBreak",
-    "#SnowDay",
-    "#ColdMoon"
-   ],
-   "search_phrases": [
-    "free educational games for kids",
-    "screen time that teaches",
-    "jokes for kids",
-    "STEM activities for kids",
-    "life skills for kids",
-    "what to do with kids this weekend",
-    "kids science experiment at home",
-    "no ads kids games",
-    "meteor shower for kids",
-    "winter break activities for kids",
-    "Christmas science experiments",
-    "winter solstice for kids",
-    "Ursid meteor shower",
-    "snow day activities for kids",
-    "Cold Moon supermoon"
-   ],
-   "parent_hook": "Free, no ads, no sign up",
-   "trending": [
-    {
-     "term": "winter solstice 2026",
-     "hashtag": "#WinterSolstice",
-     "why": "Shortest day of the year is today, Dec 21; 'solstice 2026' is trending in US search",
-     "source": "https://www.popsci.com/science/skygazing-guide-december-2026/",
-     "date": "2026-12-21"
-    },
-    {
-     "term": "Ursid meteor shower",
-     "hashtag": "#Ursids",
-     "why": "Peaks the night of Dec 21 into Dec 22",
-     "source": "https://www.popsci.com/science/skygazing-guide-december-2026/",
-     "date": "2026-12-21"
-    },
-    {
-     "term": "Cold Moon supermoon",
-     "hashtag": "#ColdMoon",
-     "why": "Full Cold Supermoon on Dec 23 at 8:28 p.m. EST, the closest full moon of 2026",
-     "source": "https://www.popsci.com/science/skygazing-guide-december-2026/",
-     "date": "2026-12-21"
-    },
-    {
-     "term": "NORAD Santa tracker",
-     "hashtag": "#NORADTracksSanta",
-     "why": "NORAD Tracks Santa runs Christmas Eve, Dec 24",
-     "source": "https://www.fox5ny.com/news/norad-santa-tracker-2026-how-track-santa-phone-number-history-behind",
-     "date": "2026-12-21"
-    },
-    {
-     "term": "northern lights forecast",
-     "hashtag": "#NorthernLights",
-     "why": "Rising in US Google Trends in the last 24 hours",
-     "source": "https://trends.firecrawl.dev/explore?q=northern+lights+forecast&geo=US&date=now+1-d",
-     "date": "2026-12-21"
-    },
-    {
-     "term": "Christmas lights",
-     "hashtag": "#ChristmasLights",
-     "why": "Searches rising in the US this week before Christmas",
-     "source": "https://trends.firecrawl.dev/explore?q=christmas+lights&geo=US&date=now+1-d",
-     "date": "2026-12-21"
-    },
-    {
-     "term": "winter break activities for kids",
-     "hashtag": "#WinterBreak",
-     "why": "Solstice, Ursids and the supermoon all fall in Christmas week, easy at home sky activities",
-     "source": "https://www.popsci.com/science/skygazing-guide-december-2026/",
-     "date": "2026-12-21"
-    }
-   ]
-  }
- },
- "history": [
-  {
-   "date": "2026-12-13",
-   "brand": "fiopoin",
-   "top_terms": [
-    "Fed rate hike",
-    "oil price today",
-    "stock market this week"
-   ]
-  },
-  {
-   "date": "2026-12-13",
-   "brand": "uticamidstream",
-   "top_terms": [
-    "oil price today",
-    "natural gas prices",
-    "ERCOT data center demand"
-   ]
-  },
-  {
-   "date": "2026-12-13",
-   "brand": "carbonenergynexus",
-   "top_terms": [
-    "Broadwing carbon capture",
-    "data center power",
-    "nuclear new build"
-   ]
-  },
-  {
-   "date": "2026-12-13",
-   "brand": "watercapitalwire",
-   "top_terms": [
-    "water utility cybersecurity",
-    "water rate increase",
-    "PFAS"
-   ]
-  },
-  {
-   "date": "2026-12-13",
-   "brand": "evanaama",
-   "top_terms": [
-    "Geminid meteor shower",
-    "meteor shower for kids",
-    "winter break activities for kids"
-   ]
-  },
-  {
-   "date": "2026-12-20",
-   "brand": "fiopoin",
-   "top_terms": [
-    "oil price today",
-    "stock market today",
-    "bank of japan rate hike"
-   ]
-  },
-  {
-   "date": "2026-12-20",
-   "brand": "uticamidstream",
-   "top_terms": [
-    "oil price today",
-    "papua lng fid",
-    "eia crude inventories"
-   ]
-  },
-  {
-   "date": "2026-12-20",
-   "brand": "carbonenergynexus",
-   "top_terms": [
-    "rare earths supply",
-    "brazil rare earths",
-    "humber co2 pipeline"
-   ]
-  },
-  {
-   "date": "2026-12-20",
-   "brand": "watercapitalwire",
-   "top_terms": [
-    "data center water use",
-    "new york pfas bill",
-    "american water essential utilities merger"
-   ]
-  },
-  {
-   "date": "2026-12-20",
-   "brand": "evanaama",
-   "top_terms": [
-    "winter solstice for kids",
-    "ursid meteor shower",
-    "winter break activities for kids"
-   ]
-  }
- ]
+  ]
 }
