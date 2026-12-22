@@ -3,12 +3,11 @@
 > A free daily read on oil and gas from wellhead to market: prices, stocks, pipelines, policy, projects and people, with every fact sourced and dated. Each edition has a price board (crude, gas, products and calculated spreads), market and stock notes, a lead story traced through upstream, midstream, downstream and the market, briefs by segment, a regulatory docket, basin watch, a weekly leader profile and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [China's US ethane imports jump 80% to 9.2 million tons as the Iran war cuts naphtha and LPG supply](https://uticamidstream.com/): December 21, 2026. 9.2 million tons of US ethane went to China in the first 11 months of 2026, almost 80% more than a year earlier. That is Chinese customs data, reported by Bloomberg on Sunday.
-- [Cross-industry: South Korea approves $7.6 billion more for a 6.5 GW gas power plant for AI data centers in South Texas](https://uticamidstream.com/news/2026-12-21/south-korea-approves-7-6-billion-more-for-a-6-5-gw-gas-power-plant-for.html)
-- [Midstream: Drone hits a tanker off Basra and Iraq briefly halts crude loading as Gulf shipping attacks spread](https://uticamidstream.com/news/2026-12-21/drone-hits-a-tanker-off-basra-and-iraq-briefly-halts-crude-loading-as.html)
-- [Regulation: Canada's energy minister calls the Pacific Link oil pipeline a national security project](https://uticamidstream.com/news/2026-12-21/canada-s-energy-minister-calls-the-pacific-link-oil-pipeline-a-national.html)
-- [Upstream: US oil rig count climbs by four to 476 as Brent holds near $90](https://uticamidstream.com/news/2026-12-21/us-oil-rig-count-climbs-by-four-to-476-as-brent-holds-near-90.html)
-- [Downstream: Houthis claim strikes on Saudi refineries in Riyadh and Jazan; Saudi Arabia confirms only a power station hit](https://uticamidstream.com/news/2026-12-21/houthis-claim-strikes-on-saudi-refineries-in-riyadh-and-jazan-saudi.html)
+- [Europe heads for a record 13 million tons of LNG in December as US cargoes pour in and its Russian ban nears](https://uticamidstream.com/): December 22, 2026. Cheniere's Sabine Pass, Venture Global's Plaquemines and Golden Pass pushed US LNG exports to a record 12.06 million tons in November, and 9.33 million went to Europe. That is LSEG data reported by Reuters.
+- [Upstream: US shale dealmaking could top $100 billion in the next 12 to 18 months after about $96 billion in 2026](https://uticamidstream.com/news/2026-12-22/us-shale-dealmaking-could-top-100-billion-in-the-next-12-to-18-months.html)
+- [Midstream: Saudi crude exports jump 16.5% to 6.27 million b/d in October, the highest since February](https://uticamidstream.com/news/2026-12-22/saudi-crude-exports-jump-16-5-percent-to-6-27-million-b-d-in-october.html)
+- [Gas and LNG: Australia expects LNG export earnings to beat gold, rising 37% to nearly A$76 billion](https://uticamidstream.com/news/2026-12-22/australia-expects-lng-export-earnings-to-beat-gold-rising-37-percent-to.html)
+- [Regulation: Interior drops its plan to reopen the Chaco Canyon buffer to oil and gas leasing, Heinrich says](https://uticamidstream.com/news/2026-12-22/interior-drops-its-plan-to-reopen-the-chaco-canyon-buffer-to-oil-and.html)
 
 ## About
 - [How we work](https://uticamidstream.com/method.html)
@@ -17,6 +16,7 @@
 - [Sitemap](https://uticamidstream.com/sitemap.xml)
 
 ## Recent editions
+- [December 22, 2026: Europe heads for a record 13 million tons of LNG in December as US cargoes pour in and its Russian ban nears](https://uticamidstream.com/archive/2026-12-22.html)
 - [December 21, 2026: China's US ethane imports jump 80% to 9.2 million tons as the Iran war cuts naphtha and LPG supply](https://uticamidstream.com/archive/2026-12-21.html)
 - [December 20, 2026: Energy Transfer, Enbridge and Kinder Morgan seek long term contracts on existing oil pipeline space](https://uticamidstream.com/archive/2026-12-20.html)
 - [December 19, 2026: Charif Souki and Energy Transfer revive Lake Charles LNG with a 600 mile pipeline from the Permian](https://uticamidstream.com/archive/2026-12-19.html)
@@ -46,4 +46,3 @@
 - [November 25, 2026: Oil gives back Tuesday's gain as glut fears outweigh new ship attacks near Hormuz](https://uticamidstream.com/archive/2026-11-25.html)
 - [November 24, 2026: Oil falls to a three month low as the Iran war premium fades and stocks of crude build](https://uticamidstream.com/archive/2026-11-24.html)
 - [November 23, 2026: A tanker incident at the US blockade line tests oil's calm as Iran stages tankers at Kharg](https://uticamidstream.com/archive/2026-11-23.html)
-- [November 22, 2026: Ohio permits 2,150 MW of gas power for data centers as Rockies Express seeks bids for a new lateral](https://uticamidstream.com/archive/2026-11-22.html)
