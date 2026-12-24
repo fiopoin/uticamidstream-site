@@ -3,12 +3,12 @@
 > A free daily read on oil and gas from wellhead to market: prices, stocks, pipelines, policy, projects and people, with every fact sourced and dated. Each edition has a price board (crude, gas, products and calculated spreads), market and stock notes, a lead story traced through upstream, midstream, downstream and the market, briefs by segment, a regulatory docket, basin watch, a weekly leader profile and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [Washington puts $26 million of Defense Production Act money into seven refineries to add 40,000 b/d of fuel](https://uticamidstream.com/): December 23, 2026. Can $26 million of federal money buy a small refinery's worth of fuel? The Energy Department says seven upgrades at PBF and Delek plants will add about 40,000 b/d, with the companies putting in $104 million more.
-- [Gas and LNG: Woodside ships the first LNG from its $12.5 billion Scarborough project, on schedule and on budget](https://uticamidstream.com/news/2026-12-23/woodside-ships-the-first-lng-from-its-12-5-billion-scarborough-project.html)
-- [Midstream: Brent gives back Tuesday's 3.6% jump after Trump says no immediate Iran plan; supertanker rates sit near 10 times 2025](https://uticamidstream.com/news/2026-12-23/brent-gives-back-tuesday-s-3-6-percent-jump-after-trump-says-no.html)
-- [Gas and LNG: Nigeria's first floating LNG plant reaches investment decision at $2.5 billion, the African Energy Chamber says](https://uticamidstream.com/news/2026-12-23/nigeria-s-first-floating-lng-plant-reaches-investment-decision-at-2-5.html)
-- [Upstream: SLB starts a three year well program for Shell in Venezuela's North Monagas fields](https://uticamidstream.com/news/2026-12-23/slb-starts-a-three-year-well-program-for-shell-in-venezuela-s-north.html)
-- [Regulation: Canada's draft green taxonomy would label gas fired power 'transition' only with abatement such as carbon capture](https://uticamidstream.com/news/2026-12-23/canada-s-draft-green-taxonomy-would-label-gas-fired-power-transition.html)
+- [US refiners run at 98.2% of capacity, the most since 1998, as diesel stays above $5 into Christmas](https://uticamidstream.com/): December 24, 2026. Diesel drivers paid an average $5.33 a gallon in the first three weeks of December, the most for that stretch since AAA records began in 2000, Reuters reported. Refiners ran at 98.2% of capacity last week, the highest since 1998.
+- [Gas and LNG: Abu Dhabi's XRG buys 10.67% of Woodside's Browse gas project for up to $400 million](https://uticamidstream.com/news/2026-12-24/abu-dhabi-s-xrg-buys-10-67-percent-of-woodside-s-browse-gas-project-for.html)
+- [Gas and LNG: Kpler sees LNG demand rebounding 40 million tons in 2027, but Europe starts the year with thin storage](https://uticamidstream.com/news/2026-12-24/kpler-sees-lng-demand-rebounding-40-million-tons-in-2027-but-europe.html)
+- [Upstream: US rig count climbs to 614, the most since April 2024, on a third straight weekly gain](https://uticamidstream.com/news/2026-12-24/us-rig-count-climbs-to-614-the-most-since-april-2024-on-a-third.html)
+- [Gas and LNG: Venture Global signs a 20 year deal to sell Thailand's PTT 1 million tons of LNG a year from 2030](https://uticamidstream.com/news/2026-12-24/venture-global-signs-a-20-year-deal-to-sell-thailand-s-ptt-1-million.html)
+- [Cross-industry: Uniper completes the sale of its 20% OPAL gas pipeline stake to hydrogen fund Hy24](https://uticamidstream.com/news/2026-12-24/uniper-completes-the-sale-of-its-20-percent-opal-gas-pipeline-stake-to.html)
 
 ## About
 - [How we work](https://uticamidstream.com/method.html)
@@ -17,6 +17,7 @@
 - [Sitemap](https://uticamidstream.com/sitemap.xml)
 
 ## Recent editions
+- [December 24, 2026: US refiners run at 98.2% of capacity, the most since 1998, as diesel stays above $5 into Christmas](https://uticamidstream.com/archive/2026-12-24.html)
 - [December 23, 2026: Washington puts $26 million of Defense Production Act money into seven refineries to add 40,000 b/d of fuel](https://uticamidstream.com/archive/2026-12-23.html)
 - [December 22, 2026: Europe heads for a record 13 million tons of LNG in December as US cargoes pour in and its Russian ban nears](https://uticamidstream.com/archive/2026-12-22.html)
 - [December 21, 2026: China's US ethane imports jump 80% to 9.2 million tons as the Iran war cuts naphtha and LPG supply](https://uticamidstream.com/archive/2026-12-21.html)
@@ -46,4 +47,3 @@
 - [November 27, 2026: Brent settles at $96.57 as Iran reports mine strikes and Ras Tanura loadings reportedly halt](https://uticamidstream.com/archive/2026-11-27.html)
 - [November 26, 2026: Brent jumps 3.5% as the Houthis claim a strike on Saudi Arabia's Ras Tanura refinery](https://uticamidstream.com/archive/2026-11-26.html)
 - [November 25, 2026: Oil gives back Tuesday's gain as glut fears outweigh new ship attacks near Hormuz](https://uticamidstream.com/archive/2026-11-25.html)
-- [November 24, 2026: Oil falls to a three month low as the Iran war premium fades and stocks of crude build](https://uticamidstream.com/archive/2026-11-24.html)
