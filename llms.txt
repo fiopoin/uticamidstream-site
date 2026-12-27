@@ -3,11 +3,11 @@
 > A free daily read on oil and gas from wellhead to market: prices, stocks, pipelines, policy, projects and people, with every fact sourced and dated. Each edition has a price board (crude, gas, products and calculated spreads), market and stock notes, a lead story traced through upstream, midstream, downstream and the market, briefs by segment, a regulatory docket, basin watch, a weekly leader profile and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [Russia's oil and gas revenue heads for a six year low at $96 billion even as Brent climbs about 50% in 2026](https://uticamidstream.com/): December 26, 2026. PJM's last capacity auction came up 16 GW short, and its own market monitor now says big data center hookups should stop until there is enough supply to serve them. Monitoring Analytics put the added capacity cost from data centers at $7.52 billion this year, OilPrice.com reported.
-- [Upstream: Shell wins a Venezuelan license for more than 2,500 square km of offshore gas beside Trinidad](https://uticamidstream.com/news/2026-12-26/shell-wins-a-venezuelan-license-for-more-than-2-500-square-km-of.html)
-- [Cross-industry: Russia hits Kyiv infrastructure an hour after the US brokered Christmas truce ends; two more pauses are due](https://uticamidstream.com/news/2026-12-26/russia-hits-kyiv-infrastructure-an-hour-after-the-us-brokered-christmas.html)
-- [Cross-industry: PJM's market monitor says the grid should stop connecting large data centers it cannot reliably serve](https://uticamidstream.com/news/2026-12-26/pjm-s-market-monitor-says-the-grid-should-stop-connecting-large-data.html)
-- [Gas and LNG: US LNG plants pull a record 21.63 Bcf/d of feedgas as December heads for a monthly high](https://uticamidstream.com/news/2026-12-26/us-lng-plants-pull-a-record-21-63-bcf-d-of-feedgas-as-december-heads.html)
+- [Year-round E15 is now federal law, but only about 5,500 of 150,000 US fuel stations sell it](https://uticamidstream.com/): December 27, 2026. Fewer than 5% of US gas stations sell E15, and since December 23 every one of them can keep selling it through the summer. Trump signed the farm bill that gives 15% ethanol blends the same legal footing as E10, AP and Bloomberg reported.
+- [Midstream: Abu Dhabi's EXG buys 51% of Dubai tanker owner Gulf Energy Maritime at an $875 million valuation](https://uticamidstream.com/news/2026-12-27/abu-dhabi-s-exg-buys-51-percent-of-dubai-tanker-owner-gulf-energy.html)
+- [Gas and LNG: Panama Canal cuts the draft at its biggest locks to 49 feet from today after its driest November on record](https://uticamidstream.com/news/2026-12-27/panama-canal-cuts-the-draft-at-its-biggest-locks-to-49-feet-from-today.html)
+- [Midstream: A tanker is hit by a projectile 66 nautical miles off Saudi Arabia's Jubail on Christmas Day; crew safe](https://uticamidstream.com/news/2026-12-27/a-tanker-is-hit-by-a-projectile-66-nautical-miles-off-saudi-arabia-s.html)
+- [Upstream: ONGC reports oil and gas finds in Assam and Tripura as its first half crude output falls 4.6%](https://uticamidstream.com/news/2026-12-27/ongc-reports-oil-and-gas-finds-in-assam-and-tripura-as-its-first-half.html)
 
 ## About
 - [How we work](https://uticamidstream.com/method.html)
@@ -16,6 +16,7 @@
 - [Sitemap](https://uticamidstream.com/sitemap.xml)
 
 ## Recent editions
+- [December 27, 2026: Year-round E15 is now federal law, but only about 5,500 of 150,000 US fuel stations sell it](https://uticamidstream.com/archive/2026-12-27.html)
 - [December 26, 2026: Russia's oil and gas revenue heads for a six year low at $96 billion even as Brent climbs about 50% in 2026](https://uticamidstream.com/archive/2026-12-26.html)
 - [December 25, 2026: US eyes $45 billion of LNG sales to Europe over 13 years as the EU's Russian LNG ban starts January 1](https://uticamidstream.com/archive/2026-12-25.html)
 - [December 24, 2026: US refiners run at 98.2% of capacity, the most since 1998, as diesel stays above $5 into Christmas](https://uticamidstream.com/archive/2026-12-24.html)
@@ -45,4 +46,3 @@
 - [November 30, 2026: OPEC+ puts off 2027 output decision to June as Iraq disputes its capacity number](https://uticamidstream.com/archive/2026-11-30.html)
 - [November 29, 2026: OPEC+ meets today set to hold first quarter targets as Iraq and Kazakhstan fight capacity numbers](https://uticamidstream.com/archive/2026-11-29.html)
 - [November 28, 2026: US pushed Venezuela and Iraq to weigh leaving OPEC, Reuters reports, days before OPEC+ meets](https://uticamidstream.com/archive/2026-11-28.html)
-- [November 27, 2026: Brent settles at $96.57 as Iran reports mine strikes and Ras Tanura loadings reportedly halt](https://uticamidstream.com/archive/2026-11-27.html)
