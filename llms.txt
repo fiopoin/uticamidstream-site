@@ -3,12 +3,12 @@
 > A free daily read on oil and gas from wellhead to market: prices, stocks, pipelines, policy, projects and people, with every fact sourced and dated. Each edition has a price board (crude, gas, products and calculated spreads), market and stock notes, a lead story traced through upstream, midstream, downstream and the market, briefs by segment, a regulatory docket, basin watch, a weekly leader profile and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [US natural gas drops about 6% as trading resumes, with warm January forecasts and record output](https://uticamidstream.com/): December 28, 2026. Why is natural gas getting cheaper in the last week of December? Warm forecasts. January Henry Hub futures fell 5.92% to $3.240 in Sunday evening trade, OilPrice.com quotes show.
-- [Midstream: Canada's 2027 energy calendar opens with a January filing for Pacific Link, a C$35.2 billion to C$47.3 billion oil line](https://uticamidstream.com/news/2026-12-28/canada-s-2027-energy-calendar-opens-with-a-january-filing-for-pacific.html)
-- [Midstream: Asian refiners press Gulf producers for the right to cancel cargoes without penalty in 2027 term contracts](https://uticamidstream.com/news/2026-12-28/asian-refiners-press-gulf-producers-for-the-right-to-cancel-cargoes.html)
-- [Regulation: US Vice President Vance asked Iran for direct talks this month; Tehran has not answered, an Iranian official says](https://uticamidstream.com/news/2026-12-28/us-vice-president-vance-asked-iran-for-direct-talks-this-month-tehran.html)
-- [Gas and LNG: Switzerland guarantees up to CHF 50 million of Naftogaz gas purchases; Axpo signs the first supply deal](https://uticamidstream.com/news/2026-12-28/switzerland-guarantees-up-to-chf-50-million-of-naftogaz-gas-purchases.html)
-- [Downstream: Pakistan Refinery restarts its 50,000 b/d Karachi plant nine days after a furnace fire](https://uticamidstream.com/news/2026-12-28/pakistan-refinery-restarts-its-50-000-b-d-karachi-plant-nine-days-after.html)
+- [US natural gas has its biggest one day drop since February and settles under $3 before January expires](https://uticamidstream.com/): December 29, 2026. $2.987. That is where January natural gas settled Monday, down 13.3%, the steepest one day fall since February, Energy Intelligence reported. Gas producers took it on the chin: EQT lost 3.6% and Expand Energy 4.4%.
+- [Gas and LNG: Seatrium wins a $2.3 billion contract for Amigo LNG, a Mexican export plant that would run on Permian gas](https://uticamidstream.com/news/2026-12-29/seatrium-wins-a-2-3-billion-contract-for-amigo-lng-a-mexican-export.html)
+- [Gas and LNG: Europe's ban on Russian LNG starts Friday, with EU gas storage at 54.84% and Germany's at 45.41%](https://uticamidstream.com/news/2026-12-29/europe-s-ban-on-russian-lng-starts-friday-with-eu-gas-storage-at-54-84.html)
+- [Regulation: US emergency oil stocks fall to 255.7 million barrels, the lowest in DOE records going back to 1982](https://uticamidstream.com/news/2026-12-29/us-emergency-oil-stocks-fall-to-255-7-million-barrels-the-lowest-in-doe.html)
+- [Midstream: Iraq sends a second crude cargo out through Syria by truck, bypassing the Persian Gulf](https://uticamidstream.com/news/2026-12-29/iraq-sends-a-second-crude-cargo-out-through-syria-by-truck-bypassing.html)
+- [Midstream: White House says 94% of US LNG exports pass near Cuba after the Havana strikes; analysts see small risk](https://uticamidstream.com/news/2026-12-29/white-house-says-94-percent-of-us-lng-exports-pass-near-cuba-after-the.html)
 
 ## About
 - [How we work](https://uticamidstream.com/method.html)
@@ -17,6 +17,7 @@
 - [Sitemap](https://uticamidstream.com/sitemap.xml)
 
 ## Recent editions
+- [December 29, 2026: US natural gas has its biggest one day drop since February and settles under $3 before January expires](https://uticamidstream.com/archive/2026-12-29.html)
 - [December 28, 2026: US natural gas drops about 6% as trading resumes, with warm January forecasts and record output](https://uticamidstream.com/archive/2026-12-28.html)
 - [December 27, 2026: Year-round E15 is now federal law, but only about 5,500 of 150,000 US fuel stations sell it](https://uticamidstream.com/archive/2026-12-27.html)
 - [December 26, 2026: Russia's oil and gas revenue heads for a six year low at $96 billion even as Brent climbs about 50% in 2026](https://uticamidstream.com/archive/2026-12-26.html)
@@ -46,4 +47,3 @@
 - [December 2, 2026: Exxon plans a 10% output rise in 2027 to about 5 million barrels a day, led by the Permian and Guyana](https://uticamidstream.com/archive/2026-12-02.html)
 - [December 1, 2026: Targa agrees to buy Kinetik for $13.3 billion, adding 2.8 Bcf/d of Delaware Basin processing](https://uticamidstream.com/archive/2026-12-01.html)
 - [November 30, 2026: OPEC+ puts off 2027 output decision to June as Iraq disputes its capacity number](https://uticamidstream.com/archive/2026-11-30.html)
-- [November 29, 2026: OPEC+ meets today set to hold first quarter targets as Iraq and Kazakhstan fight capacity numbers](https://uticamidstream.com/archive/2026-11-29.html)
