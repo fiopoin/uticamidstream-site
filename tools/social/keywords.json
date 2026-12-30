@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "updated_by": "Daily trend and keyword tracker",
   "about": "Shared keyword and tagging bank for every brand's social posts. Raj, Dec 10, 2026: focus on tagging and keywords so posts are searchable and show up in their categories; keep tracking trends and keywords and use them in tags, hashtags and the content itself. Posting tasks read this file before writing captions. The daily trend tracker task rewrites the trending sections; the core sections change only when the weekly benchmark finds something better.",
   "rules": [
@@ -51,64 +51,67 @@
         "Bank of Japan rate hike",
         "Bank of England rate decision",
         "PCE inflation",
-        "Santa Claus rally"
+        "Santa Claus rally",
+        "Fed minutes",
+        "China PMI",
+        "AI chip export law"
       ],
       "trending": [
         {
           "term": "Fed minutes",
           "hashtag": "#FedMinutes",
-          "why": "Minutes of the December Fed meeting come out Wednesday; CME FedWatch puts the odds of a January 27 hike at 85%",
-          "source": "https://fiopoin.com/news/2026-12-28/trump-called-the-fed-the-country-s-most-dangerous-enemy-as-traders-put.html",
-          "date": "2026-12-29"
+          "why": "Minutes of the December FOMC meeting, which raised rates 25bp, are due Wednesday at 2 pm ET",
+          "source": "https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est",
+          "date": "2026-12-30"
+        },
+        {
+          "term": "January rate hike",
+          "hashtag": "#RateHike",
+          "why": "CME FedWatch put an 83% chance on a January hike, per Tuesday's edition",
+          "source": "https://fiopoin.com/archive/2026-12-29.html",
+          "date": "2026-12-30"
+        },
+        {
+          "term": "10 year Treasury yield",
+          "hashtag": "#Treasuries",
+          "why": "The 10 year yield hit 5.096% Tuesday after weak two year and five year auction demand",
+          "source": "https://fiopoin.com/archive/2026-12-29.html",
+          "date": "2026-12-30"
         },
         {
           "term": "mortgage rates",
           "hashtag": "#MortgageRates",
-          "why": "The US 30 year mortgage rate is at 7.21%, up from 6.18% a year ago",
-          "source": "https://fiopoin.com/news/2026-12-28/trump-called-the-fed-the-country-s-most-dangerous-enemy-as-traders-put.html",
-          "date": "2026-12-29"
+          "why": "Mortgages held near 7.21% with the 10 year above 5%",
+          "source": "https://fiopoin.com/archive/2026-12-29.html",
+          "date": "2026-12-30"
+        },
+        {
+          "term": "AI chip export law",
+          "hashtag": "#Nvidia",
+          "why": "A chip export bill becomes law January 1 and ends Nvidia's path to sell Blackwell chips in China",
+          "source": "https://fiopoin.com/archive/2026-12-29.html",
+          "date": "2026-12-30"
         },
         {
           "term": "Santa Claus rally",
           "hashtag": "#SantaClausRally",
-          "why": "The S&P 500 fell 0.2% to 7,418.97 on Monday as the year end window ran",
-          "source": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html",
-          "date": "2026-12-29"
+          "why": "Chip stock losses slowed the year end rally on Monday; the Nasdaq held above 25,000",
+          "source": "https://finviz.com/news/436643/santa-claus-rally-slowed-by-chip-headwinds-cuba-strike",
+          "date": "2026-12-30"
         },
         {
-          "term": "Nasdaq today",
-          "hashtag": "#Nasdaq",
-          "why": "The Nasdaq Composite lost 0.4% to 25,090.63 to open the last week of 2026",
-          "source": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html",
-          "date": "2026-12-29"
+          "term": "Strategic Petroleum Reserve",
+          "hashtag": "#OilPrices",
+          "why": "US emergency oil stocks fell to 255.7 million barrels, the lowest in records back to 1982",
+          "source": "https://fiopoin.com/archive/2026-12-29.html",
+          "date": "2026-12-30"
         },
         {
-          "term": "Yes Bank SMBC",
-          "hashtag": "#YesBank",
-          "why": "SMBC plans a deal worth more than $8.1 billion to lift its Yes Bank stake to about 60%; the board meets Dec 30",
-          "source": "https://fiopoin.com/news/2026-12-28/japan-s-smbc-plans-to-take-its-yes-bank-stake-to-about-60-percent-in-a.html",
-          "date": "2026-12-29"
-        },
-        {
-          "term": "AI chip export law",
-          "hashtag": "#ChipExports",
-          "why": "The US chip export law takes effect Jan 1 without the president signing it",
-          "source": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
-          "date": "2026-12-29"
-        },
-        {
-          "term": "China PMI",
-          "hashtag": "#ChinaPMI",
-          "why": "China releases its last official PMIs of 2026 this week",
-          "source": "https://tradingeconomics.com/articles/12242026175241.htm",
-          "date": "2026-12-29"
-        },
-        {
-          "term": "Case Shiller home prices",
-          "hashtag": "#HousingMarket",
-          "why": "The Case Shiller home price index is on this week's US calendar",
-          "source": "https://tradingeconomics.com/articles/12242026175241.htm",
-          "date": "2026-12-29"
+          "term": "gold price",
+          "hashtag": "#Gold",
+          "why": "Gold settled at $3,603.10 Monday, down 1.2%, as the dollar firmed",
+          "source": "https://finviz.com/news/436643/santa-claus-rally-slowed-by-chip-headwinds-cuba-strike",
+          "date": "2026-12-30"
         }
       ]
     },
@@ -156,65 +159,58 @@
         {
           "term": "oil price today",
           "hashtag": "#OilPrices",
-          "why": "WTI hovered near $80.50 and Brent near $90 on Tuesday, halting a three day slide",
-          "source": "https://fxleaders.com/news/2026/12/29/barrels-on-a-razors-edge-crude-oil-shakes-between-hormuz-fears-and-surplus-bets",
-          "date": "2026-12-29"
+          "why": "Brent quoted at $90.82 and WTI at $80.73 early Tuesday on OilPrice.com charts",
+          "source": "https://uticamidstream.com/archive/2026-12-29.html",
+          "date": "2026-12-30"
         },
         {
           "term": "Henry Hub natural gas price",
-          "hashtag": "#NaturalGas",
-          "why": "January Henry Hub futures fell 5.92% to $3.240 as trading resumed on warm forecasts",
-          "source": "https://uticamidstream.com/news/2026-12-28/us-natural-gas-drops-about-6-percent-as-trading-resumes-with-warm.html",
-          "date": "2026-12-29"
-        },
-        {
-          "term": "US natural gas production record",
           "hashtag": "#HenryHub",
-          "why": "Lower 48 gas output hit a record 115.81 Bcf/d in December, LSEG data cited by Reuters show",
-          "source": "https://uticamidstream.com/news/2026-12-28/us-natural-gas-drops-about-6-percent-as-trading-resumes-with-warm.html",
-          "date": "2026-12-29"
+          "why": "January gas settled at $2.987 Monday, down 13.3%, the steepest one day fall since February; the contract expired Tuesday",
+          "source": "https://uticamidstream.com/news/2026-12-29/us-natural-gas-has-its-biggest-one-day-drop-since-february-and-settles.html",
+          "date": "2026-12-30"
         },
         {
-          "term": "Pacific Link pipeline",
-          "hashtag": "#Pipelines",
-          "why": "Trans Mountain, Alberta and Pembina plan to file the C$35.2 billion to C$47.3 billion oil line with Ottawa in January",
-          "source": "https://uticamidstream.com/news/2026-12-28/canada-s-2027-energy-calendar-opens-with-a-january-filing-for-pacific.html",
-          "date": "2026-12-29"
-        },
-        {
-          "term": "2027 crude term contracts",
-          "hashtag": "#CrudeOil",
-          "why": "Asian refiners want the right to cancel Gulf cargoes without penalty in 2027 term deals",
-          "source": "https://uticamidstream.com/news/2026-12-28/asian-refiners-press-gulf-producers-for-the-right-to-cancel-cargoes.html",
-          "date": "2026-12-29"
-        },
-        {
-          "term": "Naftogaz gas imports",
-          "hashtag": "#Naftogaz",
-          "why": "Switzerland guarantees up to CHF 50 million of Naftogaz gas purchases; Axpo signed the first supply deal",
-          "source": "https://uticamidstream.com/news/2026-12-28/switzerland-guarantees-up-to-chf-50-million-of-naftogaz-gas-purchases.html",
-          "date": "2026-12-29"
-        },
-        {
-          "term": "Pakistan Refinery restart",
-          "hashtag": "#Refining",
-          "why": "Pakistan Refinery restarted its 50,000 b/d Karachi plant nine days after a furnace fire",
-          "source": "https://uticamidstream.com/news/2026-12-28/pakistan-refinery-restarts-its-50-000-b-d-karachi-plant-nine-days-after.html",
-          "date": "2026-12-29"
-        },
-        {
-          "term": "Texas LNG FID",
+          "term": "Russian LNG ban",
           "hashtag": "#LNG",
-          "why": "Glenfarne is aiming for a final investment decision on Texas LNG in early 2027",
-          "source": "https://naturalgasintel.com/news/texas-lng-eyes-early-2027-fid-as-centalion-triples-offtake-commitment",
-          "date": "2026-12-29"
+          "why": "The EU ban on Russian LNG starts January 1 with EU gas storage at 54.84% and Germany's at 45.41%",
+          "source": "https://uticamidstream.com/news/2026-12-29/europe-s-ban-on-russian-lng-starts-friday-with-eu-gas-storage-at-54-84.html",
+          "date": "2026-12-30"
         },
         {
-          "term": "Permian produced water for data centers",
-          "hashtag": "#ProducedWater",
-          "why": "Permian producers are pitching treated produced water to data center developers",
-          "source": "https://www.insurancejournal.com/news/southcentral/2026/12/22/896860.htm",
-          "date": "2026-12-29"
+          "term": "EU gas storage",
+          "hashtag": "#NaturalGas",
+          "why": "Storage is at a five year low for the date as the Russian LNG ban begins",
+          "source": "https://uticamidstream.com/news/2026-12-29/europe-s-ban-on-russian-lng-starts-friday-with-eu-gas-storage-at-54-84.html",
+          "date": "2026-12-30"
+        },
+        {
+          "term": "Strategic Petroleum Reserve",
+          "hashtag": "#SPR",
+          "why": "SPR crude fell about 3.7 million barrels to 255.7 million, the lowest in DOE records starting 1982",
+          "source": "https://uticamidstream.com/news/2026-12-29/us-emergency-oil-stocks-fall-to-255-7-million-barrels-the-lowest-in-doe.html",
+          "date": "2026-12-30"
+        },
+        {
+          "term": "Amigo LNG",
+          "hashtag": "#FLNG",
+          "why": "Seatrium won a contract worth more than $2.3 billion for two floating LNG barges in Guaymas, Mexico, to run on Permian gas",
+          "source": "https://uticamidstream.com/news/2026-12-29/seatrium-wins-a-2-3-billion-contract-for-amigo-lng-a-mexican-export.html",
+          "date": "2026-12-30"
+        },
+        {
+          "term": "EIA natural gas storage report",
+          "hashtag": "#NaturalGas",
+          "why": "The next weekly EIA storage report comes Thursday, December 31, after the price drop",
+          "source": "https://uticamidstream.com/archive/2026-12-29.html",
+          "date": "2026-12-30"
+        },
+        {
+          "term": "Iraq oil exports Syria",
+          "hashtag": "#CrudeOil",
+          "why": "Iraq sent a second Basrah Heavy cargo out of Syria's Tartous port after trucking it to the coast",
+          "source": "https://uticamidstream.com/news/2026-12-29/iraq-sends-a-second-crude-cargo-out-through-syria-by-truck-bypassing.html",
+          "date": "2026-12-30"
         }
       ]
     },
@@ -249,71 +245,72 @@
         "geothermal energy",
         "rare earths supply",
         "energy and water",
-        "copper price"
+        "copper price",
+        "Zimbabwe lithium export ban"
       ],
       "trending": [
         {
-          "term": "CO2 storage brackish aquifers",
-          "hashtag": "#CarbonCapture",
-          "why": "A water bill awaiting signature gives EPA 180 days to open brackish aquifers to CO2 storage wells; the House passed it 416 to 4",
-          "source": "https://carbonherald.com/u-s-water-bill-could-open-more-sites-for-co2-storage/",
-          "date": "2026-12-29"
+          "term": "Cernavoda nuclear plant",
+          "hashtag": "#NuclearPower",
+          "why": "Romania's only nuclear plant fed 31% less power to the grid in nine months after a record low Danube cut cooling water",
+          "source": "https://carbonenergynexus.com/archive/2026-12-30.html",
+          "date": "2026-12-30"
         },
         {
-          "term": "Class VI wells",
-          "hashtag": "#CCS",
-          "why": "Section 2306 of the bill orders EPA to rewrite its Class VI rules",
-          "source": "https://docs.house.gov/billsthisweek/20261214/WRDA26_02_xml%5B3%5D.pdf",
-          "date": "2026-12-29"
+          "term": "battery storage Germany",
+          "hashtag": "#BatteryStorage",
+          "why": "Zelestra sold seven years of day ahead revenue from its 412.5 MWh Thunder battery to BKW",
+          "source": "https://carbonenergynexus.com/archive/2026-12-30.html",
+          "date": "2026-12-30"
         },
         {
-          "term": "energy storage 2026",
-          "hashtag": "#EnergyStorage",
-          "why": "BNEF expects about 535 GWh of storage added worldwide in 2026, up 45%",
-          "source": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
-          "date": "2026-12-29"
+          "term": "Indonesia mining royalty",
+          "hashtag": "#Nickel",
+          "why": "Regulation 95/2026 sets a 60% floor on the state's share of mining benefits; basic materials stocks fell 3.83%",
+          "source": "https://carbonenergynexus.com/archive/2026-12-30.html",
+          "date": "2026-12-30"
         },
         {
-          "term": "long duration energy storage",
-          "hashtag": "#LDES",
-          "why": "Form Energy signed 12 GWh with Crusoe as money moves to batteries that run for days",
-          "source": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
-          "date": "2026-12-29"
+          "term": "rare earth magnets",
+          "hashtag": "#RareEarths",
+          "why": "India issued letters of intent for 5,400 tonnes a year of magnets; the US defense ban on Chinese sourced magnets starts January 1",
+          "source": "https://carbonenergynexus.com/archive/2026-12-30.html",
+          "date": "2026-12-30"
         },
         {
-          "term": "Netherlands carbon removal",
-          "hashtag": "#CarbonRemoval",
-          "why": "A Dutch government study puts realistic removal at up to 17 Mt a year by 2040, short of the 20 to 25 Mt plan",
-          "source": "https://carbonherald.com/netherlands-could-remove-17-million-tonnes-of-co2-a-year-by-2040-report",
-          "date": "2026-12-29"
-        },
-        {
-          "term": "China solar installations 2026",
-          "hashtag": "#Solar",
-          "why": "China added 141.96 GW of solar from January to November, down 48.4% on a year earlier",
-          "source": "https://taiyangnews.info/markets/china-adds-142-gw-solar-pv-january-november-2026",
-          "date": "2026-12-29"
-        },
-        {
-          "term": "Karnataka drought",
-          "hashtag": "#Drought",
-          "why": "Karnataka stopped power for new borewells as drought covers 226 of its 240 taluks",
-          "source": "https://www.natureworldnews.com/articles/74707/20261228/karnataka-drought-state-says-no-canal-water-crops-no-power-new-borewells.htm",
-          "date": "2026-12-29"
-        },
-        {
-          "term": "copper tariff",
-          "hashtag": "#Copper",
-          "why": "The US call on a 15% refined copper duty is due Jan 1",
-          "source": "https://www.newsbreak.com/benzinga-520061/5093670145262-copper-prices-face-a-2027-tariff-test-as-million-ton-us-stockpile-starves-china",
-          "date": "2026-12-29"
-        },
-        {
-          "term": "Zimbabwe lithium export ban",
+          "term": "lithium price",
           "hashtag": "#Lithium",
-          "why": "Zimbabwe keeps its Jan 1 ban on lithium concentrate exports",
-          "source": "https://newsghana.com.gh/zimbabwe-lithium-concentrate-export-ban-january/",
-          "date": "2026-12-29"
+          "why": "Lithium fell to $11.65 a kilogram, down 50.9% from its May peak",
+          "source": "https://carbonenergynexus.com/archive/2026-12-30.html",
+          "date": "2026-12-30"
+        },
+        {
+          "term": "copper price",
+          "hashtag": "#Copper",
+          "why": "LME copper eased 0.36% to $12,017.50 while China's import premium held at a record",
+          "source": "https://carbonenergynexus.com/archive/2026-12-30.html",
+          "date": "2026-12-30"
+        },
+        {
+          "term": "El Dabaa desalination",
+          "hashtag": "#Desalination",
+          "why": "Egypt and Rosatom agreed to study a seawater desalination complex at the El Dabaa nuclear plant",
+          "source": "https://carbonenergynexus.com/archive/2026-12-30.html",
+          "date": "2026-12-30"
+        },
+        {
+          "term": "Akkuyu nuclear plant",
+          "hashtag": "#Nuclear",
+          "why": "Akkuyu Unit 1, Turkey's first nuclear unit, entered physical start up as fuel handling began",
+          "source": "https://carbonenergynexus.com/archive/2026-12-30.html",
+          "date": "2026-12-30"
+        },
+        {
+          "term": "data centers RGGI",
+          "hashtag": "#DataCenters",
+          "why": "Virginia is weighing whether data centers must buy RGGI allowances for on site generators",
+          "source": "https://carbonenergynexus.com/archive/2026-12-30.html",
+          "date": "2026-12-30"
         }
       ]
     },
@@ -362,60 +359,60 @@
       "people_note": "Produced water and Permian stories: tag the founders, executives and engineers the story names when their person URN is known. On Dec 10, 2026 the Aquafortus post with six people tagged drew 290 impressions against 12 to 52 for other posts.",
       "trending": [
         {
-          "term": "Penang Perak water deal",
-          "hashtag": "#WaterSecurity",
-          "why": "Penang commits RM24.6 billion over 40 years to Perak water to keep chip plants supplied",
-          "source": "https://www.nst.com.my/news/nst-special/2026/12/1607467/penangs-rm246b-water-deal-modest-tariff-increases-secure-long-term",
-          "date": "2026-12-29"
-        },
-        {
-          "term": "Watermark Utilities Nexus",
-          "hashtag": "#WaterUtilities",
-          "why": "Watermark closed a $224 million deal for Nexus's Nevada and Oregon systems; 63% of Nevada systems serve fewer than 500 people",
-          "source": "https://thenevadaindependent.com/article/small-water-systems-are-the-norm-in-nevada-a-new-sale-could-shift-who-owns-them",
-          "date": "2026-12-29"
-        },
-        {
-          "term": "Aqaba Amman water conveyance",
-          "hashtag": "#Desalination",
-          "why": "The IMF sees Jordan's water sector spending more than double by 2031 once Red Sea water reaches Amman",
-          "source": "https://smartwatermagazine.com/news/newsroom/jordans-usd-6-7-billion-desalination-project-would-deepen-the-countrys-water-sector-deficit-imf-projects",
-          "date": "2026-12-29"
-        },
-        {
-          "term": "Edwards Aquifer stage 3",
-          "hashtag": "#Groundwater",
-          "why": "San Antonio Pool pumpers must cut 35% under stage 3 limits",
-          "source": "https://www.edwardsaquifer.org/eaa-critical-period-management-permit-reductions-increase-from-stage-2-to-stage-3-for-the-san-antonio-pool/",
-          "date": "2026-12-29"
-        },
-        {
-          "term": "Sierra snowstorm",
-          "hashtag": "#Snowpack",
-          "why": "The weather service forecasts 5 to 10 feet of snow in the Northern Sierra from Tuesday to Friday; Lake Tahoe weather is a top US search today",
-          "source": "https://www.sfgate.com/weather/article/sierra-snowstorm-new-year-22600291.php",
-          "date": "2026-12-29"
-        },
-        {
-          "term": "Karnataka drought",
-          "hashtag": "#Drought",
-          "why": "Karnataka holds back canal water and stops power for new borewells as drought covers 226 of 240 taluks",
-          "source": "https://www.natureworldnews.com/articles/74707/20261228/karnataka-drought-state-says-no-canal-water-crops-no-power-new-borewells.htm",
-          "date": "2026-12-29"
-        },
-        {
-          "term": "Permian produced water",
-          "hashtag": "#ProducedWater",
-          "why": "Aquafortus raised a $17 million Series B to turn Permian brine into new water, starting at 500 barrels a day",
-          "source": "https://www.prnewswire.com/news-releases/aquafortus-raises-17-million-series-b-to-turn-the-hardest-industrial-brines-into-new-water-starting-in-the-permian-302961432.html",
-          "date": "2026-12-29"
-        },
-        {
-          "term": "data center moratorium New York",
+          "term": "Amazon water deal Texas",
           "hashtag": "#DataCenters",
-          "why": "New York law freezes permits above 20 MW for a year and puts large sites on their own water rates",
-          "source": "https://newsweek.com/hochul-signs-strongest-data-center-crackdown-in-u-s-the-projects-at-risk-12868860",
-          "date": "2026-12-29"
+          "why": "Amazon will pay an East Texas water district $2 million for lake releases of up to 5,000 acre-feet a year through 2035",
+          "source": "https://watercapitalwire.com/archive/2026-12-29.html",
+          "date": "2026-12-30"
+        },
+        {
+          "term": "data center water use",
+          "hashtag": "#WaterSecurity",
+          "why": "The Texas deal raised the question of how data centers should pay for water from public lakes",
+          "source": "https://watercapitalwire.com/archive/2026-12-29.html",
+          "date": "2026-12-30"
+        },
+        {
+          "term": "Pennsylvania water system sale",
+          "hashtag": "#WaterUtilities",
+          "why": "A planned bill would require a ratepayer vote before towns sell water systems; about 27 Act 12 acquisitions since 2016",
+          "source": "https://watercapitalwire.com/archive/2026-12-29.html",
+          "date": "2026-12-30"
+        },
+        {
+          "term": "Mahanadi water sharing",
+          "hashtag": "#Water",
+          "why": "A Central Water Commission formula would give Odisha 60.74% of surplus monsoon flow and Chhattisgarh 39.26%; tribunal term ends January 13",
+          "source": "https://watercapitalwire.com/archive/2026-12-29.html",
+          "date": "2026-12-30"
+        },
+        {
+          "term": "England drought",
+          "hashtag": "#UKWater",
+          "why": "11 Environment Agency areas remain in drought, reservoirs are at 72.7%, and nine companies have hosepipe bans",
+          "source": "https://www.gov.uk/government/publications/dry-weather-and-drought-in-england-2026-summary-reports/dry-weather-and-drought-in-england-18-to-24-december-2026",
+          "date": "2026-12-30"
+        },
+        {
+          "term": "hosepipe ban",
+          "hashtag": "#Drought",
+          "why": "Nine English water companies still have temporary use bans in place in late December",
+          "source": "https://www.gov.uk/government/publications/dry-weather-and-drought-in-england-2026-summary-reports/dry-weather-and-drought-in-england-18-to-24-december-2026",
+          "date": "2026-12-30"
+        },
+        {
+          "term": "El Dabaa desalination",
+          "hashtag": "#Desalination",
+          "why": "Egypt and Rosatom will study a seawater desalination complex at the El Dabaa nuclear site",
+          "source": "https://carbonenergynexus.com/archive/2026-12-30.html",
+          "date": "2026-12-30"
+        },
+        {
+          "term": "Danube low water",
+          "hashtag": "#Drought",
+          "why": "A record low Danube left Romania's Cernavoda reactors short of cooling water and cut output 31%",
+          "source": "https://carbonenergynexus.com/archive/2026-12-30.html",
+          "date": "2026-12-30"
         }
       ]
     },
@@ -488,58 +485,44 @@
         {
           "term": "New Year's Eve activities for kids",
           "hashtag": "#NewYearsEve",
-          "why": "Families plan a kid friendly countdown before Dec 31",
-          "source": "https://www.nbcchicago.com/holidays/celebrate-new-years-eve-kids/3868152/",
-          "date": "2026-12-29"
+          "why": "Parents are planning daytime countdowns for Thursday, December 31",
+          "source": "https://www.kqed.org/news/12114710/new-years-eve-events-for-kids-san-francisco-bay-area-daytime-nye-dec-31-ball-drop-2026-noonyearseve",
+          "date": "2026-12-30"
         },
         {
           "term": "Noon Year's Eve",
           "hashtag": "#NoonYearsEve",
-          "why": "Museums and towns list midday countdowns for young kids on Dec 31",
-          "source": "https://mykidlist.com/new-years-eve-for-kids/",
-          "date": "2026-12-29"
+          "why": "Museums and libraries host noon ball drops on December 31 for kids who cannot stay up",
+          "source": "https://www.kqed.org/news/12114710/new-years-eve-events-for-kids-san-francisco-bay-area-daytime-nye-dec-31-ball-drop-2026-noonyearseve",
+          "date": "2026-12-30"
         },
         {
           "term": "Quadrantid meteor shower 2027",
           "hashtag": "#Quadrantids",
-          "why": "Peak is predicted at 10:25 p.m. EST on Jan 3 with only an 18% lit waning crescent moon",
+          "why": "Peak is the night of January 3 into January 4, with only an 18% lit moon",
           "source": "https://www.farmersalmanac.com/quadrantid-meteor-shower",
-          "date": "2026-12-29"
+          "date": "2026-12-30"
         },
         {
           "term": "meteor shower for kids",
           "hashtag": "#Stargazing",
-          "why": "The Quadrantids are the first meteor shower of 2027 and peak on a Sunday night",
+          "why": "Best viewing for the Quadrantids is after midnight and before dawn on January 4",
           "source": "https://www.farmersalmanac.com/quadrantid-meteor-shower",
-          "date": "2026-12-29"
-        },
-        {
-          "term": "snow science for kids",
-          "hashtag": "#SnowDay",
-          "why": "Forecasters expect several feet of snow in the Sierra this week, a big snow story for curious kids",
-          "source": "https://www.sfgate.com/weather/article/sierra-snowstorm-new-year-22600291.php",
-          "date": "2026-12-29"
-        },
-        {
-          "term": "Kwanzaa for kids",
-          "hashtag": "#Kwanzaa",
-          "why": "Kwanzaa runs Dec 26 to Jan 1; families look up the seven principles",
-          "source": "https://blackamericaweb.com/2026/12/21/kwanzaa-guide-celebrate-seven-principles-with-family/",
-          "date": "2026-12-29"
+          "date": "2026-12-30"
         },
         {
           "term": "winter break activities for kids",
           "hashtag": "#WinterBreak",
-          "why": "Most schools are out until the new year",
-          "source": "https://mykidlist.com/new-years-eve-for-kids/",
-          "date": "2026-12-29"
+          "why": "Daytime New Year's Eve events with noon ball drops fill the December 31 family calendar",
+          "source": "https://www.kqed.org/news/12114710/new-years-eve-events-for-kids-san-francisco-bay-area-daytime-nye-dec-31-ball-drop-2026-noonyearseve",
+          "date": "2026-12-30"
         },
         {
-          "term": "New Year's resolutions for kids",
-          "hashtag": "#NewYearsResolutions",
-          "why": "Parents look for simple goals kids can set for 2027",
-          "source": "https://www.nbcchicago.com/holidays/celebrate-new-years-eve-kids/3868152/",
-          "date": "2026-12-29"
+          "term": "stargazing for kids",
+          "hashtag": "#Stargazing",
+          "why": "The Quadrantids get the best moon of 2027's three strongest meteor showers",
+          "source": "https://www.farmersalmanac.com/quadrantid-meteor-shower",
+          "date": "2026-12-30"
         }
       ]
     }
