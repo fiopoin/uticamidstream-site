@@ -3,12 +3,12 @@
 > A free daily read on oil and gas from wellhead to market: prices, stocks, pipelines, policy, projects and people, with every fact sourced and dated. Each edition has a price board (crude, gas, products and calculated spreads), market and stock notes, a lead story traced through upstream, midstream, downstream and the market, briefs by segment, a regulatory docket, basin watch, a weekly leader profile and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [Oil slides 2% after API counts an 8.5 million barrel US crude build, against forecasts of a draw](https://uticamidstream.com/): December 30, 2026. US crude stocks rose 8.5 million barrels last week and WTI fell 2% to $77.35 by early Wednesday. The estimate is the American Petroleum Institute's; forecasters had pencilled in a draw.
-- [Midstream: NGL Energy sells its Grand Mesa crude pipeline stake and exits crude logistics to become a water company](https://uticamidstream.com/news/2026-12-30/ngl-energy-sells-its-grand-mesa-crude-pipeline-stake-and-exits-crude.html)
-- [Midstream: Houthis tell seven Saudi Red Sea ports, Yanbu included, to evacuate; a tanker is hit at the Jazan refinery](https://uticamidstream.com/news/2026-12-30/houthis-tell-seven-saudi-red-sea-ports-yanbu-included-to-evacuate-a.html)
-- [Gas and LNG: Frontera and Excelerate finalize a floating LNG import terminal for Colombia, due to start in February](https://uticamidstream.com/news/2026-12-30/frontera-and-excelerate-finalize-a-floating-lng-import-terminal-for.html)
-- [Midstream: The 20 largest listed tanker owners made more than $27 billion in nine months, more than double 2025](https://uticamidstream.com/news/2026-12-30/the-20-largest-listed-tanker-owners-made-more-than-27-billion-in-nine.html)
-- [Upstream: Urals trades $12.85 under Brent at Indian ports, the widest discount since April 2023](https://uticamidstream.com/news/2026-12-30/urals-trades-12-85-under-brent-at-indian-ports-the-widest-discount.html)
+- [Oil jumps 6% on a report that Trump is weighing new Iran strikes, a day after a 5 million barrel US build](https://uticamidstream.com/): December 31, 2026. WTI jumped $4.64 to $81.00 before dawn Thursday, erasing Wednesday's slide, after The New York Times reported President Trump is weighing new strikes on Iran. A US official told Axios no decision has been made.
+- [Upstream: Saipem wins a $3 billion offshore EPCI job in Sub-Saharan Africa from an Eni joint venture](https://uticamidstream.com/news/2026-12-31/saipem-wins-a-3-billion-offshore-epci-job-in-sub-saharan-africa-from-an.html)
+- [Downstream: India's biggest state refiners go back to the open market for the dollars that pay for crude](https://uticamidstream.com/news/2026-12-31/india-s-biggest-state-refiners-go-back-to-the-open-market-for-the.html)
+- [Gas and LNG: Producers see Henry Hub at $3.39 by end 2027, a year after expecting $4.30, Dallas Fed survey shows](https://uticamidstream.com/news/2026-12-31/producers-see-henry-hub-at-3-39-by-end-2027-a-year-after-expecting-4-30.html)
+- [Midstream: Waha gas falls to $1.505 as more San Juan supply moves west on El Paso's restored mainline](https://uticamidstream.com/news/2026-12-31/waha-gas-falls-to-1-505-as-more-san-juan-supply-moves-west-on-el-paso-s.html)
+- [Regulation: New Mexico data center gas line is cleared, but its power permit and a $6.3 billion expansion are not](https://uticamidstream.com/news/2026-12-31/new-mexico-data-center-gas-line-is-cleared-but-its-power-permit-and-a-6.html)
 
 ## About
 - [How we work](https://uticamidstream.com/method.html)
@@ -17,6 +17,7 @@
 - [Sitemap](https://uticamidstream.com/sitemap.xml)
 
 ## Recent editions
+- [December 31, 2026: Oil jumps 6% on a report that Trump is weighing new Iran strikes, a day after a 5 million barrel US build](https://uticamidstream.com/archive/2026-12-31.html)
 - [December 30, 2026: Oil slides 2% after API counts an 8.5 million barrel US crude build, against forecasts of a draw](https://uticamidstream.com/archive/2026-12-30.html)
 - [December 29, 2026: US natural gas has its biggest one day drop since February and settles under $3 before January expires](https://uticamidstream.com/archive/2026-12-29.html)
 - [December 28, 2026: US natural gas drops about 6% as trading resumes, with warm January forecasts and record output](https://uticamidstream.com/archive/2026-12-28.html)
@@ -46,4 +47,3 @@
 - [December 4, 2026: Trump signs a bipartisan permitting law that speeds gas pipeline and power line approvals](https://uticamidstream.com/archive/2026-12-04.html)
 - [December 3, 2026: Diamondback, Vistra and Helix plan a $2.3 billion gas powered AI data center on a Permian ranch](https://uticamidstream.com/archive/2026-12-03.html)
 - [December 2, 2026: Exxon plans a 10% output rise in 2027 to about 5 million barrels a day, led by the Permian and Guyana](https://uticamidstream.com/archive/2026-12-02.html)
-- [December 1, 2026: Targa agrees to buy Kinetik for $13.3 billion, adding 2.8 Bcf/d of Delaware Basin processing](https://uticamidstream.com/archive/2026-12-01.html)

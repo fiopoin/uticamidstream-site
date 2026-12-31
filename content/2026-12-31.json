@@ -1,0 +1,1553 @@
+{
+ "date": "2026-12-31",
+ "date_long": "December 31, 2026",
+ "edition": 44,
+ "prices": {
+  "asof": "Quotes as shown on OilPrice.com's oil price charts page, retrieved at about 04:55 Central on Thursday, December 31, 2026. WTI, Brent and Henry Hub carry 11 minute delay labels; WTI Midland a 6 hour label and WCS a 3 hour label. Gasoline and heating oil carry 9 hour labels, so they reflect Wednesday's session, not this morning's rally. Changes are against Wednesday's settlements. Murban was last updated December 30; the OPEC basket carries a 2 day label and Louisiana Light a 3 day label.",
+  "rows": [
+   {
+    "group": "Crude",
+    "name": "WTI (NYMEX)",
+    "value": "81.00",
+    "unit": "$/bbl",
+    "change": "+4.64",
+    "pct": "+6.08%",
+    "note": "11 minute delay label; February contract. WTI fell 3.3% on Wednesday, OilPrice.com reported.",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "Brent (ICE)",
+    "value": "89.41",
+    "unit": "$/bbl",
+    "change": "+5.09",
+    "pct": "+6.04%",
+    "note": "11 minute delay label; March contract, the front month since February expired Wednesday.",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "WTI Midland",
+    "value": "80.31",
+    "unit": "$/bbl",
+    "change": "+2.92",
+    "pct": "+3.77%",
+    "note": "6 hour delay label",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "Murban",
+    "value": "81.03",
+    "unit": "$/bbl",
+    "change": "-3.62",
+    "pct": "-4.28%",
+    "note": "Last updated December 30; has not caught up with Thursday's rally",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "OPEC basket",
+    "value": "79.75",
+    "unit": "$/bbl",
+    "change": "-0.02",
+    "pct": "-0.03%",
+    "note": "Stale: 2 day delay label",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "Western Canadian Select",
+    "value": "64.01",
+    "unit": "$/bbl",
+    "change": "-2.57",
+    "pct": "-3.86%",
+    "note": "3 hour delay label",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Crude",
+    "name": "Louisiana Light",
+    "value": "84.92",
+    "unit": "$/bbl",
+    "change": "-5.17",
+    "pct": "-5.74%",
+    "note": "Stale: 3 day delay label",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Gas",
+    "name": "Henry Hub (NYMEX)",
+    "value": "2.721",
+    "unit": "$/MMBtu",
+    "change": "-0.027",
+    "pct": "-0.98%",
+    "note": "11 minute delay label; February contract.",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Products",
+    "name": "RBOB gasoline (NYMEX)",
+    "value": "2.455",
+    "unit": "$/gal",
+    "change": "+0.057",
+    "pct": "+2.37%",
+    "note": "Stale: 9 hour delay label; listed as Gasoline on the page",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   },
+   {
+    "group": "Products",
+    "name": "ULSD heating oil (NYMEX)",
+    "value": "3.043",
+    "unit": "$/gal",
+    "change": "+0.056",
+    "pct": "+1.86%",
+    "note": "Stale: 9 hour delay label; listed as Heating Oil on the page",
+    "source": {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   }
+  ],
+  "spreads": [
+   {
+    "name": "Brent over WTI",
+    "value": "$8.41/bbl",
+    "note": "Calculated from the two quotes above. Brent is now the March contract, WTI February."
+   },
+   {
+    "name": "Diesel over gasoline",
+    "value": "$24.70/bbl",
+    "note": "ULSD less RBOB, times 42 gallons. Calculated; both quotes carry 9 hour labels."
+   },
+   {
+    "name": "NYMEX 3-2-1 crack",
+    "value": "$30.34/bbl",
+    "note": "Two barrels of gasoline plus one of diesel, less three of WTI, per barrel. Calculated from the quotes above. The product quotes are from Wednesday and WTI from Thursday morning, so treat it as a rough figure."
+   }
+  ]
+ },
+ "markets": {
+  "asof": "Close, Wednesday, December 30, 2026.",
+  "indexes": [
+   {
+    "name": "S&P 500",
+    "value": "7,331.44",
+    "change": "-61.96",
+    "pct": "-0.8%"
+   },
+   {
+    "name": "Dow Jones Industrial Average",
+    "value": "49,962.51",
+    "change": "-493.43",
+    "pct": "-1.0%"
+   },
+   {
+    "name": "Nasdaq Composite",
+    "value": "24,729.82",
+    "change": "-206.51",
+    "pct": "-0.8%"
+   },
+   {
+    "name": "Russell 2000",
+    "value": "2,645.17",
+    "change": "-41.16",
+    "pct": "-1.5%"
+   }
+  ],
+  "index_source": {
+   "name": "AP via Chron (Dec 30, 2026)",
+   "url": "https://www.chron.com/business/article/how-major-us-stock-indexes-fared-wednesday-22603509.php"
+  },
+  "read": "Wednesday and Thursday ran in opposite directions. EIA counted a 5.0 million barrel US crude build against a forecast draw, and WTI fell 3.3% on the day, OilPrice.com reported. Overnight The New York Times reported that President Trump is weighing new strikes on Iran, and by about 04:55 Central WTI was up 6.08% at $81.00 and Brent 6.04% at $89.41. US stocks fell for a third day, the Dow down 1%, AP reported. 2026 ends with Brent up about 45%, Reuters said.",
+  "read_source": {
+   "name": "Reuters via The Star (Dec 31, 2026)",
+   "url": "https://www.thestar.com.my/business/business-news/2026/12/31/oil-prices-up-5-after-report-that-us-is-weighing-new-iran-strikes"
+  },
+  "stocks": [
+   {
+    "ticker": "SPM.MI",
+    "name": "Saipem",
+    "segment": "Offshore services",
+    "note": "Won an EPCI contract worth about $3 billion in Sub-Saharan Africa from a company jointly controlled by Eni; shares rose 1.2% Wednesday, Investing.com reported.",
+    "source": {
+     "name": "Investing.com (Dec 30, 2026)",
+     "url": "https://ng.investing.com/news/stock-market-news/saipem-stock-edges-higher-after-3b-epci-contract-win-in-africa-93CH-2878905"
+    }
+   },
+   {
+    "ticker": "ET",
+    "name": "Energy Transfer",
+    "segment": "Midstream",
+    "note": "Its Transwestern unit holds FERC's Dec 17 certificate for the Green Chile lateral to the Project Jupiter data center site in New Mexico; comments on its separate $6.3 billion Desert Southwest Expansion are due Jan 4.",
+    "source": {
+     "name": "Organ Mountain News (Dec 27, 2026)",
+     "url": "https://organmountainnews.com/federal-regulators-approve-natural-gas-pipeline-for-project-jupiter"
+    }
+   },
+   {
+    "ticker": "PBR",
+    "name": "Petrobras",
+    "segment": "Integrated",
+    "price": "$16.49",
+    "pct": "-1.08%",
+    "note": "Fell Wednesday with crude; the WTI tracking fund USO lost 2.12% to $130.31, its fifth straight decline.",
+    "source": {
+     "name": "The Rio Times (Dec 30, 2026)",
+     "url": "https://www.riotimesonline.com/oil-markets-latam-wednesday-december-30-2026/"
+    }
+   },
+   {
+    "ticker": "EC",
+    "name": "Ecopetrol",
+    "segment": "Integrated",
+    "price": "$12.17",
+    "pct": "-0.73%",
+    "note": "Fell Wednesday.",
+    "source": {
+     "name": "The Rio Times (Dec 30, 2026)",
+     "url": "https://www.riotimesonline.com/oil-markets-latam-wednesday-december-30-2026/"
+    }
+   },
+   {
+    "ticker": "YPF",
+    "name": "YPF",
+    "segment": "Integrated",
+    "price": "$38.03",
+    "pct": "-0.13%",
+    "note": "Little changed Wednesday.",
+    "source": {
+     "name": "The Rio Times (Dec 30, 2026)",
+     "url": "https://www.riotimesonline.com/oil-markets-latam-wednesday-december-30-2026/"
+    }
+   }
+  ]
+ },
+ "lead": {
+  "kicker": "Crude: the Iran premium returns",
+  "chain": [
+   "upstream",
+   "midstream",
+   "downstream",
+   "market"
+  ],
+  "headline": "Oil jumps 6% on a report that Trump is weighing new Iran strikes, a day after a 5 million barrel US build",
+  "dek": "WTI rose to $81.00 and March Brent to $89.41 before dawn Thursday after The New York Times said new strikes are under serious consideration. On Wednesday EIA had counted a crude build where analysts expected a draw.",
+  "body": [
+   "President Trump is weighing a fresh round of strikes on Iran but has not made a final decision, The New York Times reported, and the Pentagon has options ready; the scale and timing are unclear, Reuters said. Axios reported that Trump was due to meet his national security team at Mar-a-Lago on Wednesday evening. By about 04:55 Central on Thursday, WTI stood at $81.00, up $4.64 or 6.08%, and Brent at $89.41, up $5.09 or 6.04%, on OilPrice.com quotes.",
+   "The rally wiped out Wednesday's fall. EIA said US commercial crude stocks rose 5.0 million barrels to 428.3 million in the week ended December 25, against a 2.1 million barrel draw expected in a Reuters poll. Refiners cut runs by 225,000 b/d to 97.3% of capacity, exports eased 85,000 b/d to 3.9 million b/d, and distillate stocks rose 4.4 million barrels. EIA's adjustment line, a balancing figure, added about 2.7 million barrels over the week, The Company Chronicle calculated. WTI fell 3.3% on the day.",
+   "The Gulf added to the risk. Saudi authorities issued a danger alert in Riyadh after the Houthis told people to leave Al Majdoul Tower, and the Saudi led coalition said it destroyed a ballistic missile aimed at it. Iranian state media said seven tankers caught fire after hitting mines near Hormuz, which Reuters could not verify. Saxo Bank's Ole Hansen said thin holiday trading likely added to the move."
+  ],
+  "flow": {
+   "upstream": "Producers can sell February WTI at $81.00, $4.64 above Wednesday's settlement, on a report of a decision not yet taken.",
+   "midstream": "US crude exports fell 85,000 b/d to 3.9 million b/d and Cushing slipped 39,000 barrels while total stocks rose 5.0 million, EIA said.",
+   "downstream": "Refinery runs fell 225,000 b/d to 97.3% utilization; distillate stocks rose 4.4 million barrels to 119.4 million.",
+   "market": "March Brent at $89.41 and WTI at $81.00, both up about 6%. Brent is up about 45% in 2026, Reuters said."
+  },
+  "use": [
+   {
+    "who": "Oil producers",
+    "text": "WTI is $4.64 above Wednesday's settlement on a report alone. A US official told Axios that Trump has not decided, so the premium can leave as fast as it came."
+   },
+   {
+    "who": "Storage and pipeline operators",
+    "text": "Cushing fell 39,000 barrels while US stocks rose 5.0 million and exports eased to 3.9 million b/d. The build sat on the coasts, not in Oklahoma."
+   },
+   {
+    "who": "Refiners",
+    "text": "Distillate stocks rose 4.4 million barrels as product supplied fell to 3.47 million b/d from 3.96 million, The Company Chronicle reported. Diesel demand was soft into the new year."
+   },
+   {
+    "who": "Crude buyers and traders",
+    "text": "Brent's front month is now March after February expired Wednesday. Saxo's Ole Hansen said thin holiday liquidity likely added to the rally; check volume before reading the move."
+   }
+  ],
+  "sources": [
+   {
+    "name": "Reuters via The Star (Dec 31, 2026)",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/31/oil-prices-up-5-after-report-that-us-is-weighing-new-iran-strikes"
+   },
+   {
+    "name": "OilPrice.com (Dec 31, 2026)",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html"
+   },
+   {
+    "name": "Reuters via BOE Report (Dec 30, 2026)",
+    "url": "https://boereport.com/2026/12/30/us-crude-stocks-and-distillate-inventories-rise-gasoline-inventories-fall-eia-says/"
+   },
+   {
+    "name": "The Company Chronicle (Dec 30, 2026)",
+    "url": "https://thecompanychronicle.com/story/eia-crude-distillate-build-december-30-2026"
+   },
+   {
+    "name": "OilPrice.com",
+    "url": "https://oilprice.com/oil-price-charts/"
+   }
+  ],
+  "deep": {
+   "sections": [
+    {
+     "title": "How we got here",
+     "paras": [
+      "A week ago the market priced the opposite outcome. On December 22 Trump said the US had no immediate plan to take new action on Iran, and on December 23 Brent settled down $3.25 at $90.65 and WTI down $3.05 at $81.29, Reuters reported. Prices slid through Christmas week: February Brent closed its life on Wednesday after settling at $89.37 on Tuesday, and WTI fell 3.3% on Wednesday after the EIA report. Thursday's jump on the New York Times story put WTI back at $81.00, close to where it settled on December 23."
+     ]
+    },
+    {
+     "title": "The numbers in context",
+     "paras": [
+      "The 5.0 million barrel build compares with 828,000 barrels the week before, when EIA put commercial stocks at 423.3 million and refinery use at 98.2%, the highest since 1998. Utilization has now eased to 97.3%. More than half of this week's build came from the adjustment line, about 2.7 million barrels, which EIA uses to balance supply and demand it cannot fully trace, The Company Chronicle noted. The Strategic Petroleum Reserve fell another 3.7 million barrels to 255.7 million. For the year, Brent is up about 45% and WTI close to 40%, the biggest annual gains since 2021, Reuters said."
+     ]
+    },
+    {
+     "title": "Who is exposed",
+     "paras": [
+      "Producers who hedged at Wednesday's settlement locked in about $76.36 WTI, the level implied by Thursday's $4.64 gain to $81.00. Refiners face higher crude costs while distillate demand softened, with product supplied down to 3.47 million b/d. Saudi Arabia's Red Sea export route is under direct threat after the Houthi warning to seven ports earlier this week and Wednesday's alert in Riyadh. Asian buyers that rely on Gulf grades are the first to pay if strikes resume and Hormuz flows fall again."
+     ]
+    },
+    {
+     "title": "What comes next",
+     "paras": [
+      "EIA's natural gas storage report for the week to December 25 is due today; Natural Gas Intelligence models a 94 Bcf withdrawal. Markets close for New Year's Day on Friday. No date has been given for a decision on Iran, and Iran said on December 28 it will not negotiate unless sanctions are lifted and the naval blockade ends. The March Brent contract expires on January 29, 2027."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "name": "Reuters via GV Wire (Dec 23, 2026)",
+     "url": "https://gvwire.com/2026/12/23/oil-prices-settle-3-lower-after-trump-rules-out-immediate-military-action-against-iran/"
+    },
+    {
+     "name": "ZeroHedge (Dec 23, 2026)",
+     "url": "https://zerohedge.com/energy/wti-extends-slide-after-surprise-crude-build-cushing-jump-spr-drained-10th-straight-week"
+    },
+    {
+     "name": "The Company Chronicle (Dec 30, 2026)",
+     "url": "https://thecompanychronicle.com/story/eia-crude-distillate-build-december-30-2026"
+    },
+    {
+     "name": "Reuters via The Star (Dec 31, 2026)",
+     "url": "https://www.thestar.com.my/business/business-news/2026/12/31/oil-prices-up-5-after-report-that-us-is-weighing-new-iran-strikes"
+    },
+    {
+     "name": "Natural Gas Intelligence (Dec 30, 2026)",
+     "url": "https://naturalgasintel.com/news/natural-gas-futures-limp-into-year-end-as-warm-forecasts-persist"
+    },
+    {
+     "name": "Invezz (Dec 30, 2026)",
+     "url": "https://invezz.com/news/2026/12/30/oil-price-today-brent-wti-fall-api-crude-stock-build/"
+    }
+   ]
+  }
+ },
+ "briefs": [
+  {
+   "id": "money",
+   "segment": "Upstream",
+   "setting": "Offshore",
+   "region": "Sub-Saharan Africa",
+   "headline": "Saipem wins a $3 billion offshore EPCI job in Sub-Saharan Africa from an Eni joint venture",
+   "text": "Saipem said on December 30 it was awarded an engineering, procurement, construction and installation contract offshore Sub-Saharan Africa worth about $3 billion. A limited notice to proceed of up to about $600 million lets work start now; the rest, about five years of work, depends on a final investment decision and government approvals. The client is a company jointly controlled by Eni, so Saipem handled it as a related party deal, and it did not name the client, country or field.",
+   "why": "A Saipem led group with McDermott, Daewoo E&C and CPECC also signed letters of intent for an onshore project in the region worth about $920 million, Saipem's share about $312 million, World Oil reported. Both depend on the same kind of FID. Saipem shares rose 1.2% Wednesday, Investing.com reported. The award lands as Saipem and Subsea7 work to complete their merger in early 2027.",
+   "sources": [
+    {
+     "name": "World Oil (Dec 30, 2026)",
+     "url": "https://www.worldoil.com/news/2026/12/30/saipem-wins-3-billion-sub-saharan-africa-epci-contract/"
+    },
+    {
+     "name": "Splash247 (Dec 31, 2026)",
+     "url": "https://splash247.com/saipem-lands-3bn-offshore-deal-in-africa/"
+    },
+    {
+     "name": "Investing.com (Dec 30, 2026)",
+     "url": "https://ng.investing.com/news/stock-market-news/saipem-stock-edges-higher-after-3b-epci-contract-win-in-africa-93CH-2878905"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "Eni and its joint ventures have been Saipem's steadiest client in West Africa this year. In July Saipem won about $930 million of Eni contracts led by Baleine Phase 3 offshore Ivory Coast, World Oil reported, and in September a $350 million subsea contract from Azule Energy, the Eni and bp joint venture in Angola. In November Saipem and Subsea7 pushed the target for their merger to early 2027 from the end of 2026, citing talks with the European Commission, Pipeline and Gas Journal reported."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "At about $3 billion, the new award is more than three times the July Eni package and more than eight times the Angola subsea job. Saipem expects 2026 order intake above 13 billion euros and has guided to 2 billion euros of core earnings on 16.5 billion euros of revenue in 2027, Pipeline and Gas Journal reported. Only the first $600 million is firm; the remaining roughly $2.4 billion waits on FID. The onshore letters of intent add about $920 million, of which Saipem's share is about $312 million, roughly a third. Third quarter adjusted EBITDA rose 7% from a year earlier to 468 million euros, and Saipem plans 450 million to 500 million euros of capex in 2027."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Eni and its partner in the unnamed joint venture carry the investment decision. Host government approvals are a condition, so the country's regulators set part of the timetable. McDermott, Daewoo E&C and CPECC share the onshore letters of intent with Saipem. Subsea7 shareholders inherit the backlog if the merger closes as planned. Investors in Saipem priced the award modestly: the shares rose 1.2% on Wednesday, Investing.com reported, a sign the market waits for the FID before counting the full value."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "Saipem gave no date for the FID. The onshore project also needs an FID and approvals before the letters of intent become a full EPC contract of about five years. Saipem and Subsea7 are targeting early 2027 to complete their merger. Saipem's 2027 guidance already includes estimated extra costs on Middle East projects but no recovery of them, so new African work arrives against margin pressure elsewhere."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "World Oil (Jul 29, 2026)",
+      "url": "https://worldoil.com/news/2026/7/29/saipem-wins-930-million-in-eni-contracts-led-by-baleine-phase-3-offshore-ivory-coast/"
+     },
+     {
+      "name": "Pipeline and Gas Journal (Nov 19, 2026)",
+      "url": "https://www.pgjonline.com/news/2026/november/saipem-subsea-7-now-target-early-2027-to-complete-merger-as-saipem-sets-2-b-core-earnings-goal"
+     },
+     {
+      "name": "World Oil (Dec 30, 2026)",
+      "url": "https://www.worldoil.com/news/2026/12/30/saipem-wins-3-billion-sub-saharan-africa-epci-contract/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "world",
+   "segment": "Downstream",
+   "setting": "Refining",
+   "region": "India",
+   "headline": "India's biggest state refiners go back to the open market for the dollars that pay for crude",
+   "text": "Indian Oil Corp. and Bharat Petroleum Corp. now buy all the dollars they need for crude imports on the open market, after the Reserve Bank of India informally asked them to stop using an emergency funding window, Bloomberg reported on December 31. The window opened in October to ease pressure on the rupee. It was not clear whether Hindustan Petroleum, the third state refiner, has also switched.",
+   "why": "India's crude import payments run about $10 billion a month, one of the largest sources of dollar demand in the country. The rupee fell for a 10th straight session on Wednesday, on track for its longest losing streak since 2001, Bloomberg said. With Brent up about 6% this morning, the refiners now buy those dollars at market rates.",
+   "sources": [
+    {
+     "name": "Bloomberg via Rigzone (Dec 31, 2026)",
+     "url": "https://www.rigzone.com/news/wire/top_indian_state_refiners_switch_to_open_market_for_dollars-31-dec-2026-185430-article/"
+    },
+    {
+     "name": "Reuters via The Star (Dec 31, 2026)",
+     "url": "https://www.thestar.com.my/business/business-news/2026/12/31/oil-prices-up-5-after-report-that-us-is-weighing-new-iran-strikes"
+    }
+   ],
+   "deep": {
+    "sections": [
+     {
+      "title": "How we got here",
+      "paras": [
+       "The RBI announced the special window on October 10, letting Indian Oil, Hindustan Petroleum and Bharat Petroleum buy dollars directly from its reserves to cover daily needs, The Nation reported, when the rupee was near record lows and down more than 7% for the year. On December 1 Reuters reported that the RBI had asked state refiners to buy half their dollars on the market again. Earlier this month it asked them to halve their use of the window, and Reuters said they were sourcing about 70% from the market. Now the two largest have left it. The October package also capped currency derivatives without proof of underlying exposure at $5 million, down from $100 million."
+      ]
+     },
+     {
+      "title": "The numbers in context",
+      "paras": [
+       "India imported a record 5.58 million b/d of crude in October, up 6.9% from a year earlier, OilPrice.com reported. At about $10 billion a month, crude payments set a large share of daily dollar demand, which is why the window mattered. Brent is up about 45% this year, Reuters said, so the same barrel costs more dollars than it did in January. The rupee fell for a 10th straight session on Wednesday, on track for its longest losing streak since 2001, Bloomberg reported. Saudi shipments to India hit an eight month high of 790,000 b/d in October while UAE cargoes fell to 612,000 b/d."
+      ]
+     },
+     {
+      "title": "Who is exposed",
+      "paras": [
+       "Indian Oil and Bharat Petroleum now carry the exchange rate risk on every cargo. Hindustan Petroleum's position is unconfirmed. Indian banks that sell dollars to the refiners take on more of the flow. Gulf exporters such as Saudi Arabia are paid in dollars either way, but a weaker rupee raises fuel costs for Indian buyers."
+      ]
+     },
+     {
+      "title": "What comes next",
+      "paras": [
+       "The RBI did not comment. The next test is the January crude bill, which is priced on a Brent market that jumped about 6% this morning on reports of possible new US strikes on Iran."
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "name": "The Nation, Thailand (Oct 11, 2026)",
+      "url": "https://www.nationthailand.com/news/world/40072126"
+     },
+     {
+      "name": "OilPrice.com (Dec 1, 2026)",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Central-Bank-Rolls-Back-Special-Dollar-Supply-for-Oil-Refiners.html"
+     },
+     {
+      "name": "Bloomberg via Rigzone (Dec 31, 2026)",
+      "url": "https://www.rigzone.com/news/wire/top_indian_state_refiners_switch_to_open_market_for_dollars-31-dec-2026-185430-article/"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gas",
+   "segment": "Gas and LNG",
+   "setting": "Onshore",
+   "region": "United States",
+   "headline": "Producers see Henry Hub at $3.39 by end 2027, a year after expecting $4.30, Dallas Fed survey shows",
+   "text": "Executives at 116 oil and gas firms put Henry Hub at an average $3.39/MMBtu at the end of 2027 in the Dallas Fed's fourth quarter energy survey, with answers from $2.00 to $6.00, Rigzone reported on December 30. In the same survey a year ago, 110 firms expected $4.30 one year out. February futures traded at $2.721 early Thursday, down 0.98%.",
+   "why": "Prices fell for a third straight session on Wednesday on warm January forecasts, and NGI models a 94 Bcf storage withdrawal in today's EIA report. One E&P executive told the survey that price uncertainty makes it difficult to plan. February futures at $2.721 sit about $1.58 under the $4.30 last year's respondents expected a year out.",
+   "sources": [
+    {
+     "name": "Rigzone (Dec 30, 2026)",
+     "url": "https://www.rigzone.com/news/executives_predict_future_henry_hub_natgas_prices-30-dec-2026-185434-article/"
+    },
+    {
+     "name": "Natural Gas Intelligence (Dec 30, 2026)",
+     "url": "https://naturalgasintel.com/news/natural-gas-futures-limp-into-year-end-as-warm-forecasts-persist"
+    },
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   ]
+  },
+  {
+   "id": "waha",
+   "segment": "Midstream",
+   "setting": "Onshore",
+   "region": "Permian and San Juan basins",
+   "headline": "Waha gas falls to $1.505 as more San Juan supply moves west on El Paso's restored mainline",
+   "text": "Waha spot gas fell 44.5 cents to $1.505/MMBtu on Tuesday while El Paso San Juan averaged $2.065, widening San Juan's premium over Waha to 56.0 cents from 21.0 cents before Christmas, Natural Gas Intelligence reported on December 30. Flows through El Paso Natural Gas's North Mainline constraint averaged 1.60 Bcf/d on Sunday and Monday, up 13% from a week earlier, after capacity was restored.",
+   "why": "Waha's Tuesday spot price was about $1.22 under February Henry Hub futures as quoted early Thursday, so Permian gas still sells at a deep discount. The Bondad station constraint that carries San Juan gas rose 41% to 0.52 Bcf/d. More westbound capacity helps San Juan producers first.",
+   "sources": [
+    {
+     "name": "Natural Gas Intelligence (Dec 30, 2026)",
+     "url": "https://naturalgasintel.com/news/san-juan-natural-gas-premium-over-waha-widens-as-westbound-flows-rise"
+    },
+    {
+     "name": "OilPrice.com",
+     "url": "https://oilprice.com/oil-price-charts/"
+    }
+   ]
+  },
+  {
+   "id": "jupiter",
+   "segment": "Regulation",
+   "setting": "Power and data centers",
+   "region": "New Mexico",
+   "headline": "New Mexico data center gas line is cleared, but its power permit and a $6.3 billion expansion are not",
+   "text": "FERC's December 17 certificate lets Energy Transfer's Transwestern Pipeline build the Green Chile lateral, about 17.8 miles of 24 inch pipe in Dona Ana County, New Mexico, carrying up to 400,000 Dth/d to the Project Jupiter data center site. Green Chile Ventures holds all the capacity for 17.5 years, and the line must be in service within a year of the order. Organ Mountain News put the cost at $60.2 million.",
+   "why": "The gas supply is cleared; the power plant is not. Yucca Growth Infrastructure's state air permit for the site's generation is pending, with a status conference set for January 5. Comments on Transwestern's separate $6.3 billion Desert Southwest Expansion are due January 4. Oracle welcomed the FERC approval; New Mexico's attorney general has challenged the review.",
+   "sources": [
+    {
+     "name": "FERC (Dec 17, 2026)",
+     "url": "https://www.ferc.gov/news-events/news/ferc-approves-pipeline-projects-boost-supply-improve-reliability-and-lower-costs"
+    },
+    {
+     "name": "Organ Mountain News (Dec 27, 2026)",
+     "url": "https://organmountainnews.com/federal-regulators-approve-natural-gas-pipeline-for-project-jupiter"
+    },
+    {
+     "name": "Oil Monster (Dec 28, 2026)",
+     "url": "https://oilmonster.com/article/ferc-approves-60.2-million-green-chile-gas-pipeline-for-project-jupiter/8935"
+    }
+   ]
+  }
+ ],
+ "docket": [
+  {
+   "agency": "White House",
+   "action": "New strikes on Iran under consideration, The New York Times reported",
+   "date": "Reported Dec 30, 2026",
+   "status": "No decision, a US official told Axios",
+   "means": "WTI rose 6.08% to $81.00 by early Thursday.",
+   "source": {
+    "name": "OilPrice.com (Dec 31, 2026)",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html"
+   }
+  },
+  {
+   "agency": "Eni joint venture and Saipem",
+   "action": "Offshore EPCI award in Sub-Saharan Africa, about $3 billion",
+   "date": "Announced Dec 30, 2026",
+   "status": "Limited notice to proceed up to $600 million; balance subject to FID and approvals",
+   "means": "About five years of work; client, country and field not named.",
+   "source": {
+    "name": "World Oil (Dec 30, 2026)",
+    "url": "https://www.worldoil.com/news/2026/12/30/saipem-wins-3-billion-sub-saharan-africa-epci-contract/"
+   }
+  },
+  {
+   "agency": "Reserve Bank of India",
+   "action": "Indian Oil and Bharat Petroleum stop using the special dollar window",
+   "date": "Reported Dec 31, 2026",
+   "status": "In effect; Hindustan Petroleum unconfirmed",
+   "means": "About $10 billion a month of crude payments move to the open market.",
+   "source": {
+    "name": "Bloomberg via Rigzone (Dec 31, 2026)",
+    "url": "https://www.rigzone.com/news/wire/top_indian_state_refiners_switch_to_open_market_for_dollars-31-dec-2026-185430-article/"
+   }
+  },
+  {
+   "agency": "FERC",
+   "action": "Comments on Transwestern's $6.3 billion Desert Southwest Expansion (CP27-34-000)",
+   "date": "Due Jan 4, 2027",
+   "status": "Under review",
+   "means": "Separate from the approved Green Chile lateral.",
+   "source": {
+    "name": "Organ Mountain News (Dec 27, 2026)",
+    "url": "https://organmountainnews.com/federal-regulators-approve-natural-gas-pipeline-for-project-jupiter"
+   }
+  },
+  {
+   "agency": "New Mexico Environment Department",
+   "action": "Status conference on the air permit for Project Jupiter's power facility",
+   "date": "Jan 5, 2027",
+   "status": "Pending; hearing postponed from Dec 7",
+   "means": "The gas lateral is approved; the generation still needs this permit.",
+   "source": {
+    "name": "Organ Mountain News (Dec 27, 2026)",
+    "url": "https://organmountainnews.com/federal-regulators-approve-natural-gas-pipeline-for-project-jupiter"
+   }
+  },
+  {
+   "agency": "Houthi forces and Saudi led coalition",
+   "action": "Danger alert in Riyadh after a Houthi warning to leave Al Majdoul Tower",
+   "date": "Dec 30, 2026",
+   "status": "Coalition says it destroyed a ballistic missile; alert lifted after about 10 minutes",
+   "means": "Widens the threat beyond Saudi Red Sea ports.",
+   "source": {
+    "name": "Reuters via The Star (Dec 31, 2026)",
+    "url": "https://www.thestar.com.my/business/business-news/2026/12/31/oil-prices-up-5-after-report-that-us-is-weighing-new-iran-strikes"
+   }
+  },
+  {
+   "agency": "EIA",
+   "action": "Weekly Petroleum Status Report, week ended Dec 25",
+   "date": "Released Dec 30, 2026",
+   "status": "Published",
+   "means": "Crude stocks up 5.0 million barrels to 428.3 million against a 2.1 million draw expected; refinery use 97.3%.",
+   "source": {
+    "name": "Reuters via BOE Report (Dec 30, 2026)",
+    "url": "https://boereport.com/2026/12/30/us-crude-stocks-and-distillate-inventories-rise-gasoline-inventories-fall-eia-says/"
+   }
+  },
+  {
+   "agency": "Houthi forces",
+   "action": "Evacuation warning for seven Saudi Red Sea ports, including Jeddah, Yanbu and Jazan; claimed attacks on Najran, Jazan and a Yanbu pumping station",
+   "date": "Dec 29, 2026",
+   "status": "Claims not independently verified",
+   "means": "Threatens the Red Sea outlet for crude that bypasses Hormuz.",
+   "source": {
+    "name": "The Defense Post (Dec 30, 2026)",
+    "url": "https://thedefensepost.com/2026/12/30/houthis-saudi-energy-sites-ports/"
+   }
+  },
+  {
+   "agency": "UKMTO",
+   "action": "Tanker struck by a projectile at Aramco's Jazan refinery",
+   "date": "Dec 30, 2026",
+   "status": "Crew safe; no environmental impact",
+   "means": "The 400,000 b/d refinery was shut by a Houthi attack in July.",
+   "source": {
+    "name": "The National (Dec 30, 2026)",
+    "url": "https://www.thenationalnews.com/news/mena/2026/12/30/tanker-at-aramco-refinery-struck-by-projectile-ukmto-says/"
+   }
+  },
+  {
+   "agency": "NGL Energy Partners",
+   "action": "Sale of the Grand Mesa Pipeline business to an unnamed strategic buyer",
+   "date": "Announced Dec 29, 2026",
+   "status": "Expected to close Dec 29",
+   "means": "Completes about $500 million of sales and NGL's exit from crude logistics.",
+   "source": {
+    "name": "NGL Energy Partners via Yahoo Finance (Dec 29, 2026)",
+    "url": "https://finance.yahoo.com/energy/articles/ngl-energy-partners-lp-announces-113100912.html"
+   }
+  },
+  {
+   "agency": "Frontera Energy and Excelerate Energy",
+   "action": "Final agreements for an FSRU at Puerto Bahia, Colombia",
+   "date": "Reported Dec 29, 2026",
+   "status": "Operations expected February 2027",
+   "means": "Ecopetrol takes 126 MMcf/d of the 500 MMcf/d capacity at first.",
+   "source": {
+    "name": "OilPrice.com (Dec 29, 2026)",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Colombia-Turns-to-More-Imported-LNG-as-Domestic-Production-Falls.html"
+   }
+  },
+  {
+   "agency": "NYMEX",
+   "action": "January natural gas futures expire",
+   "date": "Dec 29, 2026",
+   "status": "Expired",
+   "means": "NGI said January climbed back above $3 before final settlement; February is now the front month.",
+   "source": {
+    "name": "Natural Gas Intelligence (Dec 29, 2026)",
+    "url": "https://naturalgasintel.com/news/bargain-buyers-send-off-january-natural-gas-futures-with-3-handle/"
+   }
+  },
+  {
+   "agency": "Pakistan LNG Limited",
+   "action": "Spot tender for one LNG cargo for Dec 30 to Jan 1 delivery",
+   "date": "Bids opened Dec 29, 2026",
+   "status": "No bids received",
+   "means": "At least the third failed round since November as spot prices stay high.",
+   "source": {
+    "name": "The Nation (Dec 29, 2026)",
+    "url": "https://www.nation.com.pk/29-Dec-2026/lng-supply-concerns-mount-another-tender-draws-bids"
+   }
+  },
+  {
+   "agency": "US military and White House",
+   "action": "Strikes on a naval shipyard and military facility in Havana",
+   "date": "Dec 28, 2026",
+   "status": "Trump says more steps are possible",
+   "means": "White House cited Gulf export lanes; oil settled lower.",
+   "source": {
+    "name": "Politico (Dec 28, 2026)",
+    "url": "https://www.politico.com/news/2026/12/28/trumps-cuba-strike-risk-u-s-energy-exports-01228439"
+   }
+  },
+  {
+   "agency": "Nakilat",
+   "action": "LNG carrier Bu Samra struck by unidentified objects in the Strait of Hormuz",
+   "date": "Dec 28, 2026; disclosed Dec 29",
+   "status": "Damaged; crew unhurt",
+   "means": "Second Qatari LNG carrier hit this month after a Dec 15 incident.",
+   "source": {
+    "name": "Al Arabiya (Dec 29, 2026)",
+    "url": "https://english.alarabiya.net/News/middle-east/2026/12/29/qatari-lng-carrier-hit-by-unidentified-objects-in-strait-of-hormuz"
+   }
+  },
+  {
+   "agency": "UKMTO and US military",
+   "action": "Two tankers struck near Oman; US says it destroyed an Iranian sea drone suspected of laying mines",
+   "date": "Dec 28, 2026",
+   "status": "Reported",
+   "means": "Brent rose about 1% Tuesday morning.",
+   "source": {
+    "name": "Reuters via Offshore Engineer (Dec 29, 2026)",
+    "url": "https://www.oedigital.com/news/545378-oil-climbs-as-fresh-tanker-attacks-fuel-supply-fears"
+   }
+  },
+  {
+   "agency": "US Department of Energy",
+   "action": "Strategic Petroleum Reserve at 255.7 million barrels",
+   "date": "Reported Dec 28, 2026",
+   "status": "Lowest in records back to 1982",
+   "means": "About 13 million barrels of the US IEA pledge left; returns start early 2027.",
+   "source": {
+    "name": "The Company Chronicle (Dec 28, 2026)",
+    "url": "https://thecompanychronicle.com/story/strategic-petroleum-reserve-255-7-million-lowest-1982-december-28-2026"
+   }
+  },
+  {
+   "agency": "LNG Alliance and Seatrium",
+   "action": "EPCIC award for two FLNG process barges for Amigo LNG, more than $2.3 billion",
+   "date": "Announced Dec 29, 2026",
+   "status": "Awarded; FID not yet taken",
+   "means": "6 Mtpa in Guaymas, Sonora; delivery Q4 2029.",
+   "source": {
+    "name": "Offshore Engineer (Dec 29, 2026)",
+    "url": "https://www.oedigital.com/news/545382-seatrium-secures-2-3b-contract-for-mexico-s-amigo-lng-project"
+   }
+  },
+  {
+   "agency": "New Fortress Energy",
+   "action": "Restart of FLNG 1 off Altamira, Mexico",
+   "date": "Online Dec 24; announced Dec 28, 2026",
+   "status": "Producing; commissioning continues",
+   "means": "1.4 Mtpa; offline since a turbine failure in September.",
+   "source": {
+    "name": "Offshore Engineer (Dec 29, 2026)",
+    "url": "https://www.oedigital.com/news/545380-new-fortress-energy-restarts-flng-production-offshore-mexico"
+   }
+  },
+  {
+   "agency": "ICE",
+   "action": "February Brent futures expire",
+   "date": "Dec 30, 2026",
+   "status": "Expired",
+   "means": "March is now the front month; it traded at $89.41 early Thursday.",
+   "source": {
+    "name": "OilPrice.com",
+    "url": "https://oilprice.com/oil-price-charts/"
+   }
+  },
+  {
+   "agency": "EIA",
+   "action": "Weekly Natural Gas Storage Report, week ended Dec 25",
+   "date": "Due Dec 31, 2026",
+   "status": "Scheduled",
+   "means": "NGI models a 94 Bcf withdrawal; an earlier Reuters poll had 78 Bcf.",
+   "source": {
+    "name": "Natural Gas Intelligence (Dec 30, 2026)",
+    "url": "https://naturalgasintel.com/news/natural-gas-futures-limp-into-year-end-as-warm-forecasts-persist"
+   }
+  },
+  {
+   "agency": "BP and United Steelworkers",
+   "action": "Talks over the lockout at the 435,000 b/d Whiting refinery",
+   "date": "Resume Jan 4, 2027",
+   "status": "Lockout in its tenth month",
+   "means": "No operational disruption reported.",
+   "source": {
+    "name": "DTN (Dec 28, 2026)",
+    "url": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2026/12/28/crude-futures-dip-geopolitical-risks"
+   }
+  },
+  {
+   "agency": "US Vice President and Treasury",
+   "action": "Invitation to Iran for direct talks, signed by JD Vance and Scott Bessent",
+   "date": "Sent early Dec 2026; reported Dec 27",
+   "status": "Iran said Dec 28 it will not negotiate unless sanctions are lifted and the naval blockade ends",
+   "means": "Iran says Hormuz restrictions stay until its conditions are met.",
+   "source": {
+    "name": "Reuters via Euronext (Dec 28, 2026)",
+    "url": "https://live.euronext.com/en/financial-news/oil-prices-settle-lower-shaking-us-strike-cuba"
+   }
+  },
+  {
+   "agency": "UKMTO",
+   "action": "Tanker hit by a projectile 18 nautical miles northeast of Khasab, Oman, inbound through Hormuz",
+   "date": "Dec 27, 2026",
+   "status": "Crew safe; attacker not identified",
+   "means": "Follows UKMTO reports off Oman on Dec 24 and off Jubail on Dec 25.",
+   "source": {
+    "name": "Sabq (Dec 28, 2026)",
+    "url": "https://sabq.org/en/article/tanker-struck-by-unidentified-projectile-northeast-of-omans-khasab"
+   }
+  },
+  {
+   "agency": "Middle East producers and Asian refiners",
+   "action": "2027 term crude contracts",
+   "date": "Due by Dec 31, 2026",
+   "status": "Talks continuing",
+   "means": "Buyers want penalty free cancellation and logistics changes.",
+   "source": {
+    "name": "Bloomberg via Rigzone (Dec 28, 2026)",
+    "url": "https://www.rigzone.com/news/wire/asian_importers_seek_stronger_oil_contract_safeguards-28-dec-2026-185407-article/"
+   }
+  },
+  {
+   "agency": "Swiss government",
+   "action": "Guarantee of up to CHF 50 million for Naftogaz gas imports",
+   "date": "Reported Dec 28, 2026",
+   "status": "Approved; usable until 2028",
+   "means": "First supply agreed with Axpo Solutions.",
+   "source": {
+    "name": "Rigzone (Dec 28, 2026)",
+    "url": "https://www.rigzone.com/news/switzerland_provides_guarantee_to_help_ukraine_buy_gas-28-dec-2026-185406-article/"
+   }
+  },
+  {
+   "agency": "Pakistan Refinery Limited",
+   "action": "Restart of the 50,000 b/d Karachi refinery after a Dec 18 fire",
+   "date": "Dec 27, 2026",
+   "status": "Operating; disclosed to the PSX Dec 28",
+   "means": "Platformer, hydrotreater and isomerisation units were also shut.",
+   "source": {
+    "name": "Energy Update (Dec 28, 2026)",
+    "url": "https://www.energyupdate.com.pk/pakistan-refinery-resumes-operations-nine-days-after-fire-incident/"
+   }
+  },
+  {
+   "agency": "Mercuria Energy Group",
+   "action": "Appoints former BP chief executive Murray Auchincloss to a new chairman role",
+   "date": "Reported Dec 24 to 27, 2026",
+   "status": "Takes up the role in the new year, per a source",
+   "means": "Mercuria plans a trading joint venture with Eni next year.",
+   "source": {
+    "name": "Bloomberg via Rigzone (Dec 27, 2026)",
+    "url": "https://www.rigzone.com/news/wire/former_bp_ceo_joins_mercuria_as_chair-27-dec-2026-185404-article/"
+   }
+  },
+  {
+   "agency": "Trans Mountain Corp., Alberta and Pembina",
+   "action": "Pacific Link proposal to the federal major projects office",
+   "date": "Due January 2027",
+   "status": "Planned",
+   "means": "About 1 million b/d; C$35.2 billion to C$47.3 billion; conditions expected Sep 2027.",
+   "source": {
+    "name": "Canadian Press via BOE Report (Dec 27, 2026)",
+    "url": "https://boereport.com/2026/12/27/the-key-milestones-coming-down-the-pipe-in-2027-for-canadas-energy-patch"
+   }
+  },
+  {
+   "agency": "Canada Energy Regulator",
+   "action": "Hearings on the Trans Mountain expansion, 210,000 b/d",
+   "date": "January 2027; legal deadline Apr 13, 2027",
+   "status": "Scheduled",
+   "means": "C$3.97 billion; decision may slip to 2H 2027 over power costs.",
+   "source": {
+    "name": "Canadian Press via BOE Report (Dec 27, 2026)",
+    "url": "https://boereport.com/2026/12/27/the-key-milestones-coming-down-the-pipe-in-2027-for-canadas-energy-patch"
+   }
+  },
+  {
+   "agency": "Panama Canal Authority",
+   "action": "Neopanamax maximum draft cut to 49 feet (advisory A-44-2026)",
+   "date": "Effective Dec 27, 2026",
+   "status": "In force",
+   "means": "Down from 50 feet; slots may fall to 32 a day in January or February.",
+   "source": {
+    "name": "Panama Canal Authority (Dec 2, 2026)",
+    "url": "https://pancanal.com/en/the-panama-canal-announces-draft-adjustment-as-part-of-its-operational-water-strategy/"
+   }
+  },
+  {
+   "agency": "UKMTO",
+   "action": "Tanker hit by a projectile 66 nautical miles northeast of Jubail",
+   "date": "Dec 25, 2026",
+   "status": "Fire out, crew safe; attacker not identified",
+   "means": "Third tanker attack warning in the northern Gulf since Dec 22.",
+   "source": {
+    "name": "Sabq (Dec 25, 2026)",
+    "url": "https://sabq.org/en/article/tanker-struck-by-unknown-projectile-northeast-of-jubail-fire-extinguished-and"
+   }
+  },
+  {
+   "agency": "EXG, Gulf Energy Maritime and regulators",
+   "action": "EXG's purchase of 51% of Gulf Energy Maritime at an $875 million valuation",
+   "date": "Agreed Dec 23, 2026",
+   "status": "Pending approvals; close expected late Q1 2027",
+   "means": "18 product and chemical tankers, growing to 28 by 2029.",
+   "source": {
+    "name": "Gulf News (Dec 23, 2026)",
+    "url": "https://gulfnews.com/business/markets/abu-dhabis-exg-to-acquire-51-stake-in-dubai-taker-operator-at-dh32-billion-valuation-1.500793746"
+   }
+  },
+  {
+   "agency": "EPA",
+   "action": "Proposal to add obligations equal to 770 million RINs for 2025 small refinery exemptions",
+   "date": "Proposed Oct 14, 2026",
+   "status": "Pending final rule",
+   "means": "Split between 2026 and 2027, or all in 2027.",
+   "source": {
+    "name": "S&P Global (Dec 11, 2026)",
+    "url": "https://www.spglobal.com/energy/en/news-research/latest-news/refined-products/121126-us-house-passes-farm-bill-allowing-year-round-ethanol-sales-nationwide"
+   }
+  },
+  {
+   "agency": "Russia Finance Ministry",
+   "action": "December and full year 2026 oil and gas revenue",
+   "date": "Due Jan 13, 2027",
+   "status": "Scheduled",
+   "means": "Reuters calculations point to 7.94 trillion rubles for 2026, 11% under budget.",
+   "source": {
+    "name": "Reuters via Baird Maritime (Dec 23, 2026)",
+    "url": "https://www.bairdmaritime.com/shipping/tankers/price-surge-cant-save-russias-oil-and-gas-revenue-from-hitting-six-year-low"
+   }
+  },
+  {
+   "agency": "United States, Russia and Ukraine",
+   "action": "US brokered 48 hour Christmas truce",
+   "date": "Dec 23 to 25, 2026",
+   "status": "Expired; Russia struck Kyiv about an hour later",
+   "means": "Two more 48 hour pauses due, the last ending Jan 8; energy targets not specified.",
+   "source": {
+    "name": "Kyiv Independent (Dec 26, 2026)",
+    "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
+   }
+  },
+  {
+   "agency": "Monitoring Analytics (PJM market monitor)",
+   "action": "Recommends PJM stop connecting large data center loads when capacity is short",
+   "date": "Reported Dec 23, 2026",
+   "status": "Recommendation; no PJM response reported",
+   "means": "Latest capacity auction cleared 16 GW short of the reliability requirement.",
+   "source": {
+    "name": "OilPrice.com (Dec 23, 2026)",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/PJM-Watchdog-Wants-Data-Center-Hookups-Stopped-Immediately.html"
+   }
+  },
+  {
+   "agency": "US Embassy to Belgium",
+   "action": "Plan to sell $45 billion of US LNG to Europe over 13 years and back a US bid to replace Novatek at Zeebrugge",
+   "date": "Reported Dec 24, 2026",
+   "status": "Announcement expected in the coming days",
+   "means": "Aims to fill the gap left by the EU ban on Russian LNG from Jan 1.",
+   "source": {
+    "name": "Reuters via BOE Report (Dec 24, 2026)",
+    "url": "https://boereport.com/2026/12/24/us-plans-45-billion-in-lng-sales-to-europe-over-next-13-years-ft-says/"
+   }
+  },
+  {
+   "agency": "POSCO International and Harbour Energy",
+   "action": "$120 million purchase of Harbour's Andaman II, Central Andaman and South Andaman interests",
+   "date": "Signed Dec 23, 2026",
+   "status": "Pending Indonesian approval; close targeted Q2 2027",
+   "means": "Harbour exits Southeast Asia; POSCO plans piped gas from 2029.",
+   "source": {
+    "name": "Baird Maritime (Dec 23, 2026)",
+    "url": "https://www.bairdmaritime.com/shipping/tankers/gas/posco-harbour-indonesia-gas-deal"
+   }
+  },
+  {
+   "agency": "FERC, New York PSC, HSR and XPLR unitholders",
+   "action": "Ares fund's acquisition of XPLR Infrastructure at $11 a unit",
+   "date": "Signed Dec 24, 2026",
+   "status": "Pending; 45 day go shop; close expected Q2 2027",
+   "means": "Ares fund to hold about 70% of the operating partnership, NextEra 30%.",
+   "source": {
+    "name": "MarketScreener (Dec 24, 2026)",
+    "url": "https://www.marketscreener.com/news/ares-infrastructure-equity-fund-managed-by-ares-management-corporation-entered-into-a-definitive-agr-ce7959dbdb8cf12d"
+   }
+  },
+  {
+   "agency": "UKMTO",
+   "action": "Two anchored tankers struck off Oman, one with casualties",
+   "date": "Dec 24, 2026",
+   "status": "Attacker not identified",
+   "means": "Attacks reach anchorages and transfer areas outside the strait.",
+   "source": {
+    "name": "Cornerstone Futures (Dec 24, 2026)",
+    "url": "https://www.cornerstonefuturesllc.com/post/morning-highlights-brent-holds-above-90-into-christmas-as-tanker-attacks-reach-the-transfer-hubs"
+   }
+  },
+  {
+   "agency": "XRG and Woodside Energy",
+   "action": "Sale of 10.67% of the Browse joint venture to XRG for up to $400 million",
+   "date": "Announced Dec 24, 2026",
+   "status": "Agreed; completion expected 2027, subject to approvals",
+   "means": "$225 million base, $175 million after first LNG if FID comes by Jun 30, 2032.",
+   "source": {
+    "name": "Gulf News (Dec 24, 2026)",
+    "url": "https://gulfnews.com/business/xrg-to-acquire-woodsides-1067-browse-interest-deepening-australian-lng-position-1.500794662"
+   }
+  },
+  {
+   "agency": "South Bow and PetroChina",
+   "action": "South Bow's $920 million purchase of PetroChina's 50% of Grand Rapids Pipeline",
+   "date": "Agreed Dec 17, 2026",
+   "status": "Pending; close expected Q1 2027",
+   "means": "Settles all litigation and arbitration over ownership.",
+   "source": {
+    "name": "Canadian Press via BOE Report",
+    "url": "https://boereport.com/2026/12/17/south-bow-to-acquire-50-per-cent-interest-in-alberta-pipeline-from-petrochina/"
+   }
+  },
+  {
+   "agency": "Glenfarne",
+   "action": "Final investment decision on Texas LNG at Brownsville",
+   "date": "Expected Q1 2027",
+   "status": "Pending; Centalion offtake raised to 1.5 Mt/y",
+   "means": "Early work is under way.",
+   "source": {
+    "name": "Natural Gas Intelligence",
+    "url": "https://naturalgasintel.com/news/texas-lng-eyes-early-2027-fid-as-centalion-triples-offtake-commitment"
+   }
+  },
+  {
+   "agency": "New Brunswick government",
+   "action": "Review of the natural gas fracking moratorium in place since 2014",
+   "date": "Extended to Mar 31, 2027",
+   "status": "Under review",
+   "means": "Six town halls and two virtual sessions planned.",
+   "source": {
+    "name": "BOE Report daily wrap (Dec 17, 2026)",
+    "url": "https://boereport.com/2026/12/17/boe-report-daily-wrap-building-canada-strong-act-becomes-law-kelt-unveils-2027-capital-budget-and-waseca-oil-production-surges-fivefold/"
+   }
+  },
+  {
+   "agency": "Expro shareholders, antitrust and foreign investment regulators",
+   "action": "Expro's $3.5 billion purchase of Baker Hughes' Subsea and Surface Pressure Systems business",
+   "date": "Announced Dec 13, 2026",
+   "status": "Pending; close expected 2H 2027",
+   "means": "Baker Hughes would own about 47% of Expro and name three of seven directors.",
+   "source": {
+    "name": "Baker Hughes release (SEC 8-K)",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001701605/000121390026129095/ea031529101ex99-2.htm"
+   }
+  },
+  {
+   "agency": "Texas Commission on Environmental Quality",
+   "action": "Draft permits for treated produced water discharges by NGL, Western Midstream and Texas Pacific Water Resources",
+   "date": "Released week of Dec 7, 2026",
+   "status": "30 day comment period; public meetings in January",
+   "means": "Up to about 33.7 million gallons a day combined into waters feeding the Pecos River.",
+   "source": {
+    "name": "Inside Climate News",
+    "url": "https://insideclimatenews.org/news/11122026/texas-oilfield-waste-discharge-permits/"
+   }
+  },
+  {
+   "agency": "UK government and regulators",
+   "action": "BP's sale of its UK North Sea business to Serica Energy, up to $3.6 billion",
+   "date": "Agreed Dec 13, 2026",
+   "status": "Pending approvals; close expected by end of 2027",
+   "means": "About 80,000 boe/d and 1,000 staff move to Serica; BP keeps the Andrew hub.",
+   "source": {
+    "name": "World Oil",
+    "url": "https://www.worldoil.com/news/2026/12/13/bp-to-sell-north-sea-business-to-serica-energy-for-up-to-3-6-billion/"
+   }
+  },
+  {
+   "agency": "British Columbia Ministry of Energy",
+   "action": "New oil and gas royalty framework",
+   "date": "Announced Dec 11, 2026; effective Jan 1, 2027",
+   "status": "Announced",
+   "means": "5% minimum during cost recovery, then 5% to 40% depending on price.",
+   "source": {
+    "name": "Canadian Press via BOE Report",
+    "url": "https://boereport.com/2026/12/11/oil-and-gas-royalties-in-b-c-to-go-up-as-prices-rise-under-new-system/"
+   }
+  },
+  {
+   "agency": "EPA Region 5",
+   "action": "Draft permits for changes to ADM's Decatur carbon storage operation (EPA-R05-OW-2026-10297)",
+   "date": "Comment period opened by Dec 10, 2026",
+   "status": "Open for public comment",
+   "means": "Could support CO2 storage for the Broadwing gas plant; follows a 2024 leak and 2025 compliance order.",
+   "source": {
+    "name": "WAND",
+    "url": "https://www.wandtv.com/2026/12/10/epa-opens-public-comment-adm-carbon-storage-proposal-decatur/"
+   }
+  },
+  {
+   "agency": "Greenfire Resources shareholders",
+   "action": "Special meeting on Strathcona Resources' acquisition of Greenfire",
+   "date": "Jan 12, 2027",
+   "status": "Founder Robert Logan opposes the terms",
+   "means": "Logan says the deal values Greenfire at about C$2.7 to 2.9 billion and that no market check was run.",
+   "source": {
+    "name": "Robert Logan release (CNW) via BOE Report",
+    "url": "https://boereport.com/2026/12/11/strathcona-is-acquiring-greenfire-on-the-cheap/"
+   }
+  },
+  {
+   "agency": "Shell",
+   "action": "Sale of a majority stake in the idled Convent refinery",
+   "date": "Reported Dec 9, 2026",
+   "status": "Final bids due in December; Shell says nothing is confirmed",
+   "means": "Could return 211,000 b/d to service; restart cost put at $1 to $1.5 billion by one source.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/09/shell-in-talks-with-buyers-looking-to-restart-idled-louisiana-refinery-sources-say/"
+   }
+  },
+  {
+   "agency": "Kinder Morgan board",
+   "action": "2027 budget: $4.4 billion discretionary spending",
+   "date": "Vote in January 2027",
+   "status": "Preliminary; fourth quarter results expected Jan 20",
+   "means": "Adjusted EPS of $1.50 and a $1.21 annual dividend.",
+   "source": {
+    "name": "Kinder Morgan (Business Wire)",
+    "url": "https://www.financialcontent.com/article/bizwire-2026-12-8-kinder-morgan-announces-2027-financial-outlook"
+   }
+  },
+  {
+   "agency": "FERC",
+   "action": "Southern Natural Gas Southeast Connector, $7.6 billion",
+   "date": "Pre filing planned Q4 2026",
+   "status": "Not yet certificated; application due Q3 2027",
+   "means": "Up to 2.6 Bcf/d and about 470 miles; another 1 Bcf/d under discussion.",
+   "source": {
+    "name": "Kinder Morgan Southeast Connector fact sheet",
+    "url": "https://www.kindermorgan.com/getattachment/b5350ca3-5ceb-4b3b-bb90-3caf41110bd2/11-06-26-Southeast-Connector-Fact-Sheet.pdf?lang=en-US"
+   }
+  },
+  {
+   "agency": "White House and New York",
+   "action": "Williams' Constitution Pipeline, 125 miles",
+   "date": "Expert report filed Dec 16, 2026",
+   "status": "Pending; Earthjustice says it will not lower New York costs",
+   "means": "Would carry Pennsylvania gas into New York.",
+   "source": {
+    "name": "OK Energy Today",
+    "url": "https://okenergytoday.com/2026/12/groups-argue-williams-cos-pipeline-wont-lower-utility-costs-in-new-york/"
+   }
+  },
+  {
+   "agency": "FERC",
+   "action": "WBI Energy application for the Bakken East pipeline",
+   "date": "Filed Dec 3, 2026",
+   "status": "Pending",
+   "means": "1.4 Bcf/d, about 350 miles, $2.8 to $3.1 billion; phase one late 2029.",
+   "source": {
+    "name": "MDU Resources",
+    "url": "https://www.prnewswire.com/news-releases/wbi-energy-files-ferc-application-for-bakken-east-pipeline-project-302957227.html"
+   }
+  },
+  {
+   "agency": "Competition Bureau (Canada)",
+   "action": "Ovintiv's C$1.7 billion purchase of CSV Midstream Solutions from Northleaf",
+   "date": "Announced Dec 7, 2026",
+   "status": "Pending; cannot close before Jan 4, 2027",
+   "means": "Five processing plants and one compression facility, 650 MMcf/d gross; close expected in Q1 2027.",
+   "source": {
+    "name": "Ovintiv",
+    "url": "https://investor.ovintiv.com/2026-12-07-Ovintiv-Announces-Agreement-to-Acquire-CSV-Midstream-Solutions-Corp"
+   }
+  },
+  {
+   "agency": "Regulators and BKV",
+   "action": "BKV's $2 billion purchase of SM Energy's remaining South Texas assets",
+   "date": "Announced Dec 7, 2026",
+   "status": "Pending; close expected Q1 2027; Banpu committed $300 million of convertible preferred to fund it",
+   "means": "About 46,000 boe/d in Webb and Dimmit counties; BKV is selling $475 million of stock.",
+   "source": {
+    "name": "BKV release via Finviz",
+    "url": "https://finviz.com/news/434282/bkv-corporation-announces-300-million-series-a-mandatory-convertible-preferred-stock-investment-by-banpu"
+   }
+  },
+  {
+   "agency": "California Public Utilities Commission",
+   "action": "Proposed decision allowing Rockpoint Gas Storage to take control of Wild Goose and Lodi storage",
+   "date": "Issued by Dec 7, 2026",
+   "status": "Proposed; final vote expected at the next regular meeting",
+   "means": "The application was unopposed; Rockpoint owns about 283 Bcf of storage across six facilities.",
+   "source": {
+    "name": "Rockpoint Gas Storage via BOE Report",
+    "url": "https://boereport.com/2026/12/07/rockpoint-gas-storage-inc-announces-receipt-of-proposed-decision-by-california-public-utilities-commission-regarding-potential-future-acquisition-of-controlling-interest-in-wild-goose-and-lodi/"
+   }
+  },
+  {
+   "agency": "QatarEnergy",
+   "action": "Force majeure on LNG supply declared in March; North Field South and West delayed",
+   "date": "Stated Dec 5, 2026",
+   "status": "In force; extended as shipping conditions require",
+   "means": "North Field East start still expected in the first half of 2027; two Ras Laffan trains back by mid to late 2029.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/05/hormuz-disruption-to-delay-qatars-north-field-expansion-minister-says/"
+   }
+  },
+  {
+   "agency": "Capital Power shareholders and regulators",
+   "action": "Apollo Funds and CPP Investments acquisition of Capital Power, C$85 a share",
+   "date": "Announced Dec 3, 2026",
+   "status": "Pending",
+   "means": "Expected to close in the second half of 2027.",
+   "source": {
+    "name": "Reuters via BOE Report",
+    "url": "https://boereport.com/2026/12/03/apollo-funds-cpp-investments-to-buy-capital-power-in-9-8-billion-deal/"
+   }
+  },
+  {
+   "agency": "European Union",
+   "action": "Ban on Russian LNG under existing long term contracts",
+   "date": "From Jan 1, 2027",
+   "status": "Starts Friday; last Yamal cargoes due by Dec 31",
+   "means": "Novak puts the EU's loss at 25 to 30 bcm a year; EU storage was 54.84% on Dec 27.",
+   "source": {
+    "name": "OilPrice.com (Dec 28, 2026)",
+    "url": "https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.html"
+   }
+  },
+  {
+   "agency": "FTC/DOJ (HSR) and Kinetik shareholders",
+   "action": "Targa Resources' $13.3 billion acquisition of Kinetik",
+   "date": "Announced Nov 30, 2026",
+   "status": "Pending",
+   "means": "Needs the HSR waiting period to end and a Kinetik vote; close expected in Q1 2027.",
+   "source": {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/company-news/targa-resources-to-acquire-kinetik-in-133b-cashstock-deal-93CH-5055353"
+   }
+  },
+  {
+   "agency": "US Treasury (OFAC) and DFC",
+   "action": "Sale of Lukoil International to a consortium led by Eldridge",
+   "date": "Agreed Nov 25, 2026",
+   "status": "Agreement reached; OFAC review before and after closing",
+   "means": "Securities swap worth about $10 billion; DFC to hold 17.5%; officials say over $3.5 billion for the US; closing could take a year.",
+   "source": {
+    "name": "AP via Transport Topics",
+    "url": "https://ttnews.com/articles/us-deal-assets-russia-lukoil"
+   }
+  },
+  {
+   "agency": "Norway Ministry of Energy",
+   "action": "Approval of Vår Energi's purchase of ConocoPhillips Skandinavia and the Teesside operator",
+   "date": "Agreed Nov 23, 2026",
+   "status": "Pending approval",
+   "means": "Closing expected by the end of the first quarter of 2027.",
+   "source": {
+    "name": "ConocoPhillips release",
+    "url": "https://www.conocophillips.com/news-media/story/conocophillips-announces-agreement-to-sell-norway-business-and-teesside-asset-to-var-energi-2/"
+   }
+  },
+  {
+   "agency": "NUPRC (Nigeria)",
+   "action": "2026 licensing round, 40 blocks",
+   "date": "Registration until Jan 15, 2027",
+   "status": "Open",
+   "means": "Pre-bid conference in Lagos on December 16.",
+   "source": {
+    "name": "BusinessDay",
+    "url": "https://businessday.ng/energy/article/nuprc-opens-portal-for-2026-oil-bid-round-as-40-blocks-go-on-offer/"
+   }
+  },
+  {
+   "agency": "BOEM",
+   "action": "Next Gulf of America lease sale required under the One Big Beautiful Bill Act",
+   "date": "By Mar 15, 2027",
+   "status": "Required by statute",
+   "means": "The law calls for at least two Gulf sales a year through 2039, by March 15 and August 15.",
+   "source": {
+    "name": "boem.gov",
+    "url": "https://www.boem.gov/oil-gas-energy/leasing/proposed-nos-bbg-3"
+   }
+  },
+  {
+   "agency": "FERC",
+   "action": "Blanket authorization program for LNG plants (RM26-2-001)",
+   "date": "Proposed Oct 15, 2026",
+   "status": "Comment period closed Dec 21",
+   "means": "60 or 90 day prior notice for in footprint growth and new trains, tanks or berths.",
+   "source": {
+    "name": "Beatty & Wozniak",
+    "url": "https://www.bwenergylaw.com/blog/2026/11/cos-face-uncertainty-over-parallel-updates-to-lng-rules/"
+   }
+  },
+  {
+   "agency": "PHMSA",
+   "action": "Revision of LNG safety rules, 49 CFR Part 193 (PHMSA-2019-0091)",
+   "date": "Proposed Oct 28, 2026",
+   "status": "Comments now due Jan 19, 2027, extended Dec 14",
+   "means": "Adopts newer industry standards; PHMSA granted 15 of the 30 extra days requested.",
+   "source": {
+    "name": "Federal Register via Justia",
+    "url": "https://regulations.justia.com/regulations/fedreg/2026/12/14/2026-25324.html"
+   }
+  }
+ ],
+ "basins": [
+  {
+   "name": "Cushing",
+   "setting": "Storage",
+   "line": "EIA: 39,000 bbl draw.",
+   "source": {
+    "name": "Reuters via BOE Report (Dec 30, 2026)",
+    "url": "https://boereport.com/2026/12/30/us-crude-stocks-and-distillate-inventories-rise-gasoline-inventories-fall-eia-says/"
+   }
+  },
+  {
+   "name": "US Gulf Coast",
+   "setting": "Exports",
+   "line": "Exports 3.9M b/d, down 85k.",
+   "source": {
+    "name": "Reuters via BOE Report (Dec 30, 2026)",
+    "url": "https://boereport.com/2026/12/30/us-crude-stocks-and-distillate-inventories-rise-gasoline-inventories-fall-eia-says/"
+   }
+  },
+  {
+   "name": "Waha, Permian",
+   "setting": "Gas",
+   "line": "Spot $1.505, down 44.5 cents.",
+   "source": {
+    "name": "Natural Gas Intelligence (Dec 30, 2026)",
+    "url": "https://naturalgasintel.com/news/san-juan-natural-gas-premium-over-waha-widens-as-westbound-flows-rise"
+   }
+  },
+  {
+   "name": "San Juan Basin",
+   "setting": "Gas",
+   "line": "Premium over Waha 56 cents.",
+   "source": {
+    "name": "Natural Gas Intelligence (Dec 30, 2026)",
+    "url": "https://naturalgasintel.com/news/san-juan-natural-gas-premium-over-waha-widens-as-westbound-flows-rise"
+   }
+  },
+  {
+   "name": "Dona Ana County, NM",
+   "setting": "Data center gas",
+   "line": "Green Chile lateral cleared.",
+   "source": {
+    "name": "Organ Mountain News (Dec 27, 2026)",
+    "url": "https://organmountainnews.com/federal-regulators-approve-natural-gas-pipeline-for-project-jupiter"
+   }
+  },
+  {
+   "name": "Strait of Hormuz",
+   "setting": "Offshore",
+   "line": "Iran claims seven tanker fires.",
+   "source": {
+    "name": "OilPrice.com (Dec 31, 2026)",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html"
+   }
+  }
+ ],
+ "leader": {
+  "week_of": "Week of December 28, 2026",
+  "name": "Murray Auchincloss",
+  "role": "Incoming chairman, Mercuria Energy Group; former chief executive, BP",
+  "summary": "Auchincloss, who ran BP from early 2024 until December 2025, is set to become chairman of commodity trader Mercuria in the new year, in a newly created role, Bloomberg and Reuters reported. His advisory role at BP ends this month.",
+  "path": "A Canadian from Calgary with a finance degree from the University of Calgary and the CFA charter, he started with Amoco Canada in 1992 and joined BP through the 1998 Amoco merger. He worked in London and Houston, ran the group chief executive's office for Bob Dudley from 2010 to 2013, and became chief financial officer in July 2020. He took over as interim chief executive when Bernard Looney left in September 2023 and was confirmed in January 2024. Under pressure from Elliott Management he turned BP back toward oil and gas, then stepped down on December 18, 2025, when BP named Woodside's Meg O'Neill to succeed him.",
+  "why": "Mercuria's profit rose 122% to $2.01 billion in the nine months to June, Bloomberg reported, and the trader is expanding physical volumes, moving into metals and processing assets, and plans a trading joint venture with Eni next year. Two senior hires, Steve Hill from Shell and Nick O'Kane from Macquarie, left this year after short stints. Co-founders Marco Dunand and Daniel Jaeggi remain chief executive and president.",
+  "sources": [
+   {
+    "name": "Bloomberg via Rigzone (Dec 27, 2026)",
+    "url": "https://www.rigzone.com/news/wire/former_bp_ceo_joins_mercuria_as_chair-27-dec-2026-185404-article/"
+   },
+   {
+    "name": "Reuters via Euronext (Dec 24, 2026)",
+    "url": "https://live.euronext.com/en/financial-news/former-bp-chief-auchincloss-set-chair-trading-house-mercuria-sources-say"
+   },
+   {
+    "name": "Journal of Petroleum Technology (Jan 17, 2024)",
+    "url": "https://jpt.spe.org/bp-confirms-murray-as-ceo"
+   },
+   {
+    "name": "World Oil (Oct 29, 2023)",
+    "url": "https://worldoil.com/news/2023/10/29/bp-s-quarterly-results-bring-quiet-canadian-interim-ceo-into-spotlight-after-looney-s-suprise-resignation/"
+   },
+   {
+    "name": "BP (Dec 17, 2025)",
+    "url": "https://www.bp.com/en/global/corporate/news-and-insights/press-releases/bp-plc-announces-leadership-transition.html"
+   },
+   {
+    "name": "Irish Times (Dec 18, 2025)",
+    "url": "https://www.irishtimes.com/business/2025/12/18/bp-replaces-ceo-after-less-than-two-years"
+   }
+  ]
+ },
+ "events": [
+  {
+   "when": "Feb 2 to 4, 2027",
+   "name": "SPE Hydraulic Fracturing Technology Conference",
+   "where": "The Woodlands, Texas",
+   "note": "Completions and frac technology",
+   "url": "https://www.spe-events.org/hydraulicfracturing/about-the-conference"
+  },
+  {
+   "when": "Feb 3 to 5, 2027",
+   "name": "NAPE Summit",
+   "where": "Houston",
+   "note": "The upstream deal floor",
+   "url": "https://napeexpo.com/summit/exhibit"
+  },
+  {
+   "when": "Feb 8 to 11, 2027",
+   "name": "Produced Water Society 37th Annual Conference",
+   "where": "Sugar Land, Texas",
+   "note": "Water handling, disposal, reuse and minerals",
+   "url": "https://producedwatersociety.com/"
+  },
+  {
+   "when": "Mar 8 to 12, 2027",
+   "name": "CERAWeek by S&P Global",
+   "where": "Houston",
+   "note": "Executive conference; dates as listed by the organizer",
+   "url": "https://baxtel.com/events/ceraweek-2027"
+  },
+  {
+   "when": "May 3 to 5, 2027",
+   "name": "OTC with URTeC",
+   "where": "NRG Park, Houston",
+   "note": "Offshore and unconventional technology, co-located",
+   "url": "https://otcnet.org/"
+  },
+  {
+   "when": "Jun 6, 2027",
+   "name": "43rd OPEC and non-OPEC Ministerial Meeting",
+   "where": "OPEC+ ministers",
+   "note": "Decision on 2027 production levels, or earlier",
+   "url": "https://upstox.com/news/business-news/latest-updates/opec-fails-to-agree-on-2027-output-levels-defers-decision-to-june/article-204138"
+  },
+  {
+   "when": "Aug 3 to 5, 2027",
+   "name": "PWS Permian Basin Conference",
+   "where": "Bush Convention Center, Midland",
+   "note": "Produced water in the Permian",
+   "url": "https://producedwatersociety.com/"
+  },
+  {
+   "when": "Sep 14 to 17, 2027",
+   "name": "Gastech",
+   "where": "George R. Brown Convention Center, Houston",
+   "note": "Gas, LNG and hydrogen",
+   "url": "https://chemxplore.com/events/2027-gastech"
+  }
+ ],
+ "social": {
+  "kicker": "Morning: the flow",
+  "format": "versus",
+  "headline": "Oil jumps 6% on talk of new strikes on Iran",
+  "points": [
+   "WTI $81.00 before dawn",
+   "EIA build was 5.0M barrels",
+   "No decision yet, official says"
+  ],
+  "watch": "Dec 31: EIA gas storage report.",
+  "stat": {
+   "value": "+6.08%",
+   "label": "WTI's gain by 04:55 Central Thursday after a report that Trump is weighing new Iran strikes."
+  },
+  "versus": {
+   "title": "US crude stocks, week to Dec 25, million barrels",
+   "a": {
+    "label": "Reuters poll",
+    "value": "2.1 draw",
+    "n": 2.1
+   },
+   "b": {
+    "label": "EIA count",
+    "value": "5.0 build",
+    "n": 5.0
+   },
+   "note": "The build pushed WTI down 3.3% Wednesday. A New York Times report on possible Iran strikes reversed it overnight."
+  },
+  "caption": "WTI jumped $4.64 to $81.00 before dawn Thursday, erasing Wednesday's slide, after The New York Times reported President Trump is weighing new strikes on Iran. A US official told Axios no decision has been made.\n\nThe fall it erased came from EIA: a 5.0 million barrel crude build when a Reuters poll expected a 2.1 million draw.\n\nToday brings EIA's gas storage count. Markets close Friday.\n\nDetails and sources: uticamidstream.com\n\n#OilPrices #CrudeOil #WTI #Iran #EIA"
+ },
+ "social_slots": {
+  "midday": {
+   "kicker": "Midday: the money",
+   "format": "timeline",
+   "headline": "Saipem's $3 billion Africa win from an Eni JV",
+   "points": [
+    "$600M released to start now",
+    "Rest needs an FID",
+    "Plus $920M onshore letters"
+   ],
+   "watch": "Next: FID date, not yet given.",
+   "stat": {
+    "value": "$3B",
+    "label": "Value of Saipem's new offshore EPCI contract in Sub-Saharan Africa."
+   },
+   "timeline": [
+    {
+     "when": "Jul 2026",
+     "what": "About $930M of Eni work, led by Baleine 3"
+    },
+    {
+     "when": "Sep 2026",
+     "what": "$350M subsea job from Azule Energy, Angola"
+    },
+    {
+     "when": "Dec 30",
+     "what": "About $3B offshore EPCI award in the region"
+    },
+    {
+     "when": "Early 2027",
+     "what": "Target to complete the Subsea7 merger"
+    }
+   ],
+   "caption": "Saipem has a new offshore job in Sub-Saharan Africa worth about $3 billion, from a company jointly controlled by Eni. Only $600 million is released now; the rest waits on a final investment decision.\n\nNeither the country nor the field was named. A Saipem group with McDermott, Daewoo E&C and CPECC also signed onshore letters worth about $920 million.\n\nThe edition: uticamidstream.com\n\n#Offshore #Africa #OilAndGas #Eni #EPC"
+  },
+  "evening": {
+   "kicker": "Evening: the world",
+   "format": "number",
+   "headline": "India's refiners buy crude dollars on the market",
+   "points": [
+    "Indian Oil and BPCL leave RBI window",
+    "Rupee down 10 sessions running",
+    "Brent up 6% Thursday"
+   ],
+   "watch": "Next: January crude bills.",
+   "stat": {
+    "value": "$10B",
+    "label": "Roughly India's monthly crude import payments, now funded on the open market by its biggest state refiners."
+   },
+   "caption": "Who pays for India's oil in dollars now? Indian Oil and Bharat Petroleum buy all of theirs on the open market again, after the central bank asked them to leave a special window, Bloomberg reported. Crude payments run about $10 billion a month.\n\nThe rupee fell for a 10th straight session Wednesday. Brent rose about 6% this morning.\n\nMore at uticamidstream.com\n\n#India #CrudeOil #Rupee #Refining #OilPrices"
+  }
+ }
+}
