@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "updated_by": "Daily trend and keyword tracker",
   "about": "Shared keyword and tagging bank for every brand's social posts. Raj, Dec 10, 2026: focus on tagging and keywords so posts are searchable and show up in their categories; keep tracking trends and keywords and use them in tags, hashtags and the content itself. Posting tasks read this file before writing captions. The daily trend tracker task rewrites the trending sections; the core sections change only when the weekly benchmark finds something better.",
   "rules": [
@@ -59,60 +59,60 @@
       ],
       "trending": [
         {
-          "term": "Fed minutes",
-          "hashtag": "#FedMinutes",
-          "why": "The December minutes came out Dec 30 at 2 p.m. ET with futures pricing 85% odds of a January hike, per CME FedWatch cited by Reuters",
-          "source": "https://fiopoin.com/news/2026-12-30/the-fed-s-december-minutes-land-today-with-markets-pricing-an-85.html",
-          "date": "2026-12-31"
+          "term": "copper tariff",
+          "hashtag": "#Tariffs",
+          "why": "A 15% US tariff on refined copper imports starts January 1 and rises to 30% in 2028",
+          "source": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/",
+          "date": "2027-01-01"
         },
         {
-          "term": "January rate hike",
-          "hashtag": "#RateHike",
-          "why": "A January hike would lift the Fed range to 4.25% to 4.5%, the first test for markets in 2027",
-          "source": "https://fiopoin.com/news/2026-12-30/the-fed-s-december-minutes-land-today-with-markets-pricing-an-85.html",
-          "date": "2026-12-31"
+          "term": "copper price",
+          "hashtag": "#Copper",
+          "why": "US copper futures jumped 14.2% to $6.30 a pound on the tariff; US searches for copper price and FCX stock rose in the last 24 hours",
+          "source": "https://fiopoin.com/news/2026-12-31/trump-put-a-15-percent-tariff-on-refined-copper-imports-from-january-1.html",
+          "date": "2027-01-01"
         },
         {
-          "term": "10 year Treasury yield",
-          "hashtag": "#Treasuries",
-          "why": "The 10 year yield closed at 5.06% Tuesday after a weak $44 billion seven year auction at 4.985%, AP reported",
-          "source": "https://fiopoin.com/news/2026-12-30/the-fed-s-december-minutes-land-today-with-markets-pricing-an-85.html",
-          "date": "2026-12-31"
+          "term": "S&P 500",
+          "hashtag": "#SP500",
+          "why": "More than 10,000 US searches in 24 hours as investors checked the last close of 2026",
+          "source": "https://trends.firecrawl.dev/explore?q=s%26p+500&geo=US&date=now+1-d",
+          "date": "2027-01-01"
         },
         {
-          "term": "oil price today",
+          "term": "is the stock market open today",
+          "hashtag": "#StockMarket",
+          "why": "More than 20,000 US searches on market hours; US exchanges are shut for New Year's Day",
+          "source": "https://trends.firecrawl.dev/explore?q=what+time+does+the+stock+market+close+today&geo=US&date=now+1-d",
+          "date": "2027-01-01"
+        },
+        {
+          "term": "Brent crude 2026",
           "hashtag": "#OilPrices",
-          "why": "Brent fell 1.4% to $88.12 Wednesday, down 6.16% since Dec 22, after an 8.5 million barrel US crude build estimate",
-          "source": "https://fiopoin.com/news/2026-12-30/brent-fell-to-88-after-an-8-5-million-barrel-us-stock-build-even-as-a.html",
-          "date": "2026-12-31"
+          "why": "Brent rose 3.8% to $87.56 on the last trading day of 2026, up about 44% for the year",
+          "source": "https://fiopoin.com/news/2026-12-31/brent-jumped-3-8-percent-to-87-56-after-the-houthis-claimed-attacks-on.html",
+          "date": "2027-01-01"
         },
         {
-          "term": "gas prices",
-          "hashtag": "#GasPrices",
-          "why": "US gasoline averaged $3.35 on Christmas Eve, 50 cents above a year earlier, AAA said",
-          "source": "https://fiopoin.com/news/2026-12-30/brent-fell-to-88-after-an-8-5-million-barrel-us-stock-build-even-as-a.html",
-          "date": "2026-12-31"
+          "term": "Yes Bank SMBC",
+          "hashtag": "#YesBank",
+          "why": "SMBC plans to invest up to $5.7 billion to lift its Yes Bank stake to about 62%; Yes Bank share price is trending in India",
+          "source": "https://fiopoin.com/",
+          "date": "2027-01-01"
         },
         {
-          "term": "Stellantis Samsung SDI",
-          "hashtag": "#Stellantis",
-          "why": "Samsung SDI will pay $812 million for Stellantis's 49% stake in their Indiana battery venture",
-          "source": "https://fiopoin.com/news/2026-12-30/stellantis-will-sell-its-49-percent-stake-in-its-indiana-battery.html",
-          "date": "2026-12-31"
+          "term": "gold price today",
+          "hashtag": "#Gold",
+          "why": "More than 5,000 searches in India for the January 1 gold price; gold rate searches also trend in the UAE",
+          "source": "https://trends.firecrawl.dev/explore?q=gold+prices+1+january+2027&geo=IN&date=now+1-d",
+          "date": "2027-01-01"
         },
         {
-          "term": "Ubisoft stock",
-          "hashtag": "#Ubisoft",
-          "why": "A US Google trending search Dec 31; Tencent plans close to half a billion euros more in Ubisoft and the shares are up 47% in a month",
-          "source": "https://www.ideal-investisseur.fr/en/stock-news/ubisoft-shares-slip-back-below-eur4-69-but-remain-up-47-over-one-month/32615.html",
-          "date": "2026-12-31"
-        },
-        {
-          "term": "UK housing market 2027",
-          "hashtag": "#HousingMarket",
-          "why": "'housing' trended in UK Google searches Dec 31 (500+) as outlets ran 2027 housing outlooks",
-          "source": "https://www.scotsman.com/business/why-its-a-pivotal-year-for-a-housing-sector-facing-major-challenges-9532234",
-          "date": "2026-12-31"
+          "term": "energy price cap",
+          "hashtag": "#EnergyBills",
+          "why": "Ofgem's cap rises 26% to a typical £2,166 a year from January 1; UK searches on household energy support are up",
+          "source": "https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027",
+          "date": "2027-01-01"
         }
       ]
     },
@@ -160,65 +160,65 @@
         {
           "term": "oil price today",
           "hashtag": "#OilPrices",
-          "why": "WTI was $77.35 and Brent $87.53 early Wednesday on OilPrice.com charts, both down about 2%",
-          "source": "https://uticamidstream.com/archive/2026-12-30.html",
-          "date": "2026-12-31"
+          "why": "WTI was $81.00 and Brent $89.41 before dawn Thursday, the last quotes of 2026 in our edition",
+          "source": "https://uticamidstream.com/archive/2026-12-31.html",
+          "date": "2027-01-01"
         },
         {
-          "term": "US crude inventories",
-          "hashtag": "#CrudeOil",
-          "why": "API counted an 8.5 million barrel US crude build last week against forecasts of a draw; gasoline fell 2.1 million barrels",
-          "source": "https://uticamidstream.com/archive/2026-12-30.html",
-          "date": "2026-12-31"
+          "term": "Brent crude 2026",
+          "hashtag": "#Brent",
+          "why": "Reuters put Brent up about 43% and WTI about 34% for 2026, the biggest yearly gains since 2021",
+          "source": "https://virginiabusiness.com/oil-falls-over-2-as-us-crude-inventories-rise-brent-still-up-43/",
+          "date": "2027-01-01"
         },
         {
-          "term": "diesel prices",
-          "hashtag": "#Diesel",
-          "why": "Retail diesel ended 2026 at $4.708 a gallon, its eighth straight weekly fall, after a $6.529 record on Sept 22, FreightWaves reported Dec 29",
-          "source": "https://www.freightwaves.com/news/final-number-diesel-rose-about-1-50-g-over-the-course-of-2026",
-          "date": "2026-12-31"
+          "term": "UAE petrol prices January 2027",
+          "hashtag": "#FuelPrices",
+          "why": "More than 5,000 UAE searches for January fuel prices; December Super 98 was Dh3.28 a litre",
+          "source": "https://trends.firecrawl.dev/explore?q=uae+january+2027+petrol+prices&geo=AE&date=now+1-d",
+          "date": "2027-01-01"
         },
         {
-          "term": "oil prices 2027",
-          "hashtag": "#OilMarkets",
-          "why": "Year end outlook pieces on 2026 fuel prices led a US Google trending oil topic on Dec 31",
-          "source": "https://www.npr.org/2026/12/30/nx-s1-6088960/2026-oil-diesel-gasoline-prices",
-          "date": "2026-12-31"
-        },
-        {
-          "term": "NGL Energy Grand Mesa sale",
-          "hashtag": "#ProducedWater",
-          "why": "NGL Energy sold its Grand Mesa crude line stake and exits crude logistics to become a produced water company",
-          "source": "https://uticamidstream.com/archive/2026-12-30.html",
-          "date": "2026-12-31"
-        },
-        {
-          "term": "Colombia LNG imports",
-          "hashtag": "#LNG",
-          "why": "Frontera and Excelerate finalized a floating LNG import terminal near Cartagena, due to start in February 2027",
-          "source": "https://uticamidstream.com/archive/2026-12-30.html",
-          "date": "2026-12-31"
-        },
-        {
-          "term": "tanker rates",
-          "hashtag": "#Tankers",
-          "why": "The 20 largest listed tanker owners earned more than $27 billion in nine months of 2026, more than double 2025",
-          "source": "https://uticamidstream.com/archive/2026-12-30.html",
-          "date": "2026-12-31"
-        },
-        {
-          "term": "Urals discount",
-          "hashtag": "#RussianOil",
-          "why": "Urals sold $12.85 under Brent at Indian ports, the widest discount since April 2023",
-          "source": "https://uticamidstream.com/archive/2026-12-30.html",
-          "date": "2026-12-31"
+          "term": "energy price cap January 2027",
+          "hashtag": "#NaturalGas",
+          "why": "UK household energy cap rises 26% from January 1, which Ofgem ties to higher international gas prices",
+          "source": "https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027",
+          "date": "2027-01-01"
         },
         {
           "term": "Henry Hub natural gas price",
           "hashtag": "#HenryHub",
-          "why": "January Henry Hub traded near $3.50 per MMBtu on Dec 21, a two week low, after an 11 month high of $3.97 on Dec 10",
-          "source": "https://kalkine.com.au/news/commodities/henry-hub-gas-retreats-as-eqt-corporation-nyseeqt-navigates-a-mild-winter",
-          "date": "2026-12-31"
+          "why": "February Henry Hub was $2.721; Dallas Fed survey producers see $3.39 by end 2027",
+          "source": "https://www.rigzone.com/news/executives_predict_future_henry_hub_natgas_prices-30-dec-2026-185434-article/",
+          "date": "2027-01-01"
+        },
+        {
+          "term": "Waha gas price",
+          "hashtag": "#Permian",
+          "why": "Waha fell to $1.505 as more San Juan gas moves west on El Paso's restored mainline",
+          "source": "https://naturalgasintel.com/news/san-juan-natural-gas-premium-over-waha-widens-as-westbound-flows-rise",
+          "date": "2027-01-01"
+        },
+        {
+          "term": "Saipem Eni contract",
+          "hashtag": "#Offshore",
+          "why": "Saipem won an offshore EPCI job worth about $3 billion in Sub-Saharan Africa from an Eni joint venture",
+          "source": "https://www.worldoil.com/news/2026/12/30/saipem-wins-3-billion-sub-saharan-africa-epci-contract/",
+          "date": "2027-01-01"
+        },
+        {
+          "term": "rupee oil payments",
+          "hashtag": "#Rupee",
+          "why": "Indian Oil and Bharat Petroleum buy crude dollars on the open market again; the Indian rupee is also trending in UAE searches",
+          "source": "https://www.rigzone.com/news/wire/top_indian_state_refiners_switch_to_open_market_for_dollars-31-dec-2026-185430-article/",
+          "date": "2027-01-01"
+        },
+        {
+          "term": "Project Jupiter pipeline",
+          "hashtag": "#DataCenters",
+          "why": "FERC cleared the gas line for the New Mexico data center, while its power permit and expansion are still pending",
+          "source": "https://www.ferc.gov/news-events/news/ferc-approves-pipeline-projects-boost-supply-improve-reliability-and-lower-costs",
+          "date": "2027-01-01"
         }
       ]
     },
@@ -258,67 +258,67 @@
       ],
       "trending": [
         {
-          "term": "NRG data center deal",
-          "hashtag": "#DataCenters",
-          "why": "NRG signed a 15 year deal to power a 1 GW hyperscaler campus from a $3.2 billion dry cooled Texas gas plant",
-          "source": "https://carbonenergynexus.com/archive/2026-12-31.html",
-          "date": "2026-12-31"
-        },
-        {
-          "term": "battery storage California",
-          "hashtag": "#BatteryStorage",
-          "why": "Arevon closed $566 million for its 1,000 MWh Cormorant battery project in California",
-          "source": "https://carbonenergynexus.com/archive/2026-12-31.html",
-          "date": "2026-12-31"
-        },
-        {
-          "term": "yttrium export limits",
-          "hashtag": "#RareEarths",
-          "why": "Chinese advisers named yttrium export limits among early, calibrated replies to the new US chip law, Bloomberg reported Dec 30",
-          "source": "https://carbonenergynexus.com/archive/2026-12-31.html",
-          "date": "2026-12-31"
-        },
-        {
-          "term": "rare earth prices",
-          "hashtag": "#RareEarths",
-          "why": "Pr-Nd oxide fell another 2,000 yuan a tonne on Dec 30 while dysprosium and terbium held flat, SMM reported",
-          "source": "https://carbonenergynexus.com/archive/2026-12-31.html",
-          "date": "2026-12-31"
-        },
-        {
-          "term": "USA Rare Earth",
-          "hashtag": "#CriticalMinerals",
-          "why": "USA Rare Earth said revised plans could put it in default under about $1.6 billion of Commerce Department financing",
-          "source": "https://carbonenergynexus.com/archive/2026-12-31.html",
-          "date": "2026-12-31"
+          "term": "copper tariff",
+          "hashtag": "#Copper",
+          "why": "The 15% US tariff on refined copper starts today and doubles to 30% in 2028; New York copper closed up 10% on Dec 31",
+          "source": "https://www.whitehouse.gov/presidential-actions/2026/12/further-strengthening-actions-taken-to-adjust-imports-of-copper-into-the-united-states/",
+          "date": "2027-01-01"
         },
         {
           "term": "copper price",
-          "hashtag": "#Copper",
-          "why": "LME copper was $11,995 a tonne on Dec 29, 18.7% below its Sept 22 high, with forecasters split on 2027",
-          "source": "https://carbonenergynexus.com/archive/2026-12-31.html",
-          "date": "2026-12-31"
+          "hashtag": "#CriticalMinerals",
+          "why": "US searches for copper price and FCX stock rose in the last 24 hours as the tariff took hold",
+          "source": "https://trends.firecrawl.dev/explore?q=copper+price&geo=US&date=now+1-d",
+          "date": "2027-01-01"
         },
         {
-          "term": "India renewable capacity",
-          "hashtag": "#RenewableEnergy",
-          "why": "India reached 318 GW of non fossil capacity after a record 51.69 GW of renewables in 11 months",
-          "source": "https://carbonenergynexus.com/archive/2026-12-31.html",
-          "date": "2026-12-31"
+          "term": "Xcel data center deal",
+          "hashtag": "#DataCenters",
+          "why": "Xcel signed a 20 year deal to serve one hyperscaler with 4.4 GW of new power and about $8 billion of capital the customer pays for",
+          "source": "https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal/",
+          "date": "2027-01-01"
         },
         {
-          "term": "China carbon market",
-          "hashtag": "#CarbonMarkets",
-          "why": "China's environment ministry signed Bank of China to build finance around its national carbon market",
-          "source": "https://carbonenergynexus.com/archive/2026-12-31.html",
-          "date": "2026-12-31"
+          "term": "DOE emergency grid orders",
+          "hashtag": "#Grid",
+          "why": "US searches on the federal emergency grid orders are up; DOE issued several Dec 18 orders keeping aging coal units online, including an Xcel unit in Minnesota",
+          "source": "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/12/us-doe-widens-emergency-orders-for-coal-fired-power-plants-112659738",
+          "date": "2027-01-01"
         },
         {
-          "term": "antimony production",
-          "hashtag": "#Antimony",
-          "why": "United States Antimony reported record 2026 output of 364,320 pounds, up 153%",
-          "source": "https://carbonenergynexus.com/archive/2026-12-31.html",
-          "date": "2026-12-31"
+          "term": "CBAM certificates 2027",
+          "hashtag": "#CBAM",
+          "why": "EU importers start buying CBAM certificates for 2026 goods in February after a Q3 price of €82.32 a tonne",
+          "source": "https://platforma360.eu/en/cbam-certificates-on-sale-february-2027/",
+          "date": "2027-01-01"
+        },
+        {
+          "term": "Zimbabwe lithium export ban",
+          "hashtag": "#Lithium",
+          "why": "Zimbabwe's ban on lithium concentrate exports starts today, with miners' delay requests under review",
+          "source": "https://3news.com/news/world/zimbabwe-lithium-concentrate-export-ban",
+          "date": "2027-01-01"
+        },
+        {
+          "term": "rare earth magnets",
+          "hashtag": "#RareEarths",
+          "why": "The US defense ban on Chinese sourced magnets takes effect as China's rare earth pause runs to Jan 10",
+          "source": "https://rareearthexchanges.com/news/dfars-ndfeb-magnet-deadline-compliance/",
+          "date": "2027-01-01"
+        },
+        {
+          "term": "Congo cobalt export ban",
+          "hashtag": "#Cobalt",
+          "why": "Congo's cobalt export ban rolls into 2027, with a quota review due after four months",
+          "source": "https://investingnews.com/drc-reimposes-cobalt-export-ban/",
+          "date": "2027-01-01"
+        },
+        {
+          "term": "China grid rules wind solar",
+          "hashtag": "#Renewables",
+          "why": "China's new grid operating rules take effect January 1, requiring wind, solar and storage to forecast output and ride through faults",
+          "source": "https://news.metal.com/newscontent/D5EODHIRPHGPIQK5IHR7SYREYHT2AYTBRZ6PY5Q-smm-news-flash-china-updates-grid-operating-rules-effective-january-1-2027",
+          "date": "2027-01-01"
         }
       ]
     },
@@ -367,60 +367,53 @@
       "people_note": "Produced water and Permian stories: tag the founders, executives and engineers the story names when their person URN is known. On Dec 10, 2026 the Aquafortus post with six people tagged drew 290 impressions against 12 to 52 for other posts.",
       "trending": [
         {
+          "term": "Corpus Christi desalination",
+          "hashtag": "#Desalination",
+          "why": "A $6.4 billion Harbor Island plant would discharge more than 191 million gallons of brine a day into the Gulf",
+          "source": "https://insideclimatenews.org/news/30122026/the-environmental-consequences-of-desalination-in-corpus-christi/",
+          "date": "2027-01-01"
+        },
+        {
+          "term": "brine discharge",
+          "hashtag": "#WaterReuse",
+          "why": "The same Corpus Christi permit, approved by TCEQ in September, puts the outfall 1.86 miles offshore",
+          "source": "https://insideclimatenews.org/news/30122026/the-environmental-consequences-of-desalination-in-corpus-christi/",
+          "date": "2027-01-01"
+        },
+        {
           "term": "data center water use",
           "hashtag": "#DataCenters",
-          "why": "Google's Utah campus won up to $6.1 billion in tax rebates and pledges under 360 acre-feet of water a year",
-          "source": "https://watercapitalwire.com/archive/2026-12-30.html",
-          "date": "2026-12-31"
+          "why": "Dallas Fort Worth data centers could use about 2.5 billion gallons a year at full build out; Texas bills would make operators report it",
+          "source": "https://watercapitalwire.com/",
+          "date": "2027-01-01"
         },
         {
-          "term": "Google Utah data center",
-          "hashtag": "#Utah",
-          "why": "Closed loop cooling limits water to restrooms, kitchens and landscaping; Utah's 2026 law makes the campus report withdrawals",
-          "source": "https://watercapitalwire.com/archive/2026-12-30.html",
-          "date": "2026-12-31"
+          "term": "Kern River ruling",
+          "hashtag": "#WaterRights",
+          "why": "The December 24 California Supreme Court ruling lets Kern farm districts be ordered to leave river water for fish",
+          "source": "https://watercapitalwire.com/",
+          "date": "2027-01-01"
         },
         {
-          "term": "water rate increase",
-          "hashtag": "#WaterRates",
-          "why": "West Virginia American Water bills rise 4.87% on January 1 to fund $95 million of 2027 pipe work",
-          "source": "https://watercapitalwire.com/archive/2026-12-30.html",
-          "date": "2026-12-31"
+          "term": "Pune water cut",
+          "hashtag": "#WaterSecurity",
+          "why": "Pune taps now run every other day; Khadakwasla dam was 32.19% full on Dec 29 against 52.17% a year earlier; water supply searches trend in India",
+          "source": "https://watercapitalwire.com/",
+          "date": "2027-01-01"
         },
         {
-          "term": "aging water mains",
-          "hashtag": "#Infrastructure",
-          "why": "Fresno approved its first water rate rise in eight years, citing 45 miles of mains in critical condition",
-          "source": "https://watercapitalwire.com/archive/2026-12-30.html",
-          "date": "2026-12-31"
+          "term": "PFAS ban 2027",
+          "hashtag": "#PFAS",
+          "why": "New state PFAS product bans take effect on or before January 1, 2027 in New Hampshire, Rhode Island, New Mexico, Colorado, New York and Vermont",
+          "source": "https://www.kslaw.com/Insights/Articles/PFAS-in-Products-Update-2026-Year-End-Wrap-Up",
+          "date": "2027-01-01"
         },
         {
-          "term": "El Dabaa desalination",
-          "hashtag": "#Desalination",
-          "why": "Egypt will study a large seawater desalination complex at its 4,800 MW El Dabaa nuclear plant with a Rosatom unit",
-          "source": "https://watercapitalwire.com/archive/2026-12-30.html",
-          "date": "2026-12-31"
-        },
-        {
-          "term": "Egypt desalination",
-          "hashtag": "#Egypt",
-          "why": "Cairo targets 10 million cubic metres a day of desalinated water and signed about $2 billion of plant memorandums Dec 21",
-          "source": "https://watercapitalwire.com/archive/2026-12-30.html",
-          "date": "2026-12-31"
-        },
-        {
-          "term": "produced water",
-          "hashtag": "#ProducedWater",
-          "why": "NGL Energy is now a produced water company; its water arm earned $602.7 million of fiscal 2026 adjusted EBITDA",
-          "source": "https://uticamidstream.com/archive/2026-12-30.html",
-          "date": "2026-12-31"
-        },
-        {
-          "term": "Devon wastewater verdict",
-          "hashtag": "#Permian",
-          "why": "A Texas jury ordered Devon to pay $50 million after injected wastewater flooded a rival's oil zone",
-          "source": "https://www.insurancejournal.com/news/southcentral/2026/12/28/897104.htm",
-          "date": "2026-12-31"
+          "term": "Harbor Island desalination",
+          "hashtag": "#Texas",
+          "why": "Nueces River Authority plant with IDE Technologies could make 100 million gallons of fresh water a day",
+          "source": "https://insideclimatenews.org/news/30122026/the-environmental-consequences-of-desalination-in-corpus-christi/",
+          "date": "2027-01-01"
         }
       ]
     },
@@ -491,46 +484,46 @@
       "parent_hook": "Free, no ads, no sign up",
       "trending": [
         {
-          "term": "New Year's Eve activities for kids",
-          "hashtag": "#NewYearsEve",
-          "why": "Today is New Year's Eve; 'happy new years eve' trended in UK Google searches Dec 31",
-          "source": "https://www.nbcbayarea.com/holidays/celebrate-new-years-eve-kids/4003719/?amp=1",
-          "date": "2026-12-31"
-        },
-        {
-          "term": "Noon Year's Eve",
-          "hashtag": "#NoonYearsEve",
-          "why": "Families with young kids look for a midday countdown on Dec 31",
-          "source": "https://www.nbcbayarea.com/holidays/celebrate-new-years-eve-kids/4003719/?amp=1",
-          "date": "2026-12-31"
-        },
-        {
           "term": "First Day Hike",
           "hashtag": "#FirstDayHike",
-          "why": "State parks run family First Day Hikes on January 1, 2027",
-          "source": "https://www.inquirer.com/news/pennsylvania/first-day-hikes-new-years-pennsylvania-new-jersey-20261229.html",
-          "date": "2026-12-31"
+          "why": "Today: California State Parks alone lists more than 80 First Day Hikes at 66 parks on January 1",
+          "source": "https://www.parks.ca.gov/NewsRelease/1628",
+          "date": "2027-01-01"
         },
         {
           "term": "Quadrantid meteor shower 2027",
           "hashtag": "#Quadrantids",
-          "why": "Peak is the night of Jan 3 into Jan 4, maximum 10:25 p.m. EST Jan 3, with only an 18% crescent Moon",
+          "why": "Peak is the night of January 3 to 4 with a thin waning crescent moon; Quadrantid peak searches are rising in India",
           "source": "https://www.farmersalmanac.com/quadrantid-meteor-shower",
-          "date": "2026-12-31"
+          "date": "2027-01-01"
         },
         {
           "term": "meteor shower for kids",
           "hashtag": "#Stargazing",
-          "why": "Best Quadrantid viewing is after midnight and before dawn Jan 4, looking northeast",
+          "why": "Weekend sky plan for families; about 25 meteors an hour is a typical dark sky rate, per the American Meteor Society via Farmers' Almanac",
           "source": "https://www.farmersalmanac.com/quadrantid-meteor-shower",
-          "date": "2026-12-31"
+          "date": "2027-01-01"
         },
         {
-          "term": "youth sports costs",
-          "hashtag": "#YouthSports",
-          "why": "'kids soccer' and 'youth soccer' trended in US Google searches Dec 31 as stories covered rising youth sports costs",
-          "source": "https://nebraskapublicmedia.org/en/news/news-articles/as-sports-costs-rise-nebraska-soccer-club-aims-to-give-kids-an-affordable-option/",
-          "date": "2026-12-31"
+          "term": "perihelion for kids",
+          "hashtag": "#Science",
+          "why": "Earth makes its closest pass to the sun this weekend, even in the cold of northern winter",
+          "source": "https://www.wsmv.com/2026/12/29/so-close-yet-so-cold-earth-makes-its-closest-approach-sun-this-weekend/",
+          "date": "2027-01-01"
+        },
+        {
+          "term": "New Year's Day activities for kids",
+          "hashtag": "#NewYear",
+          "why": "New Year's Day is the top search theme in the US, UK and India today; kids countdown searches peaked overnight",
+          "source": "https://trends.firecrawl.dev/explore?q=new+year%27s+day+today&geo=IN&date=now+1-d",
+          "date": "2027-01-01"
+        },
+        {
+          "term": "Wolf Moon 2027",
+          "hashtag": "#WolfMoon",
+          "why": "January's full moon is the Wolf Moon, a supermoon this year, per Star Walk",
+          "source": "https://starwalk.space/en/news/full-moon-january",
+          "date": "2027-01-01"
         }
       ]
     }
