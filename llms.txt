@@ -3,11 +3,12 @@
 > A free daily read on oil and gas from wellhead to market: prices, stocks, pipelines, policy, projects and people, with every fact sourced and dated. Each edition has a price board (crude, gas, products and calculated spreads), market and stock notes, a lead story traced through upstream, midstream, downstream and the market, briefs by segment, a regulatory docket, basin watch, a weekly leader profile and an events calendar. General information, not investment advice.
 
 ## Today's edition
-- [EU ban on Russian LNG takes effect today, and US cargoes already supply most of Europe's LNG](https://uticamidstream.com/): January 1, 2027. From today no Russian LNG can enter the EU under any contract, and US cargoes already made up 63% of the bloc's LNG imports through November. The figures are from LB.ua; Russia's share was 15%.
-- [Upstream: Brent ends 2026 up 48% at $90.33, and banks see it lower by the end of 2027](https://uticamidstream.com/news/2027-01-01/brent-ends-2026-up-48-percent-at-90-33-and-banks-see-it-lower-by-the.html)
-- [Cross-industry: Iran's oil revenue heads to zero under the US blockade, Kpler says](https://uticamidstream.com/news/2027-01-01/iran-s-oil-revenue-heads-to-zero-under-the-us-blockade-kpler-says.html)
-- [Gas and LNG: US gas ends 2026 down about 28% as output and LNG feedgas both run at records](https://uticamidstream.com/news/2027-01-01/us-gas-ends-2026-down-about-28-percent-as-output-and-lng-feedgas-both.html)
-- [Regulation: OPEC+ quotas roll into 2027 unchanged, with the next output decision not due until June](https://uticamidstream.com/news/2027-01-01/opec-quotas-roll-into-2027-unchanged-with-the-next-output-decision-not.html)
+- [US and Israel resume strikes on Iran; Qatar clears its LNG ports and Iran bans tankers at Gulf terminals](https://uticamidstream.com/): January 2, 2027. QatarEnergy has ordered every ship, LNG carriers included, out of Ras Laffan and Mesaieed, with futures shut until Sunday night and Brent last at $90.33. It cited a direct threat to regional ports after new US and Israeli strikes on Iran, CNBC reported.
+- [Downstream: US refiners more than doubled in 2026 as the 3-2-1 crack rose about 62%](https://uticamidstream.com/news/2027-01-02/us-refiners-more-than-doubled-in-2026-as-the-3-2-1-crack-rose-about-62.html)
+- [Gas and LNG: Europe took a record 14.5 million tonnes of LNG in December, then Qatar cleared its export ports](https://uticamidstream.com/news/2027-01-02/europe-took-a-record-14-5-million-tonnes-of-lng-in-december-then-qatar.html)
+- [Upstream: US crude output fell a third straight month in October, to 13.64 million b/d](https://uticamidstream.com/news/2027-01-02/us-crude-output-fell-a-third-straight-month-in-october-to-13-64-million.html)
+- [Midstream: Explosion and fire hit a Pemex pipeline near Parras de la Fuente in Coahuila](https://uticamidstream.com/news/2027-01-02/explosion-and-fire-hit-a-pemex-pipeline-near-parras-de-la-fuente-in.html)
+- [Regulation: Turkey plans to skip its January fuel tax increase as Brent tops $90](https://uticamidstream.com/news/2027-01-02/turkey-plans-to-skip-its-january-fuel-tax-increase-as-brent-tops-90.html)
 
 ## About
 - [How we work](https://uticamidstream.com/method.html)
@@ -16,6 +17,7 @@
 - [Sitemap](https://uticamidstream.com/sitemap.xml)
 
 ## Recent editions
+- [January 2, 2027: US and Israel resume strikes on Iran; Qatar clears its LNG ports and Iran bans tankers at Gulf terminals](https://uticamidstream.com/archive/2027-01-02.html)
 - [January 1, 2027: EU ban on Russian LNG takes effect today, and US cargoes already supply most of Europe's LNG](https://uticamidstream.com/archive/2027-01-01.html)
 - [December 31, 2026: Oil jumps 6% on a report that Trump is weighing new Iran strikes, a day after a 5 million barrel US build](https://uticamidstream.com/archive/2026-12-31.html)
 - [December 30, 2026: Oil slides 2% after API counts an 8.5 million barrel US crude build, against forecasts of a draw](https://uticamidstream.com/archive/2026-12-30.html)
@@ -45,4 +47,3 @@
 - [December 6, 2026: Iran's Guards say five tankers burned east of Hormuz as strikes reach UAE anchorages](https://uticamidstream.com/archive/2026-12-06.html)
 - [December 5, 2026: Energy Transfer presses FERC to clear an 18 mile gas line for Oracle's New Mexico AI campus](https://uticamidstream.com/archive/2026-12-05.html)
 - [December 4, 2026: Trump signs a bipartisan permitting law that speeds gas pipeline and power line approvals](https://uticamidstream.com/archive/2026-12-04.html)
-- [December 3, 2026: Diamondback, Vistra and Helix plan a $2.3 billion gas powered AI data center on a Permian ranch](https://uticamidstream.com/archive/2026-12-03.html)
